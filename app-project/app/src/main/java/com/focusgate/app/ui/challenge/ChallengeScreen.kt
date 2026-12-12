@@ -1,22 +1,28 @@
 package com.focusgate.app.ui.challenge
 
-import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Timer
@@ -29,6 +35,7 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -91,72 +98,88 @@ private fun QuestionState(
         targetValue = (uiState.currentIndex).toFloat() / uiState.questions.size.coerceAtLeast(1),
         label = "progress"
     )
+    val scrollState = rememberScrollState()
+    LaunchedEffect(uiState.currentIndex) { scrollState.scrollTo(0) }
 
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(20.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
-    ) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
+    // The question and options scroll; the feedback panel with the Continue button sits
+    // pinned below them, so a long question can never push the button off-screen.
+    Column(modifier = Modifier.fillMaxSize()) {
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .fillMaxWidth()
+                .verticalScroll(scrollState)
+                .padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            Text(
-                "Pregunta ${question.positionInSession}/${question.totalInSession}",
-                style = MaterialTheme.typography.titleMedium
-            )
-            if (onAbandon != null) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
                 Text(
-                    "Salir",
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.clickable { onAbandon() }
+                    "Pregunta ${question.positionInSession}/${question.totalInSession}",
+                    style = MaterialTheme.typography.titleMedium
                 )
+                if (onAbandon != null) {
+                    Text(
+                        "Salir",
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.clickable { onAbandon() }
+                    )
+                }
             }
-        }
 
-        LinearProgressIndicator(
-            progress = { progress },
-            modifier = Modifier.fillMaxWidth().height(8.dp).clip(RoundedCornerShape(50))
-        )
-
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Badge(text = question.question.category.displayNameEs, color = MaterialTheme.colorScheme.primary)
-            Badge(text = question.question.difficulty.displayNameEs, color = difficultyColor(question.question.difficulty.storageKey))
-        }
-
-        Card(modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(20.dp)) {
-            Text(
-                text = question.question.text,
-                modifier = Modifier.padding(20.dp),
-                style = MaterialTheme.typography.headlineSmall
+            LinearProgressIndicator(
+                progress = { progress },
+                modifier = Modifier.fillMaxWidth().height(8.dp).clip(RoundedCornerShape(50))
             )
-        }
 
-        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            question.shuffledOptions.forEachIndexed { index, option ->
-                OptionRow(
-                    text = option,
-                    state = optionState(uiState, index),
-                    enabled = !uiState.showFeedback,
-                    onClick = { onSelectOption(index) }
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Badge(text = question.question.category.displayNameEs, color = MaterialTheme.colorScheme.primary)
+                Badge(text = question.question.difficulty.displayNameEs, color = difficultyColor(question.question.difficulty.storageKey))
+            }
+
+            Card(modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(20.dp)) {
+                Text(
+                    text = question.question.text,
+                    modifier = Modifier.padding(20.dp),
+                    style = if (question.question.text.length > LONG_QUESTION_CHARS) {
+                        MaterialTheme.typography.titleLarge
+                    } else {
+                        MaterialTheme.typography.headlineSmall
+                    }
                 )
+            }
+
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                question.shuffledOptions.forEachIndexed { index, option ->
+                    OptionRow(
+                        text = option,
+                        state = optionState(uiState, index),
+                        enabled = !uiState.showFeedback,
+                        onClick = { onSelectOption(index) }
+                    )
+                }
             }
         }
 
-        AnimatedContent(targetState = uiState.showFeedback, label = "feedback") { showFeedback ->
-            if (showFeedback) {
-                FeedbackPanel(
-                    isCorrect = uiState.isCurrentAnswerCorrect == true,
-                    explanation = question.question.explanation,
-                    correctOptionText = question.shuffledOptions[question.shuffledCorrectIndex],
-                    onContinue = onContinue
-                )
-            }
+        AnimatedVisibility(
+            visible = uiState.showFeedback,
+            enter = slideInVertically { it } + fadeIn(),
+            exit = fadeOut()
+        ) {
+            FeedbackPanel(
+                isCorrect = uiState.isCurrentAnswerCorrect == true,
+                explanation = question.question.explanation,
+                correctOptionText = question.shuffledOptions[question.shuffledCorrectIndex],
+                onContinue = onContinue
+            )
         }
     }
 }
+
+private const val LONG_QUESTION_CHARS = 90
 
 private enum class OptionVisualState { NEUTRAL, CORRECT, INCORRECT_SELECTED }
 
@@ -208,20 +231,21 @@ private fun FeedbackPanel(
     onContinue: () -> Unit
 ) {
     Card(
+        modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(
             containerColor = if (isCorrect) AccentMint.copy(alpha = 0.15f) else AccentCoral.copy(alpha = 0.15f)
         ),
-        shape = RoundedCornerShape(16.dp)
+        shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp)
     ) {
-        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Column(modifier = Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(
                 if (isCorrect) "¡Correcto!" else "No es esa. La respuesta correcta es: $correctOptionText",
                 style = MaterialTheme.typography.titleMedium
             )
             Text(explanation, style = MaterialTheme.typography.bodyMedium)
             Spacer(Modifier.height(4.dp))
-            Button(onClick = onContinue, modifier = Modifier.fillMaxWidth()) {
-                Text(if (isCorrect) "Continuar" else "Intentar de nuevo")
+            Button(onClick = onContinue, modifier = Modifier.fillMaxWidth().height(52.dp)) {
+                Text(if (isCorrect) "Continuar" else "Intentar de nuevo", style = MaterialTheme.typography.titleMedium)
             }
         }
     }
@@ -233,49 +257,55 @@ private fun CompletionScreen(
     primaryActionLabel: String,
     onPrimaryAction: () -> Unit
 ) {
-    Column(
-        modifier = Modifier.fillMaxSize().padding(24.dp),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        Icon(
-            Icons.Filled.CheckCircle,
-            contentDescription = null,
-            tint = AccentMint,
-            modifier = Modifier.height(72.dp)
-        )
-        Spacer(Modifier.height(16.dp))
-        Text("¡Desafío completado!", style = MaterialTheme.typography.headlineMedium)
-        Spacer(Modifier.height(8.dp))
-        Text(
-            "Respondiste ${outcome.correctAnswers}/${outcome.totalQuestions} preguntas al primer intento.",
-            style = MaterialTheme.typography.bodyLarge,
-            textAlign = TextAlign.Center
-        )
-        Spacer(Modifier.height(16.dp))
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Icon(Icons.Filled.Timer, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
-            Spacer(Modifier.width(8.dp))
-            Text(
-                "Tiempo utilizado: ${TimeFormat.minutesSeconds(outcome.durationMillis)}",
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+    BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .heightIn(min = maxHeight)
+                .padding(24.dp),
+            verticalArrangement = Arrangement.Center,
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            Icon(
+                Icons.Filled.CheckCircle,
+                contentDescription = null,
+                tint = AccentMint,
+                modifier = Modifier.height(72.dp)
             )
-        }
-        Spacer(Modifier.height(4.dp))
-        Text(
-            "Categorías practicadas: ${outcome.categoriesPracticed.joinToString { it.displayNameEs }}",
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            textAlign = TextAlign.Center
-        )
-        Spacer(Modifier.height(8.dp))
-        Text(
-            "Cada desafío es una pequeña victoria contra el scroll automático.",
-            style = MaterialTheme.typography.titleMedium,
-            textAlign = TextAlign.Center
-        )
-        Spacer(Modifier.height(32.dp))
-        Button(onClick = onPrimaryAction, modifier = Modifier.fillMaxWidth().height(56.dp)) {
-            Text(primaryActionLabel, style = MaterialTheme.typography.titleMedium)
+            Spacer(Modifier.height(16.dp))
+            Text("¡Desafío completado!", style = MaterialTheme.typography.headlineMedium)
+            Spacer(Modifier.height(8.dp))
+            Text(
+                "Respondiste ${outcome.correctAnswers}/${outcome.totalQuestions} preguntas al primer intento.",
+                style = MaterialTheme.typography.bodyLarge,
+                textAlign = TextAlign.Center
+            )
+            Spacer(Modifier.height(16.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Filled.Timer, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                Spacer(Modifier.width(8.dp))
+                Text(
+                    "Tiempo utilizado: ${TimeFormat.minutesSeconds(outcome.durationMillis)}",
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+            Spacer(Modifier.height(4.dp))
+            Text(
+                "Categorías practicadas: ${outcome.categoriesPracticed.joinToString { it.displayNameEs }}",
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.Center
+            )
+            Spacer(Modifier.height(8.dp))
+            Text(
+                "Cada desafío es una pequeña victoria contra el scroll automático.",
+                style = MaterialTheme.typography.titleMedium,
+                textAlign = TextAlign.Center
+            )
+            Spacer(Modifier.height(32.dp))
+            Button(onClick = onPrimaryAction, modifier = Modifier.fillMaxWidth().height(56.dp)) {
+                Text(primaryActionLabel, style = MaterialTheme.typography.titleMedium)
+            }
         }
     }
 }

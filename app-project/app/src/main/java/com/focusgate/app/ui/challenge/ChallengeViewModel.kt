@@ -31,6 +31,7 @@ class ChallengeViewModel(
         val showFeedback: Boolean = false,
         val firstTryCorrectCount: Int = 0,
         val mistakeCount: Int = 0,
+        val missedCurrentQuestion: Boolean = false,
         val isFinished: Boolean = false,
         val outcome: ChallengeOutcome? = null,
         val sessionId: Long = 0L,
@@ -70,8 +71,10 @@ class ChallengeViewModel(
             it.copy(
                 selectedOptionIndex = optionIndex,
                 showFeedback = true,
-                firstTryCorrectCount = it.firstTryCorrectCount + if (wasCorrect) 1 else 0,
-                mistakeCount = it.mistakeCount + if (wasCorrect) 0 else 1
+                firstTryCorrectCount = it.firstTryCorrectCount +
+                    if (wasCorrect && !it.missedCurrentQuestion) 1 else 0,
+                mistakeCount = it.mistakeCount + if (wasCorrect) 0 else 1,
+                missedCurrentQuestion = it.missedCurrentQuestion || !wasCorrect
             )
         }
         viewModelScope.launch {
@@ -96,7 +99,14 @@ class ChallengeViewModel(
         if (nextIndex >= state.questions.size) {
             finishSession(state)
         } else {
-            _uiState.update { it.copy(currentIndex = nextIndex, selectedOptionIndex = null, showFeedback = false) }
+            _uiState.update {
+                it.copy(
+                    currentIndex = nextIndex,
+                    selectedOptionIndex = null,
+                    showFeedback = false,
+                    missedCurrentQuestion = false
+                )
+            }
         }
     }
 
