@@ -65,8 +65,8 @@ fun SettingsScreen(viewModel: SettingsViewModel, onBack: () -> Unit) {
                 Slider(
                     value = settings.questionsPerSession.toFloat(),
                     onValueChange = { viewModel.setQuestionsPerSession(it.toInt()) },
-                    valueRange = 5f..20f,
-                    steps = 14
+                    valueRange = 3f..20f,
+                    steps = 16
                 )
             }
         }

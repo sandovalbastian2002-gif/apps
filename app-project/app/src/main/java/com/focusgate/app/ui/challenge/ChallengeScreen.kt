@@ -31,6 +31,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Lightbulb
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.School
 import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material3.Button
@@ -452,6 +453,38 @@ private fun LessonScreen(
                 Text(lesson.basics, style = MaterialTheme.typography.bodyLarge)
             }
 
+            if (lesson.people.isNotEmpty()) {
+                LessonSection(title = if (lesson.people.size == 1) "Quién fue" else "Quiénes fueron") {
+                    lesson.people.forEach { person ->
+                        Card(modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(16.dp)) {
+                            Row(modifier = Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                                Icon(
+                                    Icons.Filled.Person,
+                                    contentDescription = null,
+                                    tint = MaterialTheme.colorScheme.primary,
+                                    modifier = Modifier.size(24.dp)
+                                )
+                                Column(verticalArrangement = Arrangement.spacedBy(4.dp), modifier = Modifier.weight(1f)) {
+                                    Text(person.name, style = MaterialTheme.typography.titleMedium)
+                                    Text(person.bio, style = MaterialTheme.typography.bodyMedium)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            if (lesson.terms.isNotEmpty()) {
+                LessonSection(title = "Conceptos clave") {
+                    lesson.terms.forEach { term ->
+                        Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                            Text(term.term, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+                            Text(term.meaning, style = MaterialTheme.typography.bodyMedium)
+                        }
+                    }
+                }
+            }
+
             if (lesson.steps.isNotEmpty()) {
                 LessonSection(title = "Paso a paso") {
                     lesson.steps.forEachIndexed { index, step ->
@@ -486,6 +519,12 @@ private fun LessonScreen(
                             )
                         }
                     }
+                }
+            }
+
+            if (lesson.deeper.isNotBlank()) {
+                LessonSection(title = "Para saber más") {
+                    Text(lesson.deeper, style = MaterialTheme.typography.bodyLarge)
                 }
             }
 

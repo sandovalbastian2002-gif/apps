@@ -2,407 +2,1207 @@
   {
     "id": "MATH_E_001",
     "title": "Suma con reserva",
-    "basics": "Sumar es juntar dos cantidades para saber cuánto hay en total. Cuando sumamos números de dos cifras, se suman primero las unidades y luego las decenas. Si las unidades suman 10 o más, se “lleva” una decena a la columna de las decenas; a eso se le llama sumar con reserva. Por ejemplo, si tienes 8 manzanas y te regalan 15, juntas todas para contar cuántas tienes.",
+    "basics": "Sumar es juntar dos o más cantidades para saber cuánto hay en total. Por ejemplo, si tienes 8 manzanas y te regalan 15, sumas para saber cuántas tienes ahora. Nuestro sistema de numeración es posicional: en el número 15, el 1 vale una decena (10) y el 5 vale cinco unidades. Por eso, al sumar números de dos cifras, se suman primero las unidades y luego las decenas. Si las unidades suman 10 o más, se forma una nueva decena que se “lleva” a la columna de las decenas; a eso se le llama sumar con reserva. Comprobar el resultado restando es una buena costumbre: si 8 + 15 = 23, entonces 23 − 15 debe dar 8.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Suma (adición)",
+        "meaning": "Operación que junta cantidades para obtener un total; los números que se suman se llaman sumandos."
+      },
+      {
+        "term": "Unidades y decenas",
+        "meaning": "Posiciones de las cifras en un número: las unidades cuentan de uno en uno y las decenas, de diez en diez."
+      },
+      {
+        "term": "Reserva",
+        "meaning": "Decena que se “lleva” a la columna siguiente cuando las unidades suman 10 o más."
+      }
+    ],
     "steps": [
       "Sumamos las unidades: 8 + 5 = 13. Escribimos 3 y llevamos 1 decena.",
       "Sumamos las decenas: 1 (de 15) + 1 (llevada) = 2.",
-      "El resultado es 23."
+      "El resultado es 23. Comprobación: 23 − 15 = 8."
     ],
     "distractors": [
-      {"option": "21", "why": "Queda 2 por debajo del total; se pierde parte de las unidades al sumar."},
-      {"option": "22", "why": "Queda 1 por debajo; es un error típico al contar con los dedos o al llevar la reserva."},
-      {"option": "24", "why": "Se pasa por 1: 8 + 15 da 23, no 24."}
+      {
+        "option": "21",
+        "why": "Queda 2 por debajo del total; se pierde parte de las unidades al sumar."
+      },
+      {
+        "option": "22",
+        "why": "Queda 1 por debajo; es un error típico al contar con los dedos o al llevar la reserva."
+      },
+      {
+        "option": "24",
+        "why": "Se pasa por 1: 8 + 15 da 23, no 24."
+      }
     ],
+    "deeper": "El sistema de numeración que usamos, con diez cifras del 0 al 9 y valor según la posición, se desarrolló en la India y llegó a Europa a través del mundo árabe; por eso se le llama indoarábigo. Antes, los romanos usaban letras (I, V, X, L, C...), un sistema en el que sumar con lápiz y papel era muy incómodo. La idea de “llevar” una decena funciona gracias al cero y a las posiciones. Otra estrategia útil de cálculo mental es completar decenas: 8 + 15 = 8 + 2 + 13 = 10 + 13 = 23. Las calculadoras y computadores también suman con reservas, pero en sistema binario (base 2).",
     "remember": "Suma primero las unidades y, si pasan de 9, lleva 1 a las decenas."
   },
   {
     "id": "MATH_E_002",
     "title": "Tablas de multiplicar",
-    "basics": "Multiplicar es una forma rápida de sumar varias veces el mismo número. Por ejemplo, 3 × 4 significa sumar 3 cuatro veces: 3 + 3 + 3 + 3 = 12. Las tablas de multiplicar son una lista de estos resultados que conviene memorizar. Si tienes 9 cajas con 7 galletas cada una, multiplicas para saber cuántas galletas hay.",
+    "basics": "Multiplicar es una forma rápida de sumar varias veces el mismo número. Por ejemplo, 3 × 4 significa sumar el 3 cuatro veces: 3 + 3 + 3 + 3 = 12. Los números que se multiplican se llaman factores y el resultado se llama producto. El orden de los factores no altera el producto: 9 × 7 da lo mismo que 7 × 9, lo que reduce a la mitad las tablas que hay que memorizar. Las tablas de multiplicar son la lista de estos resultados básicos, del 1 × 1 al 10 × 10, y conviene saberlas de memoria. En la vida diaria, si tienes 9 cajas con 7 galletas cada una, multiplicas para saber cuántas galletas hay en total.",
+    "people": [
+      {
+        "name": "William Oughtred",
+        "bio": "William Oughtred (1574–1660) fue un matemático y clérigo inglés. En su libro “Clavis Mathematicae” (1631) introdujo el signo × para la multiplicación. También se le atribuye la invención de la regla de cálculo, un instrumento usado para hacer cálculos durante más de tres siglos, antes de las calculadoras electrónicas."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Multiplicación",
+        "meaning": "Operación que equivale a sumar un número varias veces; 9 × 7 es sumar el 9 siete veces."
+      },
+      {
+        "term": "Factor",
+        "meaning": "Cada uno de los números que se multiplican; en 9 × 7, los factores son 9 y 7."
+      },
+      {
+        "term": "Producto",
+        "meaning": "Resultado de una multiplicación; el producto de 9 × 7 es 63."
+      },
+      {
+        "term": "Propiedad conmutativa",
+        "meaning": "Regla que dice que el orden de los factores no cambia el resultado: 9 × 7 = 7 × 9."
+      }
+    ],
     "steps": [
       "9 × 7 significa sumar 9 siete veces (o 7 nueve veces).",
       "Truco: 10 × 7 = 70, y como es una vez menos, restamos 7: 70 − 7 = 63.",
       "El resultado es 63."
     ],
     "distractors": [
-      {"option": "56", "why": "56 es 8 × 7, se usó un 8 en lugar del 9."},
-      {"option": "72", "why": "72 es 9 × 8, se usó un 8 en lugar del 7."},
-      {"option": "54", "why": "54 es 9 × 6, se usó un 6 en lugar del 7."}
+      {
+        "option": "56",
+        "why": "56 es 8 × 7, se usó un 8 en lugar del 9."
+      },
+      {
+        "option": "72",
+        "why": "72 es 9 × 8, se usó un 8 en lugar del 7."
+      },
+      {
+        "option": "54",
+        "why": "54 es 9 × 6, se usó un 6 en lugar del 7."
+      }
     ],
+    "deeper": "La tabla del 9 tiene un patrón curioso: en sus resultados (9, 18, 27, 36, 45, 54, 63, 72, 81, 90), las cifras siempre suman 9, y la cifra de las decenas es uno menos que el número por el que multiplicas. Para 9 × 7, la decena es 6 y las cifras suman 9, así que el resultado es 63. Existe también el truco de los dedos: bajas el séptimo dedo y quedan 6 dedos a la izquierda y 3 a la derecha, es decir, 63. En muchos libros y computadores se usa el asterisco (*) o un punto (·) en lugar de ×, para no confundirlo con la letra x. Las tablas de multiplicar se han enseñado de memoria durante siglos porque son la base de casi todo el cálculo.",
     "remember": "Para multiplicar por 9: multiplica por 10 y resta el número una vez (70 − 7 = 63)."
   },
   {
     "id": "MATH_E_003",
     "title": "División exacta",
-    "basics": "Dividir es repartir una cantidad en partes iguales. Por ejemplo, si repartes 12 caramelos entre 3 amigos, cada uno recibe 4, porque 12 ÷ 3 = 4. La división es la operación inversa de la multiplicación: si 3 × 4 = 12, entonces 12 ÷ 3 = 4. Para dividir, puedes preguntarte: ¿qué número multiplicado por el divisor da el total?",
+    "basics": "Dividir es repartir una cantidad en partes iguales. Por ejemplo, si repartes 12 caramelos entre 3 amigos, cada uno recibe 4, porque 12 ÷ 3 = 4. El número que se reparte se llama dividendo, el número entre el que se reparte es el divisor y el resultado es el cociente. Una división es exacta cuando no sobra nada, es decir, cuando el resto es cero. La división es la operación inversa de la multiplicación: si 3 × 4 = 12, entonces 12 ÷ 3 = 4. Por eso, para dividir puedes preguntarte qué número multiplicado por el divisor da el dividendo.",
+    "people": [
+      {
+        "name": "Johann Rahn",
+        "bio": "Johann Rahn (1622–1676) fue un matemático suizo. En su libro de álgebra “Teutsche Algebra” (1659) usó el signo ÷ (llamado óbelo) para indicar la división. Gracias a la traducción de su obra al inglés, el símbolo se hizo popular en el mundo de habla inglesa y aún aparece en las calculadoras."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Dividendo",
+        "meaning": "Cantidad que se reparte o se divide; en 144 ÷ 12, el dividendo es 144."
+      },
+      {
+        "term": "Divisor",
+        "meaning": "Número de partes en que se reparte; en 144 ÷ 12, el divisor es 12."
+      },
+      {
+        "term": "Cociente",
+        "meaning": "Resultado de la división; cuánto le toca a cada parte."
+      },
+      {
+        "term": "Resto",
+        "meaning": "Lo que sobra al dividir; si el resto es 0, la división es exacta."
+      }
+    ],
     "steps": [
       "Buscamos qué número multiplicado por 12 da 144.",
       "Probamos: 12 × 12 = 144.",
-      "Por lo tanto, 144 ÷ 12 = 12."
+      "Por lo tanto, 144 ÷ 12 = 12, y el resto es 0."
     ],
     "distractors": [
-      {"option": "10", "why": "12 × 10 = 120, que es menos que 144."},
-      {"option": "11", "why": "12 × 11 = 132, todavía faltan 12 para llegar a 144."},
-      {"option": "13", "why": "12 × 13 = 156, que se pasa de 144."}
+      {
+        "option": "10",
+        "why": "12 × 10 = 120, que es menos que 144."
+      },
+      {
+        "option": "11",
+        "why": "12 × 11 = 132, todavía faltan 12 para llegar a 144."
+      },
+      {
+        "option": "13",
+        "why": "12 × 13 = 156, que se pasa de 144."
+      }
     ],
+    "deeper": "El número 144 tiene un nombre especial: una “gruesa”, que equivale a 12 docenas, y se usó mucho en el comercio antiguo. Que 144 sea 12 × 12 también lo convierte en un cuadrado perfecto. El 12 es muy práctico para repartir porque se divide exactamente entre 2, 3, 4 y 6; por eso hay 12 meses, 12 horas en la esfera del reloj y se venden huevos por docena. Hoy, además del signo ÷, la división se escribe con una barra (/) o como fracción. Dividir por cero no está permitido en matemática, porque no existe ningún número que multiplicado por 0 dé un resultado distinto de 0.",
     "remember": "Comprueba una división multiplicando: 12 × 12 = 144."
   },
   {
     "id": "MATH_E_004",
     "title": "Porcentajes",
-    "basics": "Un porcentaje es una forma de expresar una parte de un total como si el total fuera 100. El símbolo % significa “de cada 100”: el 10% es 10 de cada 100. Para calcular un porcentaje de un número, se pasa el porcentaje a decimal (dividiendo por 100) y se multiplica. Por ejemplo, si una tienda ofrece 10% de descuento en algo de $100, te descuenta $10.",
+    "basics": "Un porcentaje es una forma de expresar una parte de un total como si ese total fuera 100. El símbolo % significa “de cada 100”: el 10% es 10 de cada 100. Esto permite comparar cantidades de distinto tamaño de forma sencilla, por eso se usa tanto en descuentos, encuestas, notas e impuestos. Para calcular un porcentaje de un número, se pasa el porcentaje a decimal dividiéndolo por 100 y se multiplica por el número. Por ejemplo, el 10% pasa a ser 0,10. Si una tienda ofrece 10% de descuento en algo de $100, te descuenta $10.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Porcentaje",
+        "meaning": "Cantidad expresada como partes de cada 100; el 10% significa 10 de cada 100."
+      },
+      {
+        "term": "Número decimal",
+        "meaning": "Número con parte entera y parte fraccionaria separadas por una coma, como 0,10."
+      },
+      {
+        "term": "Total (100%)",
+        "meaning": "Cantidad completa de referencia, que siempre corresponde al 100%."
+      }
+    ],
     "steps": [
       "Pasamos 10% a decimal: 10 ÷ 100 = 0,10.",
       "Multiplicamos por la cantidad: 0,10 × 50 = 5.",
       "Atajo: el 10% de un número es dividirlo por 10, y 50 ÷ 10 = 5."
     ],
     "distractors": [
-      {"option": "10", "why": "Es confundir el 10% con el número 10; en realidad 10 es el 20% de 50."},
-      {"option": "15", "why": "15 es el 30% de 50, no el 10%."},
-      {"option": "50", "why": "50 es el total completo, o sea el 100%."}
+      {
+        "option": "10",
+        "why": "Es confundir el 10% con el número 10; en realidad 10 es el 20% de 50."
+      },
+      {
+        "option": "15",
+        "why": "15 es el 30% de 50, no el 10%."
+      },
+      {
+        "option": "50",
+        "why": "50 es el total completo, o sea el 100%."
+      }
     ],
+    "deeper": "La palabra “porcentaje” viene del latín “per centum”, que significa “por cada cien”. Ya en la antigua Roma se cobraban impuestos calculados como fracciones de cien, y el comercio medieval popularizó estos cálculos. El símbolo % surgió de abreviar a mano la expresión “per cento” durante siglos, hasta convertirse en el signo actual. El 10% es el porcentaje más fácil de calcular, y a partir de él se obtienen otros: el 20% es el doble y el 5% es la mitad. En Chile, por ejemplo, la propina sugerida en restaurantes suele ser el 10% de la cuenta.",
     "remember": "El 10% de cualquier número es ese número dividido por 10."
   },
   {
     "id": "MATH_E_005",
     "title": "Ecuaciones de primer grado",
-    "basics": "Una ecuación es una igualdad con un valor desconocido, que se representa con una letra como x. Resolverla es encontrar el número que hace que la igualdad sea verdadera. Para despejar x, se hace la operación contraria en ambos lados: si se está sumando, se resta. Es como una balanza: lo que quitas de un lado debes quitarlo del otro para que siga equilibrada.",
+    "basics": "Una ecuación es una igualdad matemática en la que hay un valor desconocido, llamado incógnita, que se representa con una letra como x. Resolver la ecuación es encontrar el número que hace que la igualdad sea verdadera. Se llama “de primer grado” porque la x no está elevada a ninguna potencia, es decir, aparece simple. Para despejar x, se hace la operación contraria en ambos lados del signo igual: si un número está sumando, se resta; si está restando, se suma. Es como una balanza en equilibrio: lo que quitas de un lado debes quitarlo también del otro para que siga equilibrada. Al final, conviene comprobar reemplazando la x por el valor encontrado.",
+    "people": [
+      {
+        "name": "René Descartes",
+        "bio": "René Descartes (1596–1650) fue un filósofo y matemático francés, famoso por la frase “pienso, luego existo”. En su obra “La Géométrie” (1637) popularizó el uso de las últimas letras del alfabeto, como x, y, z, para representar cantidades desconocidas. También creó el plano cartesiano, que une el álgebra con la geometría."
+      },
+      {
+        "name": "Al-Juarismi",
+        "bio": "Muhammad ibn Musa al-Juarismi (c. 780 – c. 850) fue un matemático persa que trabajó en Bagdad. Escribió un libro sobre cómo resolver ecuaciones del que proviene la palabra “álgebra”."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Ecuación",
+        "meaning": "Igualdad con al menos un valor desconocido, como x + 7 = 12."
+      },
+      {
+        "term": "Incógnita",
+        "meaning": "Valor desconocido de una ecuación, representado con una letra como x."
+      },
+      {
+        "term": "Despejar",
+        "meaning": "Dejar la incógnita sola a un lado del signo igual para conocer su valor."
+      },
+      {
+        "term": "Operación inversa",
+        "meaning": "Operación que deshace a otra: la resta deshace la suma y la división deshace la multiplicación."
+      }
+    ],
     "steps": [
       "La ecuación es x + 7 = 12; el 7 está sumando a x.",
       "Restamos 7 en ambos lados: x = 12 − 7.",
       "x = 5. Comprobación: 5 + 7 = 12."
     ],
     "distractors": [
-      {"option": "3", "why": "3 + 7 = 10, no 12."},
-      {"option": "4", "why": "4 + 7 = 11, no 12."},
-      {"option": "6", "why": "6 + 7 = 13, que se pasa de 12."}
+      {
+        "option": "3",
+        "why": "3 + 7 = 10, no 12."
+      },
+      {
+        "option": "4",
+        "why": "4 + 7 = 11, no 12."
+      },
+      {
+        "option": "6",
+        "why": "6 + 7 = 13, que se pasa de 12."
+      }
     ],
+    "deeper": "Las ecuaciones existen desde hace miles de años: los antiguos egipcios y babilonios resolvían problemas de este tipo, aunque los escribían con palabras y no con letras. El libro de al-Juarismi, escrito en Bagdad en el siglo IX, explicaba cómo “restaurar” y “equilibrar” ecuaciones; la palabra árabe “al-jabr” (restauración) dio origen a “álgebra”. El uso de letras para las incógnitas se generalizó en Europa entre los siglos XVI y XVII, y Descartes fijó la costumbre de usar la x. Hoy las ecuaciones se usan en todo: calcular presupuestos, programar videojuegos o diseñar puentes. La idea de la balanza es tan útil que muchos profesores la usan con balanzas reales para enseñarla.",
     "remember": "Lo que suma pasa restando al otro lado: x = 12 − 7."
   },
   {
     "id": "MATH_E_006",
     "title": "Área del rectángulo",
-    "basics": "El área es la cantidad de superficie que ocupa una figura, y se mide en unidades cuadradas como cm². Un rectángulo es una figura de cuatro lados con ángulos rectos, donde los lados opuestos son iguales. Su área se calcula multiplicando la base por la altura. Es como contar cuántos cuadraditos de 1 cm × 1 cm caben dentro de la figura.",
+    "basics": "El área es la cantidad de superficie que ocupa una figura plana, es decir, cuánto espacio cubre por dentro. Se mide en unidades cuadradas, como el centímetro cuadrado (cm²), que es un cuadradito de 1 cm por lado. Un rectángulo es una figura de cuatro lados con cuatro ángulos rectos, en la que los lados opuestos miden lo mismo. Su área se calcula multiplicando la base por la altura. Esto equivale a contar cuántos cuadraditos de 1 cm × 1 cm caben dentro de la figura: 4 columnas de 5 cuadraditos son 20 cuadraditos. No hay que confundir el área con el perímetro, que es la medida del borde.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Área",
+        "meaning": "Medida de la superficie que ocupa una figura plana; se expresa en unidades cuadradas como cm²."
+      },
+      {
+        "term": "Rectángulo",
+        "meaning": "Figura de cuatro lados con cuatro ángulos rectos y lados opuestos iguales."
+      },
+      {
+        "term": "Perímetro",
+        "meaning": "Longitud total del borde de una figura; se obtiene sumando sus lados."
+      },
+      {
+        "term": "Centímetro cuadrado (cm²)",
+        "meaning": "Unidad de área equivalente a un cuadrado de 1 cm de lado."
+      }
+    ],
     "steps": [
       "La fórmula es: área = base × altura.",
       "Reemplazamos: 4 cm × 5 cm.",
-      "Área = 20 cm²."
+      "Área = 20 cm², es decir, caben 20 cuadraditos de 1 cm de lado."
     ],
     "distractors": [
-      {"option": "9 cm²", "why": "Es sumar la base y la altura (4 + 5) en lugar de multiplicarlas."},
-      {"option": "18 cm²", "why": "Es el perímetro, 2 × (4 + 5) = 18, que mide el borde y no la superficie."},
-      {"option": "25 cm²", "why": "Es 5 × 5, el área de un cuadrado de lado 5, no de este rectángulo."}
+      {
+        "option": "9 cm²",
+        "why": "Es sumar la base y la altura (4 + 5) en lugar de multiplicarlas."
+      },
+      {
+        "option": "18 cm²",
+        "why": "Es el perímetro, 2 × (4 + 5) = 18, que mide el borde y no la superficie."
+      },
+      {
+        "option": "25 cm²",
+        "why": "Es 5 × 5, el área de un cuadrado de lado 5, no de este rectángulo."
+      }
     ],
+    "deeper": "Calcular áreas es una de las aplicaciones más antiguas de la matemática: en el antiguo Egipto, cada vez que el río Nilo se desbordaba, había que volver a medir los terrenos de cultivo. De hecho, la palabra “geometría” significa “medida de la tierra” en griego. Hoy el área se usa para calcular cuánta pintura necesitas para una pared, cuánto piso comprar o el tamaño de un departamento en metros cuadrados (m²). Muchas fórmulas de área se basan en el rectángulo: el área de un triángulo, por ejemplo, es la mitad de la de un rectángulo con la misma base y altura. Las pantallas de televisores y celulares también se describen por su forma rectangular y su diagonal.",
     "remember": "Área del rectángulo = base × altura, en unidades cuadradas."
   },
   {
     "id": "MATH_E_007",
     "title": "Polígonos",
-    "basics": "Un polígono es una figura plana cerrada formada por segmentos rectos llamados lados. Los polígonos se nombran según su número de lados, usando prefijos griegos: tri (3), penta (5), hexa (6), hepta (7), octo (8). Por ejemplo, un triángulo tiene 3 lados y un pentágono tiene 5. Las celdas de un panal de abejas tienen forma de hexágono.",
+    "basics": "Un polígono es una figura plana y cerrada formada por segmentos de recta llamados lados. Los puntos donde se unen dos lados se llaman vértices, y un polígono tiene tantos vértices como lados. Los polígonos se nombran según su número de lados usando prefijos griegos: tri (3), tetra (4), penta (5), hexa (6), hepta (7) y octo (8). Por ejemplo, un triángulo tiene 3 lados, un pentágono tiene 5 y un hexágono tiene 6. Si todos sus lados y ángulos son iguales, se llama polígono regular. Un ejemplo de hexágonos en la naturaleza son las celdas de un panal de abejas.",
+    "people": [
+      {
+        "name": "Papo de Alejandría",
+        "bio": "Papo de Alejandría (c. 290 – c. 350) fue un matemático griego que vivió en Egipto, en la época romana. En su obra “Colección matemática” elogió la “inteligencia geométrica” de las abejas, observando que los hexágonos permiten guardar más miel usando menos cera que otras formas."
+      },
+      {
+        "name": "Thomas Hales",
+        "bio": "Thomas Hales (nacido en 1958) es un matemático estadounidense que en 1999 demostró la llamada “conjetura del panal”: los hexágonos son la forma más eficiente de dividir un plano en celdas de igual área con el menor perímetro total."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Polígono",
+        "meaning": "Figura plana cerrada formada por segmentos rectos, como el triángulo o el hexágono."
+      },
+      {
+        "term": "Vértice",
+        "meaning": "Punto donde se unen dos lados de un polígono; es como una “esquina”."
+      },
+      {
+        "term": "Hexágono",
+        "meaning": "Polígono de 6 lados y 6 vértices; el prefijo “hexa” significa seis."
+      },
+      {
+        "term": "Polígono regular",
+        "meaning": "Polígono con todos sus lados y todos sus ángulos iguales."
+      }
+    ],
     "steps": [
       "El prefijo “hexa” significa seis.",
       "Por lo tanto, un hexágono es un polígono de 6 lados.",
       "La respuesta es 6."
     ],
     "distractors": [
-      {"option": "5", "why": "5 lados corresponde al pentágono."},
-      {"option": "7", "why": "7 lados corresponde al heptágono."},
-      {"option": "8", "why": "8 lados corresponde al octágono, como una señal de “PARE”."}
+      {
+        "option": "5",
+        "why": "5 lados corresponde al pentágono."
+      },
+      {
+        "option": "7",
+        "why": "7 lados corresponde al heptágono."
+      },
+      {
+        "option": "8",
+        "why": "8 lados corresponde al octágono, como una señal de “PARE”."
+      }
     ],
+    "deeper": "Los hexágonos aparecen en muchos lugares: los panales, los copos de nieve (que tienen simetría de seis puntas), algunas tuercas y tornillos y hasta las columnas de roca volcánica de la Calzada del Gigante, en Irlanda del Norte. La razón es que los hexágonos regulares encajan perfectamente sin dejar huecos, igual que los cuadrados y los triángulos equiláteros, pero usando menos borde para encerrar la misma área. La idea de que las abejas eligen la forma más eficiente se discutió durante siglos y recién fue demostrada en 1999. En química, la molécula de benceno se representa con un anillo hexagonal. También el grafeno, un material muy resistente, tiene sus átomos ordenados en hexágonos.",
     "remember": "Hexa = 6, como las celdas de un panal de abejas."
   },
   {
     "id": "MATH_E_008",
     "title": "Porcentajes",
-    "basics": "Un porcentaje indica cuántas partes de cada 100 tomamos de un total. Para calcularlo, se pasa a decimal dividiendo por 100 y se multiplica por la cantidad. Algunos porcentajes tienen atajos: el 50% es la mitad, y el 25% es la cuarta parte. Por ejemplo, el 25% de una pizza de 8 trozos son 2 trozos.",
+    "basics": "Un porcentaje indica cuántas partes de cada 100 tomamos de un total. El símbolo % se lee “por ciento”, así que el 25% significa 25 de cada 100. Para calcular un porcentaje de un número, se pasa el porcentaje a decimal dividiéndolo por 100 y se multiplica por la cantidad. Algunos porcentajes tienen atajos muy útiles: el 50% es la mitad, el 25% es la cuarta parte y el 10% es la décima parte. Por ejemplo, el 25% de una pizza de 8 trozos son 2 trozos, porque 8 ÷ 4 = 2. Conocer estos atajos permite hacer cálculos rápidos de cabeza, por ejemplo en las ofertas de una tienda.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Porcentaje",
+        "meaning": "Forma de expresar una parte de un total como partes de cada 100."
+      },
+      {
+        "term": "Fracción equivalente",
+        "meaning": "Fracción que representa la misma cantidad que otra; 25% equivale a 25/100, que es igual a 1/4."
+      },
+      {
+        "term": "Cuarta parte",
+        "meaning": "Cada una de las 4 partes iguales en que se divide un total; se obtiene dividiendo por 4."
+      }
+    ],
     "steps": [
       "Pasamos 25% a decimal: 25 ÷ 100 = 0,25.",
       "Multiplicamos: 0,25 × 200 = 50.",
       "Atajo: 25% es un cuarto, y 200 ÷ 4 = 50."
     ],
     "distractors": [
-      {"option": "25", "why": "Es confundir el 25% con el número 25; en realidad 25 es el 12,5% de 200."},
-      {"option": "75", "why": "75 es el 37,5% de 200; quizás se confundió con 75% o se sumaron porcentajes."},
-      {"option": "100", "why": "100 es la mitad de 200, es decir, el 50%."}
+      {
+        "option": "25",
+        "why": "Es confundir el 25% con el número 25; en realidad 25 es el 12,5% de 200."
+      },
+      {
+        "option": "75",
+        "why": "75 es el 37,5% de 200; quizás se confundió con 75% o se sumaron porcentajes."
+      },
+      {
+        "option": "100",
+        "why": "100 es la mitad de 200, es decir, el 50%."
+      }
     ],
+    "deeper": "Una propiedad curiosa de los porcentajes es que se pueden invertir: el 25% de 200 es igual al 200% de 25, y ambos dan 50. Esto sirve para hacer cálculos difíciles de forma fácil: el 8% de 50 es lo mismo que el 50% de 8, que es 4. Los porcentajes se usan en todas partes: en las tasas de interés de los bancos, en el IVA de las boletas, en los resultados de elecciones y en la batería del celular. En estadística, se usan para comparar grupos de distinto tamaño de forma justa. Entender bien los porcentajes ayuda a tomar mejores decisiones de compra y a no dejarse engañar por publicidad confusa.",
     "remember": "25% es la cuarta parte: divide por 4."
   },
   {
     "id": "MATH_E_009",
     "title": "Secuencias aritméticas",
-    "basics": "Una secuencia es una lista de números que siguen una regla. En una secuencia aritmética, cada número se obtiene sumando siempre la misma cantidad al anterior, llamada diferencia. Para descubrir la regla, resta dos números seguidos. Por ejemplo, 5, 10, 15, 20 aumenta de 5 en 5.",
+    "basics": "Una secuencia o sucesión es una lista ordenada de números que siguen una regla. Cada número de la lista se llama término. En una secuencia aritmética, cada término se obtiene sumando siempre la misma cantidad al anterior; esa cantidad fija se llama diferencia. Para descubrir la regla, basta con restar dos términos seguidos: si siempre da lo mismo, encontraste la diferencia. Por ejemplo, en 5, 10, 15, 20 la diferencia es 5, así que el siguiente término es 25. Los números pares (2, 4, 6, 8...) forman una secuencia aritmética de diferencia 2.",
+    "people": [
+      {
+        "name": "Carl Friedrich Gauss",
+        "bio": "Carl Friedrich Gauss (1777–1855) fue un matemático alemán, considerado uno de los más grandes de la historia y apodado “el príncipe de las matemáticas”. Según una anécdota muy conocida, de niño sumó rápidamente los números del 1 al 100 agrupándolos en parejas que suman 101 (1 + 100, 2 + 99...), obteniendo 50 × 101 = 5050. Ese razonamiento es la base de la fórmula para sumar los términos de una secuencia aritmética."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Secuencia (sucesión)",
+        "meaning": "Lista ordenada de números que siguen una regla."
+      },
+      {
+        "term": "Término",
+        "meaning": "Cada uno de los números que forman una secuencia."
+      },
+      {
+        "term": "Diferencia",
+        "meaning": "Cantidad fija que se suma para pasar de un término al siguiente en una secuencia aritmética."
+      }
+    ],
     "steps": [
       "Restamos números seguidos: 4 − 2 = 2, 6 − 4 = 2, 8 − 6 = 2.",
       "La regla es sumar 2 cada vez.",
       "El siguiente número es 8 + 2 = 10."
     ],
     "distractors": [
-      {"option": "9", "why": "Suma solo 1, pero la secuencia aumenta de 2 en 2."},
-      {"option": "11", "why": "Suma 3, rompiendo la regla de sumar 2."},
-      {"option": "12", "why": "Suma 4, lo que se salta el número 10."}
+      {
+        "option": "9",
+        "why": "Suma solo 1, pero la secuencia aumenta de 2 en 2."
+      },
+      {
+        "option": "11",
+        "why": "Suma 3, rompiendo la regla de sumar 2."
+      },
+      {
+        "option": "12",
+        "why": "Suma 4, lo que se salta el número 10."
+      }
     ],
+    "deeper": "Las secuencias aritméticas aparecen en muchas situaciones: los asientos de un teatro que aumentan de a dos por fila, un ahorro fijo cada semana o la numeración de las casas de un lado de la calle. Con una fórmula se puede encontrar cualquier término sin escribir todos: el término número n es el primero más (n − 1) veces la diferencia. En esta secuencia, el término 100 sería 2 + 99 × 2 = 200. Gracias al truco atribuido a Gauss, también se puede sumar una secuencia completa rápidamente: la suma de 2 + 4 + ... + 200 es 100 × (2 + 200) ÷ 2 = 10.100. Las secuencias son la puerta de entrada al estudio de patrones, una de las ideas centrales de la matemática.",
     "remember": "Resta dos términos seguidos para encontrar cuánto aumenta la secuencia."
   },
   {
     "id": "MATH_E_010",
     "title": "Perímetro del cuadrado",
-    "basics": "El perímetro es la longitud total del borde de una figura, es decir, la suma de todos sus lados. Un cuadrado tiene 4 lados iguales, así que su perímetro es 4 veces la medida de un lado. El perímetro se mide en unidades de longitud, como cm, no en cm². Por ejemplo, si quieres poner una cinta alrededor de un marco cuadrado, necesitas saber su perímetro.",
+    "basics": "El perímetro es la longitud total del borde de una figura, es decir, la suma de todos sus lados. Imagina que caminas alrededor de un terreno: la distancia total que recorres es su perímetro. Un cuadrado es un polígono con 4 lados iguales y 4 ángulos rectos. Como sus cuatro lados miden lo mismo, su perímetro es 4 veces la medida de un lado. El perímetro se mide en unidades de longitud, como centímetros (cm) o metros (m), y no en unidades cuadradas. Por ejemplo, si quieres poner una cinta alrededor de un marco cuadrado, necesitas saber su perímetro.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Perímetro",
+        "meaning": "Longitud total del contorno de una figura; se obtiene sumando todos sus lados."
+      },
+      {
+        "term": "Cuadrado",
+        "meaning": "Figura de cuatro lados iguales y cuatro ángulos rectos."
+      },
+      {
+        "term": "Unidad de longitud",
+        "meaning": "Medida para distancias, como el centímetro o el metro; no lleva el exponente ² del área."
+      }
+    ],
     "steps": [
       "Un cuadrado tiene 4 lados iguales de 6 cm.",
       "Perímetro = 4 × lado = 4 × 6.",
       "Perímetro = 24 cm."
     ],
     "distractors": [
-      {"option": "12 cm", "why": "Suma solo 2 lados (6 + 6), faltan los otros dos."},
-      {"option": "18 cm", "why": "Suma solo 3 lados (6 + 6 + 6)."},
-      {"option": "36 cm", "why": "Es 6 × 6, que corresponde al área (36 cm²), no al perímetro."}
+      {
+        "option": "12 cm",
+        "why": "Suma solo 2 lados (6 + 6), faltan los otros dos."
+      },
+      {
+        "option": "18 cm",
+        "why": "Suma solo 3 lados (6 + 6 + 6)."
+      },
+      {
+        "option": "36 cm",
+        "why": "Es 6 × 6, que corresponde al área (36 cm²), no al perímetro."
+      }
     ],
+    "deeper": "La palabra “perímetro” viene del griego “peri” (alrededor) y “metron” (medida): literalmente, “medida de alrededor”. El perímetro se usa para calcular cuánta reja se necesita para cercar un jardín, cuánto zócalo poner en una habitación o cuánto mide una pista de atletismo. Un dato interesante es que figuras con el mismo perímetro pueden tener áreas distintas: entre todos los rectángulos con perímetro 24 cm, el cuadrado de 6 cm de lado es el que encierra más área (36 cm²). Y si se permite cualquier forma, el círculo es la figura que encierra más área con un mismo perímetro. Por eso muchas construcciones y recipientes tienden a formas redondeadas o cuadradas.",
     "remember": "Perímetro = suma de los lados; en el cuadrado, 4 × lado."
   },
   {
     "id": "MATH_E_011",
     "title": "La mitad",
-    "basics": "La mitad de una cantidad es cada una de las dos partes iguales en que se divide. Para obtenerla, se divide por 2. Por ejemplo, si partes una barra de chocolate de 10 cuadritos en dos partes iguales, cada mitad tiene 5. Un truco es partir el número en partes fáciles y sacar la mitad de cada una.",
+    "basics": "La mitad de una cantidad es cada una de las dos partes iguales en que se divide. Para obtenerla, se divide la cantidad por 2. Por ejemplo, si partes una barra de chocolate de 10 cuadritos en dos partes iguales, cada mitad tiene 5 cuadritos. La mitad también se puede escribir como la fracción 1/2, como el decimal 0,5 o como el porcentaje 50%. Un truco de cálculo mental es separar el número en partes fáciles, sacar la mitad de cada una y luego sumarlas. Para comprobar, se suma la mitad dos veces y debe dar el número original.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Mitad",
+        "meaning": "Cada una de las dos partes iguales de un todo; se obtiene dividiendo por 2."
+      },
+      {
+        "term": "Fracción 1/2",
+        "meaning": "Forma de escribir “una de dos partes iguales”, es decir, la mitad."
+      },
+      {
+        "term": "Descomposición",
+        "meaning": "Separar un número en partes más fáciles de calcular, como 90 = 80 + 10."
+      }
+    ],
     "steps": [
       "Mitad significa dividir por 2: 90 ÷ 2.",
       "Separamos 90 en 80 + 10; la mitad de 80 es 40 y la de 10 es 5.",
-      "40 + 5 = 45."
+      "40 + 5 = 45. Comprobación: 45 + 45 = 90."
     ],
     "distractors": [
-      {"option": "40", "why": "Es la mitad de 80, no de 90; 40 + 40 = 80."},
-      {"option": "35", "why": "35 + 35 = 70, no 90."},
-      {"option": "50", "why": "Es la mitad de 100; 50 + 50 = 100."}
+      {
+        "option": "40",
+        "why": "Es la mitad de 80, no de 90; 40 + 40 = 80."
+      },
+      {
+        "option": "35",
+        "why": "35 + 35 = 70, no 90."
+      },
+      {
+        "option": "50",
+        "why": "Es la mitad de 100; 50 + 50 = 100."
+      }
     ],
+    "deeper": "Dividir por 2 es una de las operaciones más antiguas y naturales: los antiguos egipcios multiplicaban usando duplicaciones y mitades sucesivas, un método que todavía se enseña como curiosidad. Los computadores también trabajan con mitades y dobles, porque usan el sistema binario, basado en el número 2. Una propiedad útil es que solo los números pares tienen mitades enteras; la mitad de un número impar siempre termina en ,5, como la mitad de 9, que es 4,5. En la vida diaria calculamos mitades constantemente: repartir una cuenta entre dos, cortar una receta a la mitad o calcular el 50% de descuento. El 90 tiene además otra relación con la mitad: un ángulo de 90° es la mitad de un ángulo llano de 180°.",
     "remember": "Comprueba la mitad sumándola dos veces: 45 + 45 = 90."
   },
   {
     "id": "MATH_E_012",
     "title": "Multiplicación en problemas",
-    "basics": "Cuando compras varias unidades de un mismo producto con el mismo precio, el total se calcula multiplicando el precio por la cantidad. Esto es más rápido que sumar el precio una y otra vez. Por ejemplo, 3 helados de $4 cuestan 3 × 4 = $12. La clave en los problemas es identificar qué se repite y cuántas veces.",
+    "basics": "Muchos problemas de la vida diaria se resuelven multiplicando. Cuando compras varias unidades de un mismo producto con el mismo precio, el total se calcula multiplicando el precio de una unidad por la cantidad de unidades. Esto es más rápido que sumar el precio una y otra vez: 2 + 2 + 2 + 2 + 2 es lo mismo que 5 × 2. Por ejemplo, 3 helados de $4 cuestan 3 × 4 = $12. La clave para resolver estos problemas es identificar qué valor se repite y cuántas veces se repite. Una pista típica en el enunciado son palabras como “cada uno”, “por unidad” o “cada”.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Precio unitario",
+        "meaning": "Lo que cuesta una sola unidad de un producto; aquí, $2 por lápiz."
+      },
+      {
+        "term": "Total",
+        "meaning": "Resultado final de juntar todas las cantidades; lo que se paga en la caja."
+      },
+      {
+        "term": "Enunciado",
+        "meaning": "Texto del problema que entrega los datos y la pregunta que hay que responder."
+      }
+    ],
     "steps": [
       "Cada lápiz cuesta $2 y se compran 5 lápices.",
       "Total = cantidad × precio = 5 × 2.",
       "Total = $10."
     ],
     "distractors": [
-      {"option": "$7", "why": "Suma 5 + 2 en lugar de multiplicar."},
-      {"option": "$8", "why": "Sería el precio de solo 4 lápices."},
-      {"option": "$12", "why": "Sería el precio de 6 lápices."}
+      {
+        "option": "$7",
+        "why": "Suma 5 + 2 en lugar de multiplicar."
+      },
+      {
+        "option": "$8",
+        "why": "Sería el precio de solo 4 lápices."
+      },
+      {
+        "option": "$12",
+        "why": "Sería el precio de 6 lápices."
+      }
     ],
+    "deeper": "En los supermercados se muestra a menudo el “precio por unidad” o “precio por kilo”, justamente para que podamos comparar productos multiplicando y dividiendo. Por ejemplo, un pack de 5 lápices a $9 conviene más que comprarlos sueltos a $2, porque así cada uno sale a $1,80. Este tipo de problemas se llama de proporcionalidad directa: si compras el doble de lápices, pagas el doble. Las planillas de cálculo, como Excel, hacen este tipo de multiplicaciones automáticamente en boletas y facturas. Leer bien el enunciado y fijarse si se pide sumar o multiplicar es la habilidad más importante en estos ejercicios.",
     "remember": "Mismo precio repetido = multiplica precio × cantidad."
   },
   {
     "id": "MATH_E_013",
     "title": "Números primos",
-    "basics": "Un número primo es un número natural mayor que 1 que solo se puede dividir exactamente por 1 y por sí mismo. Por ejemplo, 7 es primo porque solo 1 y 7 lo dividen sin resto. En cambio, 6 no es primo, porque también se divide por 2 y por 3; a esos números se les llama compuestos. Para saber si un número es primo, prueba dividirlo por 2, 3, 5, 7, etc.",
+    "basics": "Un número primo es un número natural mayor que 1 que solo se puede dividir exactamente por 1 y por sí mismo. Por ejemplo, 7 es primo porque solo 1 y 7 lo dividen sin dejar resto. En cambio, 6 no es primo, porque también se divide por 2 y por 3; a esos números se les llama compuestos. El número 1 no se considera primo ni compuesto. Los primeros primos son 2, 3, 5, 7, 11, 13, 17, 19, 23 y 29, y el 2 es el único primo par. Para saber si un número es primo, se prueba dividirlo por los primos pequeños (2, 3, 5, 7...) y si ninguno lo divide exactamente, es primo.",
+    "people": [
+      {
+        "name": "Euclides",
+        "bio": "Euclides (c. 300 a. C.) fue un matemático griego que trabajó en Alejandría, Egipto. En su obra “Elementos”, uno de los libros más influyentes de la historia, demostró que existen infinitos números primos. Su demostración se sigue enseñando hoy porque es breve y elegante."
+      },
+      {
+        "name": "Eratóstenes de Cirene",
+        "bio": "Eratóstenes de Cirene (c. 276 – c. 194 a. C.) fue un sabio griego, director de la Biblioteca de Alejandría. Ideó la “criba de Eratóstenes”, un método para encontrar todos los primos hasta cierto número tachando los múltiplos de cada primo, y también calculó con buena aproximación el tamaño de la Tierra."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Número primo",
+        "meaning": "Número natural mayor que 1 que solo es divisible por 1 y por sí mismo, como 17."
+      },
+      {
+        "term": "Número compuesto",
+        "meaning": "Número mayor que 1 que tiene más de dos divisores, como 15 (divisible por 1, 3, 5 y 15)."
+      },
+      {
+        "term": "Divisor",
+        "meaning": "Número que divide a otro exactamente, sin dejar resto."
+      }
+    ],
     "steps": [
       "Revisamos cada opción buscando divisores distintos de 1 y del mismo número.",
       "9 = 3 × 3, 15 = 3 × 5 y 21 = 3 × 7: todos tienen otros divisores.",
       "17 no se divide exactamente por 2, 3 ni ningún otro número salvo 1 y 17, así que es primo."
     ],
     "distractors": [
-      {"option": "9", "why": "9 se divide por 3 (9 = 3 × 3), así que es compuesto."},
-      {"option": "15", "why": "15 se divide por 3 y por 5, así que es compuesto."},
-      {"option": "21", "why": "21 se divide por 3 y por 7, así que es compuesto."}
+      {
+        "option": "9",
+        "why": "9 se divide por 3 (9 = 3 × 3), así que es compuesto."
+      },
+      {
+        "option": "15",
+        "why": "15 se divide por 3 y por 5, así que es compuesto."
+      },
+      {
+        "option": "21",
+        "why": "21 se divide por 3 y por 7, así que es compuesto."
+      }
     ],
+    "deeper": "Los números primos son como los “ladrillos” de los números: todo número natural mayor que 1 se puede escribir como un producto de primos de una única forma, por ejemplo 60 = 2 × 2 × 3 × 5. Hace más de dos mil años, Euclides demostró que nunca se acaban: siempre hay un primo más grande. Hoy los primos son fundamentales para la seguridad en internet, porque muchos sistemas de cifrado se basan en que es muy difícil descomponer números enormes en sus factores primos. Cada cierto tiempo se descubre un nuevo “primo más grande conocido”, con millones de cifras, usando redes de computadores. Aún hay preguntas sin resolver sobre ellos, como si existen infinitas parejas de primos gemelos (que se diferencian en 2, como 17 y 19).",
     "remember": "Primo = solo se divide por 1 y por sí mismo."
   },
   {
     "id": "MATH_E_014",
     "title": "Resta con canje",
-    "basics": "Restar es quitar una cantidad a otra para saber cuánto queda. Cuando la cifra de arriba es menor que la de abajo, se pide prestada una decena a la columna de la izquierda; a esto se le llama canje o reserva. Un truco para restar desde 100 es pensar cuánto falta para completar 100. Por ejemplo, si tienes $100 y gastas $37, te quedan $63.",
+    "basics": "Restar es quitar una cantidad a otra para saber cuánto queda, o para saber cuánto falta para llegar a cierto número. El número del que se quita se llama minuendo, el que se quita es el sustraendo y el resultado es la diferencia. Cuando en una columna la cifra de arriba es menor que la de abajo, se pide prestada una decena a la columna de la izquierda; a esto se le llama canje o reserva. Un truco para restar desde 100 es pensar cuánto falta para completar 100, contando hacia adelante. Por ejemplo, si tienes $100 y gastas $37, te quedan $63. La resta se puede comprobar con una suma: diferencia + sustraendo = minuendo.",
+    "people": [
+      {
+        "name": "Johannes Widmann",
+        "bio": "Johannes Widmann (c. 1460 – después de 1498) fue un matemático alemán. En su libro de aritmética comercial publicado en 1489 aparecen impresos por primera vez los signos + y −, que usaba para indicar excesos y faltantes en las mercancías. Con el tiempo, esos signos se convirtieron en los símbolos universales de la suma y la resta."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Minuendo",
+        "meaning": "Número del que se resta; en 100 − 37, el minuendo es 100."
+      },
+      {
+        "term": "Sustraendo",
+        "meaning": "Número que se resta; en 100 − 37, el sustraendo es 37."
+      },
+      {
+        "term": "Diferencia",
+        "meaning": "Resultado de una resta; en 100 − 37, la diferencia es 63."
+      },
+      {
+        "term": "Canje",
+        "meaning": "Préstamo de una decena (o centena) desde la columna de la izquierda cuando la cifra de arriba es menor."
+      }
+    ],
     "steps": [
       "Pensamos cuánto le falta a 37 para llegar a 100.",
       "De 37 a 40 faltan 3, y de 40 a 100 faltan 60.",
-      "3 + 60 = 63, así que 100 − 37 = 63."
+      "3 + 60 = 63, así que 100 − 37 = 63. Comprobación: 63 + 37 = 100."
     ],
     "distractors": [
-      {"option": "67", "why": "Es 100 − 33; se equivoca en las unidades al hacer el canje."},
-      {"option": "73", "why": "Es 100 − 27; se equivoca en las decenas al pedir prestado."},
-      {"option": "53", "why": "Es 100 − 47; resta una decena de más."}
+      {
+        "option": "67",
+        "why": "Es 100 − 33; se equivoca en las unidades al hacer el canje."
+      },
+      {
+        "option": "73",
+        "why": "Es 100 − 27; se equivoca en las decenas al pedir prestado."
+      },
+      {
+        "option": "53",
+        "why": "Es 100 − 47; resta una decena de más."
+      }
     ],
+    "deeper": "El método de “contar hacia adelante” es el que usan muchos cajeros para dar el vuelto: si pagas con $100 algo de $37, van sumando monedas hasta llegar a 100. Otro truco para restar desde 100 es el de “complemento”: las decenas suman 9 y las unidades suman 10; en 37 y 63, 3 + 6 = 9 y 7 + 3 = 10. Los signos + y − que hoy parecen tan naturales tienen poco más de 500 años en forma impresa; antes se escribían palabras como “plus” y “minus” o sus abreviaturas. La resta también da origen a los números negativos, que aparecen cuando restamos un número mayor a uno menor, como en 37 − 100 = −63. Las temperaturas bajo cero y las deudas son ejemplos cotidianos de números negativos.",
     "remember": "Comprueba sumando: 63 + 37 = 100."
   },
   {
     "id": "MATH_E_015",
     "title": "Tipos de ángulos",
-    "basics": "Un ángulo es la abertura entre dos líneas que se unen en un punto, y se mide en grados (°). Una vuelta completa mide 360°. Un ángulo recto mide 90°, es un cuarto de vuelta, como la esquina de una hoja de papel o de una puerta. Un ángulo de 180° es una línea recta (ángulo llano).",
+    "basics": "Un ángulo es la abertura que se forma entre dos líneas (llamadas lados) que se unen en un punto (llamado vértice). Los ángulos se miden en grados, que se escriben con el símbolo °, usando un instrumento llamado transportador. Una vuelta completa mide 360°. Un ángulo recto mide exactamente 90°, es decir, un cuarto de vuelta, como la esquina de una hoja de papel, de una puerta o de una baldosa. Los ángulos menores que 90° se llaman agudos, los que están entre 90° y 180° se llaman obtusos, y uno de 180° forma una línea recta y se llama llano. Cuando dos rectas forman un ángulo recto, se dice que son perpendiculares.",
+    "people": [
+      {
+        "name": "Euclides",
+        "bio": "Euclides (c. 300 a. C.) fue un matemático griego de Alejandría, autor de “Elementos”, la obra que organizó la geometría durante más de dos mil años. Allí definió el ángulo recto como el que se forma cuando una recta, al cortar a otra, crea dos ángulos iguales a ambos lados, y estableció como postulado que todos los ángulos rectos son iguales entre sí."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Ángulo",
+        "meaning": "Abertura entre dos semirrectas que parten de un mismo punto llamado vértice."
+      },
+      {
+        "term": "Grado (°)",
+        "meaning": "Unidad para medir ángulos; una vuelta completa tiene 360 grados."
+      },
+      {
+        "term": "Ángulo recto",
+        "meaning": "Ángulo de exactamente 90°, un cuarto de vuelta."
+      },
+      {
+        "term": "Perpendicular",
+        "meaning": "Se dice de dos rectas que se cortan formando ángulos rectos."
+      }
+    ],
     "steps": [
       "Un ángulo recto es la esquina perfecta de un cuadrado.",
       "Equivale a un cuarto de vuelta: 360° ÷ 4.",
       "Mide exactamente 90°."
     ],
     "distractors": [
-      {"option": "45°", "why": "Es la mitad de un ángulo recto, un ángulo agudo."},
-      {"option": "180°", "why": "Es un ángulo llano, forma una línea recta (dos ángulos rectos)."},
-      {"option": "360°", "why": "Es una vuelta completa, cuatro ángulos rectos."}
+      {
+        "option": "45°",
+        "why": "Es la mitad de un ángulo recto, un ángulo agudo."
+      },
+      {
+        "option": "180°",
+        "why": "Es un ángulo llano, forma una línea recta (dos ángulos rectos)."
+      },
+      {
+        "option": "360°",
+        "why": "Es una vuelta completa, cuatro ángulos rectos."
+      }
     ],
+    "deeper": "La costumbre de dividir la vuelta en 360 partes viene de la antigua Babilonia, que usaba un sistema de numeración en base 60. El número 360 es muy práctico porque se puede dividir exactamente por 2, 3, 4, 5, 6, 8, 9, 10, 12 y muchos otros números. Los ángulos rectos son esenciales en la construcción: los albañiles usan una escuadra para asegurarse de que muros y pisos queden “a escuadra”. Un truco antiguo para formar un ángulo recto sin instrumentos es usar una cuerda con nudos que forme un triángulo de lados 3, 4 y 5. En matemática avanzada también se usa otra unidad, el radián, en la que un ángulo recto mide π/2.",
     "remember": "Recto = 90°, la esquina de una hoja."
   },
   {
     "id": "MATH_E_016",
     "title": "Ecuaciones con multiplicación",
-    "basics": "En álgebra, escribir 3x significa “3 multiplicado por x”. Para despejar x cuando está multiplicada por un número, se divide ambos lados de la ecuación por ese número. Es la operación contraria a multiplicar. Por ejemplo, si 4 cuadernos iguales cuestan $20, cada uno cuesta 20 ÷ 4 = $5.",
+    "basics": "En álgebra, cuando un número y una letra se escriben juntos, como 3x, significa “3 multiplicado por x”; el número 3 se llama coeficiente. Una ecuación como 3x = 21 pregunta: ¿qué número, multiplicado por 3, da 21? Para despejar x cuando está multiplicada por un número, se dividen ambos lados de la ecuación por ese número. Esto funciona porque la división es la operación contraria a la multiplicación, y aplicarla a ambos lados mantiene la igualdad. Por ejemplo, si 4 cuadernos iguales cuestan $20, cada uno cuesta 20 ÷ 4 = $5. Al final, siempre conviene comprobar el resultado reemplazándolo en la ecuación.",
+    "people": [
+      {
+        "name": "René Descartes",
+        "bio": "René Descartes (1596–1650) fue un filósofo y matemático francés. En “La Géométrie” (1637) usó las primeras letras del alfabeto para los valores conocidos y las últimas, como x, para las incógnitas, una costumbre que seguimos usando. También es el creador del plano cartesiano, que lleva su nombre."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Coeficiente",
+        "meaning": "Número que multiplica a una letra en una expresión algebraica; en 3x, el coeficiente es 3."
+      },
+      {
+        "term": "Incógnita",
+        "meaning": "Valor desconocido que se busca en una ecuación, representado por una letra como x."
+      },
+      {
+        "term": "Despejar",
+        "meaning": "Aislar la incógnita a un lado de la igualdad aplicando operaciones inversas."
+      }
+    ],
     "steps": [
       "La ecuación 3x = 21 significa que 3 veces x es 21.",
       "Dividimos ambos lados por 3: x = 21 ÷ 3.",
       "x = 7. Comprobación: 3 × 7 = 21."
     ],
     "distractors": [
-      {"option": "5", "why": "3 × 5 = 15, no 21."},
-      {"option": "6", "why": "3 × 6 = 18, no 21."},
-      {"option": "8", "why": "3 × 8 = 24, que se pasa de 21."}
+      {
+        "option": "5",
+        "why": "3 × 5 = 15, no 21."
+      },
+      {
+        "option": "6",
+        "why": "3 × 6 = 18, no 21."
+      },
+      {
+        "option": "8",
+        "why": "3 × 8 = 24, que se pasa de 21."
+      }
     ],
+    "deeper": "En álgebra se omite el signo × entre un número y una letra para no confundirlo con la propia letra x; por eso escribimos 3x y no 3 × x. Este tipo de ecuación aparece constantemente en problemas de reparto y precios: si 3 entradas cuestan $21, cada una cuesta $7. También es la base de las conversiones de unidades y del cálculo de velocidades, donde se divide la distancia por el tiempo. Una curiosidad histórica: durante siglos, antes de que se usaran letras, los matemáticos escribían las ecuaciones completamente con palabras, como “una cosa multiplicada por tres es igual a veintiuno”. El paso al lenguaje simbólico hizo que el álgebra fuera mucho más rápida y potente.",
     "remember": "Si x está multiplicada, pasa dividiendo: x = 21 ÷ 3."
   },
   {
     "id": "MATH_E_017",
     "title": "Potencias",
-    "basics": "Una potencia es una multiplicación repetida del mismo número. Se escribe con una base y un exponente pequeño arriba: en 2³, la base es 2 y el exponente 3. El exponente indica cuántas veces se multiplica la base por sí misma, no por cuánto se multiplica. Por ejemplo, 5² = 5 × 5 = 25.",
+    "basics": "Una potencia es una forma abreviada de escribir una multiplicación repetida del mismo número. Se escribe con una base y un número pequeño arriba a la derecha llamado exponente: en 2³, la base es 2 y el exponente es 3. El exponente indica cuántas veces se multiplica la base por sí misma, y no por cuánto se multiplica. Así, 2³ = 2 × 2 × 2 = 8, mientras que 2 × 3 = 6 es otra cosa muy distinta. Cuando el exponente es 2 se lee “al cuadrado”, y cuando es 3 se lee “al cubo”, porque corresponden al área de un cuadrado y al volumen de un cubo. Por ejemplo, 5² = 5 × 5 = 25.",
+    "people": [
+      {
+        "name": "René Descartes",
+        "bio": "René Descartes (1596–1650) fue un filósofo y matemático francés. En “La Géométrie” (1637) difundió la notación moderna de los exponentes, escribiendo el número pequeño arriba a la derecha de la base, como en x³. Esta forma de escribir potencias se volvió la estándar en todo el mundo."
+      },
+      {
+        "name": "Arquímedes",
+        "bio": "Arquímedes de Siracusa (c. 287 – c. 212 a. C.) fue un matemático e inventor griego. En su obra “El contador de arena” inventó un sistema para nombrar números gigantescos, con una idea parecida a la de las potencias, para estimar cuántos granos de arena cabrían en el universo."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Potencia",
+        "meaning": "Multiplicación repetida de un mismo número, escrita como base con exponente, como 2³."
+      },
+      {
+        "term": "Base",
+        "meaning": "Número que se multiplica por sí mismo en una potencia; en 2³, la base es 2."
+      },
+      {
+        "term": "Exponente",
+        "meaning": "Número pequeño que indica cuántas veces se multiplica la base; en 2³, el exponente es 3."
+      },
+      {
+        "term": "Al cubo",
+        "meaning": "Elevar un número a 3; se llama así porque da el volumen de un cubo."
+      }
+    ],
     "steps": [
       "2³ significa multiplicar el 2 tres veces: 2 × 2 × 2.",
       "2 × 2 = 4, y 4 × 2 = 8.",
       "Por lo tanto, 2³ = 8."
     ],
     "distractors": [
-      {"option": "6", "why": "Es 2 × 3; se multiplicó la base por el exponente en vez de repetirla."},
-      {"option": "9", "why": "Es 3² = 3 × 3; se invirtieron la base y el exponente."},
-      {"option": "4", "why": "Es 2² = 2 × 2; se multiplicó el 2 solo dos veces."}
+      {
+        "option": "6",
+        "why": "Es 2 × 3; se multiplicó la base por el exponente en vez de repetirla."
+      },
+      {
+        "option": "9",
+        "why": "Es 3² = 3 × 3; se invirtieron la base y el exponente."
+      },
+      {
+        "option": "4",
+        "why": "Es 2² = 2 × 2; se multiplicó el 2 solo dos veces."
+      }
     ],
+    "deeper": "Las potencias de 2 son la base de la informática: 2³ = 8 es la cantidad de bits que forman un byte, y la memoria de los computadores se mide en potencias de 2 (por ejemplo, 2¹⁰ = 1024). Las potencias crecen muy rápido: 2¹⁰ ya supera mil y 2²⁰ supera un millón. Por eso se usan para describir fenómenos de crecimiento explosivo, como la reproducción de bacterias o la propagación de un rumor. Las potencias de 10 sirven para escribir números enormes o diminutos en notación científica, como la distancia a las estrellas o el tamaño de un átomo. Cualquier número (distinto de cero) elevado a 0 da 1, una regla que sorprende a muchos estudiantes.",
     "remember": "El exponente dice cuántas veces se repite la base: 2³ = 2 × 2 × 2."
   },
   {
     "id": "MATH_M_001",
     "title": "Descuentos porcentuales",
-    "basics": "Un descuento es una rebaja en el precio, y suele darse como porcentaje del precio original. Para obtener el precio final, se calcula cuánto dinero es el descuento y se resta al precio original. Otra forma es multiplicar el precio por lo que queda: con 20% de descuento pagas el 80%. Por ejemplo, un polerón de $50 con 10% de descuento queda en $45.",
+    "basics": "Un descuento es una rebaja en el precio de un producto, y suele expresarse como un porcentaje del precio original. Por ejemplo, un 20% de descuento significa que te rebajan 20 de cada 100 pesos del precio. Para obtener el precio final, primero se calcula cuánto dinero es el descuento y luego se resta al precio original. Otra forma, más rápida, es pensar en lo que sí pagas: si te descuentan el 20%, pagas el 80% del precio. Ambos caminos deben dar el mismo resultado, lo que sirve para comprobar. Por ejemplo, un polerón de $50 con 10% de descuento queda en $45, porque 10% de 50 es 5.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Descuento",
+        "meaning": "Cantidad que se rebaja del precio original de un producto."
+      },
+      {
+        "term": "Precio original",
+        "meaning": "Precio antes de aplicar cualquier rebaja; es el 100% de referencia."
+      },
+      {
+        "term": "Precio final",
+        "meaning": "Lo que realmente se paga después de restar el descuento."
+      },
+      {
+        "term": "Porcentaje complementario",
+        "meaning": "Lo que falta para llegar al 100%; con 20% de descuento se paga el 80%."
+      }
+    ],
     "steps": [
       "Calculamos el descuento: 20% de 80 = 0,20 × 80 = 16.",
       "Restamos al precio original: 80 − 16 = 64.",
       "Comprobación: pagas el 80%, y 0,80 × 80 = 64. El precio final es $64."
     ],
     "distractors": [
-      {"option": "$60", "why": "Resta $20 en vez del 20%, confundiendo el porcentaje con dinero (sería un 25% de descuento)."},
-      {"option": "$68", "why": "Corresponde a un descuento de $12, que es solo el 15%."},
-      {"option": "$72", "why": "Corresponde a un descuento de $8, que es solo el 10%."}
+      {
+        "option": "$60",
+        "why": "Resta $20 en vez del 20%, confundiendo el porcentaje con dinero (sería un 25% de descuento)."
+      },
+      {
+        "option": "$68",
+        "why": "Corresponde a un descuento de $12, que es solo el 15%."
+      },
+      {
+        "option": "$72",
+        "why": "Corresponde a un descuento de $8, que es solo el 10%."
+      }
     ],
+    "deeper": "Un error muy común es pensar que dos descuentos seguidos se suman: un 20% y luego otro 20% no equivalen a un 40%, sino a un 36%, porque el segundo se aplica sobre un precio ya rebajado (0,80 × 0,80 = 0,64). Algo parecido pasa si un precio sube un 20% y luego baja un 20%: no vuelve al original, sino que queda en el 96%. Por eso conviene leer con atención las ofertas como “hasta 50% de descuento” o “20% adicional”. Las tiendas usan los porcentajes en campañas como el Cyber Day o el Black Friday, y saber calcularlos rápidamente ayuda a detectar ofertas engañosas. Multiplicar por el porcentaje que se paga (0,80) es el método que usan las cajas registradoras y planillas de cálculo.",
     "remember": "Con X% de descuento pagas el (100 − X)%: 80 × 0,80 = 64."
   },
   {
     "id": "MATH_M_002",
     "title": "Ecuaciones de dos pasos",
-    "basics": "Algunas ecuaciones necesitan dos pasos para despejar x. Primero se elimina lo que se suma o resta, y luego lo que multiplica o divide, siempre haciendo la operación contraria en ambos lados. Es como desenvolver un regalo: se quita primero la última capa que se puso. Al final conviene comprobar reemplazando el valor en la ecuación original.",
+    "basics": "Algunas ecuaciones necesitan dos pasos para despejar la incógnita, porque la x tiene dos operaciones encima. En 2x + 5 = 17, la x primero se multiplicó por 2 y luego se le sumó 5. Para despejarla, se deshacen esas operaciones en orden inverso: primero se elimina lo que se suma o resta, y después lo que multiplica o divide. En cada paso se hace la misma operación en ambos lados del signo igual, para que la igualdad se mantenga. Es como desenvolver un regalo: se quita primero la última capa que se puso. Al final, conviene comprobar reemplazando el valor en la ecuación original.",
+    "people": [
+      {
+        "name": "Robert Recorde",
+        "bio": "Robert Recorde (c. 1512–1558) fue un médico y matemático galés. En su libro “The Whetstone of Witte” (1557) inventó el signo igual (=), explicando que usaba dos líneas paralelas de igual largo porque no hay dos cosas más iguales que ellas. Gracias a él, las ecuaciones se pueden escribir de forma corta y clara."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Ecuación de primer grado",
+        "meaning": "Ecuación donde la incógnita aparece sin exponentes, como 2x + 5 = 17."
+      },
+      {
+        "term": "Término independiente",
+        "meaning": "Número que no acompaña a la incógnita; en 2x + 5, es el 5."
+      },
+      {
+        "term": "Signo igual (=)",
+        "meaning": "Símbolo que indica que lo que está a ambos lados tiene el mismo valor."
+      },
+      {
+        "term": "Comprobación",
+        "meaning": "Reemplazar la solución en la ecuación original para verificar que la igualdad se cumple."
+      }
+    ],
     "steps": [
       "Restamos 5 en ambos lados: 2x = 17 − 5 = 12.",
       "Dividimos ambos lados por 2: x = 12 ÷ 2 = 6.",
       "Comprobación: 2 × 6 + 5 = 12 + 5 = 17."
     ],
     "distractors": [
-      {"option": "4", "why": "2 × 4 + 5 = 13, no 17."},
-      {"option": "5", "why": "2 × 5 + 5 = 15, no 17."},
-      {"option": "7", "why": "2 × 7 + 5 = 19, se pasa de 17."}
+      {
+        "option": "4",
+        "why": "2 × 4 + 5 = 13, no 17."
+      },
+      {
+        "option": "5",
+        "why": "2 × 5 + 5 = 15, no 17."
+      },
+      {
+        "option": "7",
+        "why": "2 × 7 + 5 = 19, se pasa de 17."
+      }
     ],
+    "deeper": "Antes de que existiera el signo igual, los matemáticos escribían frases como “es igual a” en cada ecuación, lo que hacía los cálculos muy largos. Las ecuaciones de dos pasos aparecen en muchas situaciones reales: si un taxi cobra $5 de bajada de bandera más $2 por kilómetro y pagaste $17, recorriste 6 km. Este tipo de razonamiento, “deshacer” operaciones en orden inverso, también se usa en programación y en criptografía. En las planillas de cálculo, la función “buscar objetivo” resuelve ecuaciones de este tipo automáticamente. Dominar estas ecuaciones es el paso previo para resolver sistemas de ecuaciones y ecuaciones cuadráticas.",
     "remember": "Primero quita lo que suma o resta, después lo que multiplica."
   },
   {
     "id": "MATH_M_003",
     "title": "Área del círculo",
-    "basics": "Un círculo es la superficie encerrada por una circunferencia, y su radio (r) es la distancia del centro al borde. El número π (pi) vale aproximadamente 3,14 y relaciona el tamaño del borde con el radio. El área del círculo se calcula con la fórmula A = π × r², es decir, pi por el radio al cuadrado. Por ejemplo, sirve para saber cuánta masa tiene la superficie de una pizza.",
+    "basics": "Un círculo es la superficie encerrada por una circunferencia, que es la línea curva cuyos puntos están todos a la misma distancia del centro. Esa distancia del centro al borde se llama radio (r), y el diámetro es el doble del radio. El número π (pi) es la cantidad de veces que el diámetro cabe en el contorno de cualquier circunferencia, y vale aproximadamente 3,14. El área del círculo se calcula con la fórmula A = π × r², es decir, pi multiplicado por el radio al cuadrado. Es importante elevar primero el radio al cuadrado y después multiplicar por π. Por ejemplo, esta fórmula sirve para saber cuánta superficie tiene una pizza o cuánta tela se necesita para un mantel redondo.",
+    "people": [
+      {
+        "name": "Arquímedes",
+        "bio": "Arquímedes de Siracusa (c. 287 – c. 212 a. C.) fue un matemático, físico e inventor griego, uno de los científicos más importantes de la Antigüedad. Demostró que el área del círculo equivale a la de un triángulo cuya base es el contorno de la circunferencia y cuya altura es el radio, y calculó que π está entre 3 10/71 y 3 1/7. Para lograrlo, encerró el círculo entre polígonos de hasta 96 lados."
+      },
+      {
+        "name": "William Jones",
+        "bio": "William Jones (1675–1749) fue un matemático galés que en 1706 usó por primera vez la letra griega π para representar este número."
+      },
+      {
+        "name": "Leonhard Euler",
+        "bio": "Leonhard Euler (1707–1783) fue un matemático suizo, uno de los más productivos de la historia, que popularizó el uso del símbolo π en sus obras."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Radio",
+        "meaning": "Distancia desde el centro del círculo hasta cualquier punto del borde."
+      },
+      {
+        "term": "Pi (π)",
+        "meaning": "Número que relaciona el contorno de una circunferencia con su diámetro; vale aproximadamente 3,14."
+      },
+      {
+        "term": "Circunferencia",
+        "meaning": "Línea curva cerrada cuyos puntos están todos a la misma distancia del centro; el círculo es la superficie que encierra."
+      },
+      {
+        "term": "Diámetro",
+        "meaning": "Segmento que cruza el círculo pasando por el centro; mide el doble del radio."
+      }
+    ],
     "steps": [
       "La fórmula es A = π × r².",
       "Elevamos el radio al cuadrado: 5² = 25.",
       "Multiplicamos por π: 3,14 × 25 = 78,5 cm²."
     ],
     "distractors": [
-      {"option": "15.7 cm²", "why": "Es π × r = 3,14 × 5; falta elevar el radio al cuadrado."},
-      {"option": "31.4 cm²", "why": "Es 2 × π × r, el perímetro de la circunferencia (en cm), no el área."},
-      {"option": "157 cm²", "why": "Es el doble del área (3,14 × 50); se usó 2r² o se duplicó por error."}
+      {
+        "option": "15.7 cm²",
+        "why": "Es π × r = 3,14 × 5; falta elevar el radio al cuadrado."
+      },
+      {
+        "option": "31.4 cm²",
+        "why": "Es 2 × π × r, el perímetro de la circunferencia (en cm), no el área."
+      },
+      {
+        "option": "157 cm²",
+        "why": "Es el doble del área (3,14 × 50); se usó 2r² o se duplicó por error."
+      }
     ],
+    "deeper": "El número π es irracional: sus cifras decimales (3,14159265...) continúan para siempre sin repetirse en un patrón, y hoy se conocen billones de ellas gracias a los computadores. Los babilonios y egipcios ya usaban aproximaciones de π hace casi 4000 años, como 3 o 3,16. El 14 de marzo se celebra el “Día de Pi” porque en el formato de fecha estadounidense se escribe 3/14. El área del círculo aparece en muchos cálculos reales: el tamaño de las pizzas (una de 40 cm de diámetro tiene casi el doble de superficie que una de 30 cm), las antenas, las ruedas y los cultivos con riego circular. Como el radio está al cuadrado, duplicar el radio cuadruplica el área.",
     "remember": "Área del círculo = π × r²: primero el radio al cuadrado."
   },
   {
     "id": "MATH_M_004",
     "title": "Teorema de Pitágoras",
-    "basics": "Un triángulo rectángulo es el que tiene un ángulo de 90°. Sus dos lados que forman el ángulo recto se llaman catetos, y el lado más largo, opuesto al ángulo recto, es la hipotenusa. El teorema de Pitágoras dice que la hipotenusa al cuadrado es igual a la suma de los catetos al cuadrado: c² = a² + b². Sirve, por ejemplo, para saber el largo de una escalera apoyada en una pared.",
+    "basics": "Un triángulo rectángulo es el que tiene un ángulo recto, es decir, de 90°. Sus dos lados que forman el ángulo recto se llaman catetos, y el lado más largo, que está frente al ángulo recto, se llama hipotenusa. El teorema de Pitágoras dice que, en todo triángulo rectángulo, la hipotenusa al cuadrado es igual a la suma de los cuadrados de los catetos: c² = a² + b². Dicho con dibujos: si construyes un cuadrado sobre cada lado, el área del cuadrado grande es igual a la suma de las áreas de los dos cuadrados pequeños. Para encontrar la hipotenusa, se suman los cuadrados de los catetos y luego se saca la raíz cuadrada del resultado. Sirve, por ejemplo, para saber el largo de una escalera apoyada en una pared o la diagonal de una pantalla.",
+    "people": [
+      {
+        "name": "Pitágoras de Samos",
+        "bio": "Pitágoras (c. 570 – c. 495 a. C.) fue un filósofo y matemático griego nacido en la isla de Samos, que fundó una escuela en Crotona, en el sur de Italia. Sus seguidores, los pitagóricos, creían que los números explicaban el orden del universo y estudiaron la música, la astronomía y la geometría. El teorema lleva su nombre, aunque la relación ya era conocida antes por los babilonios, y no se conservan escritos del propio Pitágoras."
+      },
+      {
+        "name": "Euclides",
+        "bio": "Euclides (c. 300 a. C.) fue un matemático griego de Alejandría. En su obra “Elementos” incluyó una de las demostraciones más famosas del teorema de Pitágoras (Libro I, proposición 47), que se ha enseñado durante más de dos mil años."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Triángulo rectángulo",
+        "meaning": "Triángulo que tiene un ángulo de 90°."
+      },
+      {
+        "term": "Cateto",
+        "meaning": "Cada uno de los dos lados que forman el ángulo recto en un triángulo rectángulo."
+      },
+      {
+        "term": "Hipotenusa",
+        "meaning": "Lado más largo del triángulo rectángulo, opuesto al ángulo recto."
+      },
+      {
+        "term": "Raíz cuadrada",
+        "meaning": "Número que multiplicado por sí mismo da el valor original; √25 = 5 porque 5 × 5 = 25."
+      }
+    ],
     "steps": [
       "Elevamos los catetos al cuadrado: 3² = 9 y 4² = 16.",
       "Los sumamos: 9 + 16 = 25.",
       "Sacamos la raíz cuadrada: √25 = 5 cm."
     ],
     "distractors": [
-      {"option": "6 cm", "why": "6² = 36, que no es igual a 9 + 16 = 25."},
-      {"option": "7 cm", "why": "Es la suma de los catetos (3 + 4), pero la hipotenusa no se obtiene sumándolos."},
-      {"option": "12 cm", "why": "Es 3 × 4, o el perímetro 3 + 4 + 5; ninguno es la hipotenusa."}
+      {
+        "option": "6 cm",
+        "why": "6² = 36, que no es igual a 9 + 16 = 25."
+      },
+      {
+        "option": "7 cm",
+        "why": "Es la suma de los catetos (3 + 4), pero la hipotenusa no se obtiene sumándolos."
+      },
+      {
+        "option": "12 cm",
+        "why": "Es 3 × 4, o el perímetro 3 + 4 + 5; ninguno es la hipotenusa."
+      }
     ],
+    "deeper": "Una tablilla de arcilla babilónica de hace unos 3700 años contiene listas de números que cumplen la relación de Pitágoras, más de mil años antes de que él naciera. Tríos de números enteros como 3, 4, 5 o 5, 12, 13 se llaman ternas pitagóricas. El teorema tiene cientos de demostraciones distintas, e incluso un presidente de Estados Unidos publicó una propia en el siglo XIX. Hoy se usa en construcción, navegación, GPS, diseño de videojuegos y para calcular distancias en un mapa. Por ejemplo, el tamaño de las pantallas (como “55 pulgadas”) se mide por su diagonal, que se calcula con este teorema.",
     "remember": "Pitágoras: c² = a² + b²; el trío 3, 4, 5 es el más famoso."
   },
   {
     "id": "MATH_M_005",
     "title": "Porcentaje de aumento",
-    "basics": "El porcentaje de aumento indica cuánto creció una cantidad en relación con su valor original. Se calcula dividiendo el aumento por el valor inicial y multiplicando por 100. Es importante dividir por el valor de antes, no por el nuevo. Por ejemplo, si tu mesada sube de $100 a $120, el aumento es 20 ÷ 100 = 20%.",
+    "basics": "El porcentaje de aumento indica cuánto creció una cantidad en relación con su valor original. No basta con saber cuántos pesos subió un precio: subir $10 es mucho para algo que costaba $40, pero muy poco para algo que costaba $1000. Por eso se calcula dividiendo el aumento por el valor inicial y multiplicando por 100. Es muy importante dividir por el valor de antes (el original) y no por el nuevo. Por ejemplo, si tu mesada sube de $100 a $120, el aumento es 20, y 20 ÷ 100 = 0,20, es decir, un 20%. La misma idea sirve para calcular disminuciones porcentuales.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Aumento absoluto",
+        "meaning": "Diferencia entre el valor nuevo y el original, en las mismas unidades; aquí, $10."
+      },
+      {
+        "term": "Aumento porcentual",
+        "meaning": "Aumento expresado como porcentaje del valor original; aquí, 25%."
+      },
+      {
+        "term": "Valor de referencia",
+        "meaning": "Cantidad con la que se compara el cambio; en un aumento es el valor original."
+      }
+    ],
     "steps": [
       "Calculamos el aumento: 50 − 40 = 10.",
       "Lo dividimos por el precio original: 10 ÷ 40 = 0,25.",
       "Lo pasamos a porcentaje: 0,25 × 100 = 25%."
     ],
     "distractors": [
-      {"option": "10%", "why": "Confunde el aumento en dinero ($10) con el porcentaje."},
-      {"option": "20%", "why": "Divide por el precio nuevo (10 ÷ 50) en lugar del original."},
-      {"option": "50%", "why": "Un aumento del 50% llevaría el precio de $40 a $60, no a $50."}
+      {
+        "option": "10%",
+        "why": "Confunde el aumento en dinero ($10) con el porcentaje."
+      },
+      {
+        "option": "20%",
+        "why": "Divide por el precio nuevo (10 ÷ 50) en lugar del original."
+      },
+      {
+        "option": "50%",
+        "why": "Un aumento del 50% llevaría el precio de $40 a $60, no a $50."
+      }
     ],
+    "deeper": "El porcentaje de aumento es la base para entender la inflación, que mide cuánto suben los precios en promedio en un país durante un período; en Chile la calcula el Instituto Nacional de Estadísticas con el IPC (Índice de Precios al Consumidor). Un detalle curioso: si un precio sube de $40 a $50 (25%), y luego baja de $50 a $40, la baja es solo del 20%, porque ahora se compara con $50. Por eso, subir y bajar el mismo porcentaje no deja el precio igual. Los porcentajes de cambio también se usan en la bolsa, en los sueldos y en las estadísticas de población. Un atajo útil: multiplicar por 1,25 equivale a aumentar un 25%.",
     "remember": "Aumento % = (nuevo − original) ÷ original × 100."
   },
   {
     "id": "MATH_M_006",
     "title": "Razones y proporciones",
-    "basics": "Una razón compara dos cantidades, y se escribe como 3:5 (“3 es a 5”). Significa que por cada 3 partes de una cantidad hay 5 partes de la otra. Si conocemos el valor real de una de ellas, podemos averiguar cuánto vale cada parte y así obtener la otra. Por ejemplo, si en una receta la razón harina:azúcar es 2:1 y usas 4 tazas de harina, necesitas 2 de azúcar.",
+    "basics": "Una razón es una comparación entre dos cantidades mediante una división, y se escribe como 3:5 (se lee “3 es a 5”). Significa que por cada 3 partes de una cantidad hay 5 partes de la otra. Una proporción es una igualdad entre dos razones, como 3:5 = 12:20. Si conocemos el valor real de una de las cantidades, podemos averiguar cuánto vale cada “parte” y así obtener la otra. Lo importante es que las razones se mantienen multiplicando o dividiendo, nunca sumando. Por ejemplo, si en una receta la razón harina:azúcar es 2:1 y usas 4 tazas de harina, necesitas 2 tazas de azúcar.",
+    "people": [
+      {
+        "name": "Tales de Mileto",
+        "bio": "Tales de Mileto (c. 624 – c. 546 a. C.) fue un filósofo y matemático griego, considerado uno de los primeros científicos de la historia. Según relatos antiguos, midió la altura de una pirámide de Egipto comparando su sombra con la sombra de un bastón, usando proporciones. El “teorema de Tales”, sobre rectas paralelas que cortan segmentos proporcionales, lleva su nombre."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Razón",
+        "meaning": "Comparación entre dos cantidades por división; 3:5 significa 3 partes de una por cada 5 de la otra."
+      },
+      {
+        "term": "Proporción",
+        "meaning": "Igualdad entre dos razones, como 3:5 = 12:20."
+      },
+      {
+        "term": "Valor de una parte",
+        "meaning": "Cantidad que representa cada “parte” de la razón; se obtiene dividiendo un valor real por su número de partes."
+      }
+    ],
     "steps": [
       "La razón 3:5 indica que el menor tiene 3 partes y el mayor 5 partes.",
       "Si 3 partes son 12, cada parte vale 12 ÷ 3 = 4.",
       "El mayor tiene 5 partes: 5 × 4 = 20. Comprobación: 12:20 se simplifica a 3:5."
     ],
     "distractors": [
-      {"option": "15", "why": "Suma 3 al 12, pero las razones se mantienen multiplicando, no sumando; 12:15 es 4:5."},
-      {"option": "18", "why": "12:18 se simplifica a 2:3, no a 3:5."},
-      {"option": "24", "why": "Duplica el 12; 12:24 es 1:2, no 3:5."}
+      {
+        "option": "15",
+        "why": "Suma 3 al 12, pero las razones se mantienen multiplicando, no sumando; 12:15 es 4:5."
+      },
+      {
+        "option": "18",
+        "why": "12:18 se simplifica a 2:3, no a 3:5."
+      },
+      {
+        "option": "24",
+        "why": "Duplica el 12; 12:24 es 1:2, no 3:5."
+      }
     ],
+    "deeper": "Las razones y proporciones están en todas partes: en las escalas de los mapas (1:100.000), en las recetas de cocina, en las mezclas de pintura y en el formato de las pantallas (16:9). En la fotografía y el diseño se usa mucho la llamada razón áurea, aproximadamente 1,618, que aparece en algunas formas de la naturaleza. Los arquitectos, ingenieros y modelistas trabajan con maquetas a escala usando proporciones. En química, las sustancias se combinan en proporciones fijas, como el agua, que tiene 2 átomos de hidrógeno por cada átomo de oxígeno. Resolver problemas de razones con el método de “cuánto vale una parte” es una herramienta muy poderosa y fácil de recordar.",
     "remember": "En una razón, calcula primero el valor de una parte y luego multiplica."
   },
   {
     "id": "MATH_M_007",
     "title": "Promedio",
-    "basics": "El promedio (o media aritmética) es un valor que representa a un grupo de números. Se calcula sumando todos los números y dividiendo el resultado por la cantidad de números. Por ejemplo, si tus notas son 5, 6 y 7, el promedio es (5 + 6 + 7) ÷ 3 = 6. Es como repartir el total en partes iguales.",
+    "basics": "El promedio, también llamado media aritmética, es un único valor que representa a un grupo de números. Se calcula sumando todos los números y dividiendo el resultado por la cantidad de números que hay. La idea es repartir el total en partes iguales: si cuatro amigos juntan sus monedas y se las reparten por igual, cada uno recibe el promedio. Por ejemplo, si tus notas son 5, 6 y 7, el promedio es (5 + 6 + 7) ÷ 3 = 18 ÷ 3 = 6. El promedio siempre queda entre el número más pequeño y el más grande del grupo. Es una de las herramientas más usadas en estadística para resumir datos.",
+    "people": [
+      {
+        "name": "Adolphe Quetelet",
+        "bio": "Adolphe Quetelet (1796–1874) fue un astrónomo, matemático y estadístico belga. Fue pionero en aplicar el promedio y otras herramientas estadísticas al estudio de las personas y la sociedad, y en 1835 propuso la idea del “hombre promedio”. También creó el índice que hoy conocemos como índice de masa corporal (IMC)."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Promedio (media aritmética)",
+        "meaning": "Valor que se obtiene sumando todos los datos y dividiendo por la cantidad de datos."
+      },
+      {
+        "term": "Dato",
+        "meaning": "Cada uno de los valores que se analizan, como cada nota o cada número de la lista."
+      },
+      {
+        "term": "Estadística",
+        "meaning": "Rama de la matemática que recoge, organiza y analiza datos para sacar conclusiones."
+      }
+    ],
     "steps": [
       "Sumamos todos los números: 8 + 12 + 16 + 20 = 56.",
       "Contamos cuántos números hay: 4.",
       "Dividimos: 56 ÷ 4 = 14."
     ],
     "distractors": [
-      {"option": "12", "why": "12 × 4 = 48, menos que la suma real de 56."},
-      {"option": "16", "why": "16 × 4 = 64, más que la suma real de 56."},
-      {"option": "18", "why": "Es el promedio de solo 16 y 20; hay que incluir los cuatro números."}
+      {
+        "option": "12",
+        "why": "12 × 4 = 48, menos que la suma real de 56."
+      },
+      {
+        "option": "16",
+        "why": "16 × 4 = 64, más que la suma real de 56."
+      },
+      {
+        "option": "18",
+        "why": "Es el promedio de solo 16 y 20; hay que incluir los cuatro números."
+      }
     ],
+    "deeper": "En esta pregunta hay un atajo: los números 8, 12, 16 y 20 están igualmente espaciados, así que el promedio es el punto medio entre el primero y el último: (8 + 20) ÷ 2 = 14. El promedio tiene una debilidad: los valores extremos lo distorsionan mucho. Por ejemplo, si en una sala hay nueve personas que ganan poco y una millonaria, el promedio de ingresos será alto aunque casi nadie gane eso. Por eso los estadísticos también usan la mediana (el valor del medio) y la moda (el valor más repetido). En Chile, el promedio de notas de enseñanza media es parte del puntaje para postular a la universidad.",
     "remember": "Promedio = suma de todos ÷ cuántos son."
   },
   {
     "id": "MATH_M_008",
     "title": "Cuadrados perfectos",
-    "basics": "Un cuadrado perfecto es el resultado de multiplicar un número entero por sí mismo. Por ejemplo, 3 × 3 = 9, así que 9 es un cuadrado perfecto y se escribe 3². Se llaman así porque son la cantidad de baldosas necesarias para formar un cuadrado: 9 baldosas forman un cuadrado de 3 × 3. Los primeros son 1, 4, 9, 16, 25, 36, 49...",
+    "basics": "Un cuadrado perfecto es el resultado de multiplicar un número entero por sí mismo. Por ejemplo, 3 × 3 = 9, así que 9 es un cuadrado perfecto y se escribe 3² (se lee “tres al cuadrado”). Se llaman así porque representan la cantidad de baldosas necesarias para formar un cuadrado: 9 baldosas forman un cuadrado de 3 × 3. Los primeros cuadrados perfectos son 1, 4, 9, 16, 25, 36, 49, 64, 81 y 100. Una forma de reconocer la secuencia es observar las diferencias entre términos: 3, 5, 7, 9, 11..., que son los números impares. Para encontrar el siguiente término, basta con identificar qué número se está elevando al cuadrado.",
+    "people": [
+      {
+        "name": "Pitágoras de Samos",
+        "bio": "Pitágoras (c. 570 – c. 495 a. C.) fue un filósofo y matemático griego que fundó una escuela en Crotona, en el sur de Italia. Los pitagóricos estudiaban los “números figurados”, que se representan con puntos o piedrecitas formando figuras, como los números cuadrados y triangulares. Ellos observaron que al ir sumando números impares (1 + 3 + 5...) se obtienen siempre cuadrados perfectos."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Cuadrado perfecto",
+        "meaning": "Número que resulta de multiplicar un entero por sí mismo, como 36 = 6 × 6."
+      },
+      {
+        "term": "Elevar al cuadrado",
+        "meaning": "Multiplicar un número por sí mismo; se indica con el exponente 2."
+      },
+      {
+        "term": "Secuencia",
+        "meaning": "Lista ordenada de números que siguen una regla."
+      },
+      {
+        "term": "Números impares",
+        "meaning": "Números que no son divisibles por 2: 1, 3, 5, 7, 9, 11..."
+      }
+    ],
     "steps": [
       "Observamos: 1 = 1², 4 = 2², 9 = 3², 16 = 4², 25 = 5².",
       "El siguiente término es 6².",
-      "6² = 6 × 6 = 36."
+      "6² = 6 × 6 = 36. También se ve sumando el siguiente impar: 25 + 11 = 36."
     ],
     "distractors": [
-      {"option": "30", "why": "Suma 5 al último número, pero las diferencias crecen (3, 5, 7, 9, la siguiente es 11)."},
-      {"option": "32", "why": "Suma 7, repitiendo una diferencia anterior en vez de usar 11."},
-      {"option": "49", "why": "Es 7², se salta el 6²."}
+      {
+        "option": "30",
+        "why": "Suma 5 al último número, pero las diferencias crecen (3, 5, 7, 9, la siguiente es 11)."
+      },
+      {
+        "option": "32",
+        "why": "Suma 7, repitiendo una diferencia anterior en vez de usar 11."
+      },
+      {
+        "option": "49",
+        "why": "Es 7², se salta el 6²."
+      }
     ],
+    "deeper": "La relación entre cuadrados e impares tiene una explicación visual muy bonita: para pasar de un cuadrado de 5 × 5 a uno de 6 × 6, hay que agregar una fila y una columna en forma de “L”, que tiene exactamente 11 baldosas. Los cuadrados perfectos siempre terminan en 0, 1, 4, 5, 6 o 9, nunca en 2, 3, 7 u 8, lo que sirve para descartar rápidamente números que no lo son. Saber los cuadrados de memoria ayuda a calcular raíces cuadradas, áreas y a usar el teorema de Pitágoras. En informática, las pantallas, tableros de juegos y matrices cuadradas se basan en estas cantidades. Un tablero de ajedrez, por ejemplo, tiene 8² = 64 casillas.",
     "remember": "1, 4, 9, 16, 25, 36: son 1², 2², 3², 4², 5², 6²."
   },
   {
     "id": "MATH_M_009",
     "title": "Perímetro con ecuaciones",
-    "basics": "El perímetro de un rectángulo es la suma de sus cuatro lados: 2 × (base + altura). Cuando una medida depende de otra, se puede usar una letra para la desconocida y escribir la otra en función de ella. Por ejemplo, si la base es el doble de la altura h, la base es 2h. Así se arma una ecuación que se puede resolver.",
+    "basics": "El perímetro de un rectángulo es la suma de sus cuatro lados. Como los lados opuestos son iguales, se calcula como 2 × (base + altura). Cuando una medida depende de otra, se puede usar una letra para la medida desconocida y escribir la otra en función de ella. Por ejemplo, si la base es el doble de la altura h, la base se escribe como 2h. Con eso se arma una ecuación que relaciona el perímetro con la letra, y se resuelve despejando. Este método, llamado “plantear la ecuación”, convierte un problema en palabras en un problema de álgebra.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Perímetro del rectángulo",
+        "meaning": "Suma de los cuatro lados: 2 × (base + altura)."
+      },
+      {
+        "term": "Plantear una ecuación",
+        "meaning": "Traducir un problema en palabras a una igualdad con letras que se pueda resolver."
+      },
+      {
+        "term": "Variable",
+        "meaning": "Letra que representa un valor desconocido, como h para la altura."
+      }
+    ],
     "steps": [
       "Llamamos h a la altura; la base es 2h.",
       "Perímetro = 2 × (h + 2h) = 2 × 3h = 6h.",
@@ -410,144 +1210,411 @@
       "Comprobación: base 12 cm, y 2 × (6 + 12) = 36."
     ],
     "distractors": [
-      {"option": "4 cm", "why": "Con h = 4 la base sería 8 y el perímetro 2 × 12 = 24 cm, no 36."},
-      {"option": "5 cm", "why": "Con h = 5 la base sería 10 y el perímetro 2 × 15 = 30 cm, no 36."},
-      {"option": "8 cm", "why": "Con h = 8 la base sería 16 y el perímetro 2 × 24 = 48 cm, no 36."}
+      {
+        "option": "4 cm",
+        "why": "Con h = 4 la base sería 8 y el perímetro 2 × 12 = 24 cm, no 36."
+      },
+      {
+        "option": "5 cm",
+        "why": "Con h = 5 la base sería 10 y el perímetro 2 × 15 = 30 cm, no 36."
+      },
+      {
+        "option": "8 cm",
+        "why": "Con h = 8 la base sería 16 y el perímetro 2 × 24 = 48 cm, no 36."
+      }
     ],
+    "deeper": "Una forma de visualizar este problema es pensar que el perímetro está formado por 6 “trozos” iguales a la altura: dos alturas y dos bases, y cada base vale dos alturas (1 + 1 + 2 + 2 = 6). Por eso 36 ÷ 6 da directamente la altura. Este tipo de razonamiento es muy útil en carpintería, costura y jardinería, cuando se tiene una cantidad fija de material para un borde. Un problema clásico relacionado es: con una cuerda de largo fijo, ¿qué rectángulo encierra más área? La respuesta es el cuadrado, aunque aquí el rectángulo de 6 × 12 tiene 72 cm², menos que los 81 cm² del cuadrado de 9 cm de lado. Plantear ecuaciones a partir de textos es una de las habilidades más evaluadas en pruebas de matemática.",
     "remember": "Pon una letra a lo desconocido, arma la ecuación y comprueba al final."
   },
   {
     "id": "MATH_M_010",
     "title": "Fracciones a porcentaje",
-    "basics": "Una fracción representa partes de un entero: 3/4 significa 3 partes de un total dividido en 4 partes iguales. Para convertir una fracción en porcentaje, se divide el numerador por el denominador y se multiplica por 100. Otra forma es buscar una fracción equivalente con denominador 100. Por ejemplo, 1/2 = 50/100 = 50%.",
+    "basics": "Una fracción representa partes de un entero: 3/4 significa que el entero se dividió en 4 partes iguales y se tomaron 3. El número de arriba se llama numerador y el de abajo, denominador. Un porcentaje es una fracción especial cuyo denominador es 100. Para convertir una fracción en porcentaje, se divide el numerador por el denominador y el resultado se multiplica por 100. Otra forma es buscar una fracción equivalente con denominador 100: como 4 × 25 = 100, se multiplica arriba y abajo por 25, y 3/4 = 75/100 = 75%. Por ejemplo, 1/2 = 50/100 = 50%, y 1/4 = 25/100 = 25%.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Fracción",
+        "meaning": "Número que representa partes de un entero, escrito como numerador/denominador."
+      },
+      {
+        "term": "Numerador",
+        "meaning": "Número de arriba en una fracción; indica cuántas partes se toman."
+      },
+      {
+        "term": "Denominador",
+        "meaning": "Número de abajo en una fracción; indica en cuántas partes iguales se dividió el entero."
+      },
+      {
+        "term": "Fracción equivalente",
+        "meaning": "Fracción que representa la misma cantidad que otra, como 3/4 y 75/100."
+      }
+    ],
     "steps": [
       "Dividimos el numerador por el denominador: 3 ÷ 4 = 0,75.",
       "Multiplicamos por 100: 0,75 × 100 = 75.",
-      "Entonces 3/4 = 75%."
+      "Entonces 3/4 = 75%. Comprobación: 3/4 = 75/100."
     ],
     "distractors": [
-      {"option": "34%", "why": "Junta las cifras 3 y 4, pero una fracción no se convierte así."},
-      {"option": "40%", "why": "40% equivale a 2/5, no a 3/4."},
-      {"option": "80%", "why": "80% equivale a 4/5, no a 3/4."}
+      {
+        "option": "34%",
+        "why": "Junta las cifras 3 y 4, pero una fracción no se convierte así."
+      },
+      {
+        "option": "40%",
+        "why": "40% equivale a 2/5, no a 3/4."
+      },
+      {
+        "option": "80%",
+        "why": "80% equivale a 4/5, no a 3/4."
+      }
     ],
+    "deeper": "Fracciones, decimales y porcentajes son tres formas de escribir la misma cantidad: 3/4 = 0,75 = 75%. Conviene memorizar las más comunes: 1/2 = 50%, 1/4 = 25%, 3/4 = 75%, 1/5 = 20%, 1/10 = 10% y 1/3 ≈ 33,3%. En la vida diaria esto ayuda a interpretar cosas como “tres de cada cuatro personas prefieren...” (75%) o la batería de un celular. Algunas fracciones dan porcentajes con decimales infinitos, como 1/3 = 33,333...%, que se redondean. Los antiguos egipcios trabajaban casi solo con fracciones de numerador 1, y escribían 3/4 como 1/2 + 1/4.",
     "remember": "Fracción a %: divide arriba entre abajo y multiplica por 100."
   },
   {
     "id": "MATH_M_011",
     "title": "Ofertas y promociones",
-    "basics": "Las ofertas del tipo “lleva 3 y paga 2” significan que uno de los productos sale gratis. Para calcular cuánto pagas, cuenta solo los productos que se cobran y multiplica por su precio. Leer con atención la promoción evita errores al calcular. Por ejemplo, en una oferta “2 × 1” de helados de $3, por dos helados pagas $3.",
+    "basics": "Las ofertas del tipo “lleva 3 y paga 2” significan que uno de cada tres productos sale gratis. Para calcular cuánto pagas, se cuentan solo los productos que se cobran y se multiplican por su precio. Leer con atención la promoción es clave para no equivocarse, porque hay muchas variantes: “2 × 1”, “3 × 2”, “segunda unidad al 50%”. Por ejemplo, en una oferta “2 × 1” de helados de $3, por dos helados pagas solo $3. También se puede calcular el descuento real: en “3 × 2”, pagas 2 de 3 productos, o sea, el 2/3 del precio normal. Comparar ofertas así ayuda a saber cuál conviene más.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Promoción “3 × 2”",
+        "meaning": "Oferta en la que llevas 3 productos y pagas solo 2."
+      },
+      {
+        "term": "Precio unitario",
+        "meaning": "Precio de un solo producto, sin descuentos; aquí, $15 por camisa."
+      },
+      {
+        "term": "Descuento efectivo",
+        "meaning": "Porcentaje real que ahorras con una promoción; en “3 × 2” es aproximadamente 33%."
+      }
+    ],
     "steps": [
       "Llevas 3 camisas, pero la tercera es gratis.",
       "Pagas solo 2 camisas: 2 × $15.",
       "Total = $30."
     ],
     "distractors": [
-      {"option": "$35", "why": "No corresponde a un número entero de camisas de $15; no sale de la oferta."},
-      {"option": "$40", "why": "Tampoco es múltiplo de $15, así que no corresponde a ninguna cantidad de camisas."},
-      {"option": "$45", "why": "Es el precio de las 3 camisas, olvidando que la tercera es gratis."}
+      {
+        "option": "$35",
+        "why": "No corresponde a un número entero de camisas de $15; no sale de la oferta."
+      },
+      {
+        "option": "$40",
+        "why": "Tampoco es múltiplo de $15, así que no corresponde a ninguna cantidad de camisas."
+      },
+      {
+        "option": "$45",
+        "why": "Es el precio de las 3 camisas, olvidando que la tercera es gratis."
+      }
     ],
+    "deeper": "Para comparar promociones conviene calcular el precio por unidad. En “3 × 2” con camisas de $15, cada camisa sale en promedio a $30 ÷ 3 = $10, un ahorro de un tercio, cerca del 33%. En cambio, “segunda unidad al 50%” equivale a un 25% de descuento si compras dos, porque pagas 1,5 de 2 productos. Y “2 × 1” es un 50% de descuento si llevas los dos. Las tiendas usan estas ofertas porque animan a comprar más unidades de las que uno planeaba. Por eso, la mejor oferta es la que te ahorra dinero en algo que de verdad necesitas.",
     "remember": "“3 por 2” = pagas 2: multiplica solo lo que se cobra."
   },
   {
     "id": "MATH_M_012",
     "title": "Ecuaciones con fracciones",
-    "basics": "Cuando x está dividida por un número, como en x/4, para despejarla se multiplica por ese número en ambos lados. Si además hay un número restando, primero se suma ese número en ambos lados. Se deshacen las operaciones en orden inverso a como se aplicaron. Al final, conviene reemplazar el resultado para comprobar.",
+    "basics": "Cuando la incógnita está dividida por un número, como en x/4, significa “x dividido por 4”. Para despejarla, se multiplica por ese número en ambos lados, porque la multiplicación deshace la división. Si además hay un número restando, como en x/4 − 3 = 5, primero se suma ese número en ambos lados para eliminarlo. En general, se deshacen las operaciones en orden inverso a como se aplicaron sobre la x: primero se dividió por 4 y luego se restó 3, así que primero se suma 3 y luego se multiplica por 4. Al final, conviene reemplazar el resultado en la ecuación original para comprobar. Este procedimiento funciona igual para cualquier ecuación de primer grado con fracciones.",
+    "people": [
+      {
+        "name": "Diofanto de Alejandría",
+        "bio": "Diofanto de Alejandría (siglo III) fue un matemático griego, llamado a veces “el padre del álgebra”. Escribió la “Aritmética”, una colección de problemas que se resuelven con ecuaciones, y fue de los primeros en usar símbolos abreviados para la incógnita. Un famoso acertijo de la antigüedad sobre su vida se resuelve con una ecuación llena de fracciones."
+      },
+      {
+        "name": "Pierre de Fermat",
+        "bio": "Pierre de Fermat (nacido a comienzos del siglo XVII, fallecido en 1665) fue un abogado y matemático francés. Al leer la “Aritmética” de Diofanto anotó en un margen el enunciado conocido como “último teorema de Fermat”, que tardó más de 350 años en ser demostrado."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Fracción algebraica",
+        "meaning": "Expresión en la que una letra aparece en el numerador o el denominador, como x/4."
+      },
+      {
+        "term": "Operación inversa",
+        "meaning": "Operación que deshace a otra: la multiplicación deshace la división y la suma deshace la resta."
+      },
+      {
+        "term": "Orden inverso",
+        "meaning": "Deshacer las operaciones empezando por la última que se aplicó a la incógnita."
+      }
+    ],
     "steps": [
       "Sumamos 3 en ambos lados: x/4 = 5 + 3 = 8.",
       "Multiplicamos ambos lados por 4: x = 8 × 4 = 32.",
       "Comprobación: 32 ÷ 4 − 3 = 8 − 3 = 5."
     ],
     "distractors": [
-      {"option": "28", "why": "28 ÷ 4 − 3 = 7 − 3 = 4, no 5."},
-      {"option": "30", "why": "30 ÷ 4 − 3 = 7,5 − 3 = 4,5, no 5."},
-      {"option": "36", "why": "36 ÷ 4 − 3 = 9 − 3 = 6, no 5."}
+      {
+        "option": "28",
+        "why": "28 ÷ 4 − 3 = 7 − 3 = 4, no 5."
+      },
+      {
+        "option": "30",
+        "why": "30 ÷ 4 − 3 = 7,5 − 3 = 4,5, no 5."
+      },
+      {
+        "option": "36",
+        "why": "36 ÷ 4 − 3 = 9 − 3 = 6, no 5."
+      }
     ],
+    "deeper": "El acertijo de Diofanto, que aparece en una antigua colección griega de epigramas, dice que su niñez duró 1/6 de su vida, su juventud 1/12 más, que se casó tras otro 1/7, que su hijo nació 5 años después y vivió la mitad que su padre, y que Diofanto murió 4 años después que su hijo. Planteando la ecuación x/6 + x/12 + x/7 + 5 + x/2 + 4 = x, se obtiene x = 84 años. Más de mil años después, el matemático francés Pierre de Fermat escribió en los márgenes de un ejemplar de la “Aritmética” de Diofanto una nota que dio origen a un famoso problema, resuelto recién en 1995. Las ecuaciones con fracciones aparecen en problemas de repartos, recetas y velocidades. Un truco frecuente es multiplicar toda la ecuación por el denominador para eliminar las fracciones desde el inicio.",
     "remember": "Deshaz en orden inverso: primero el −3, luego el ÷4."
   },
   {
     "id": "MATH_M_013",
     "title": "Volumen del cubo",
-    "basics": "El volumen es el espacio que ocupa un cuerpo en tres dimensiones, y se mide en unidades cúbicas como cm³. Un cubo es un cuerpo con 6 caras cuadradas iguales, como un dado. Su volumen se calcula multiplicando el lado tres veces: lado × lado × lado, o lado³. Es como contar cuántos cubitos de 1 cm caben dentro.",
+    "basics": "El volumen es el espacio que ocupa un cuerpo en tres dimensiones: largo, ancho y alto. Se mide en unidades cúbicas, como el centímetro cúbico (cm³), que es un cubito de 1 cm de arista. Un cubo es un cuerpo geométrico con 6 caras cuadradas iguales, 12 aristas y 8 vértices, como un dado. Su volumen se calcula multiplicando la medida del lado tres veces: lado × lado × lado, que se escribe lado³. Esto equivale a contar cuántos cubitos de 1 cm caben dentro: una capa de 3 × 3 = 9 cubitos, repetida 3 veces en altura, da 27 cubitos. Por eso elevar un número a 3 se dice “elevar al cubo”.",
+    "people": [
+      {
+        "name": "Ernő Rubik",
+        "bio": "Ernő Rubik (nacido en 1944) es un arquitecto, escultor y profesor húngaro. En 1974 inventó el rompecabezas tridimensional que hoy se conoce como cubo de Rubik, uno de los juguetes más vendidos de la historia."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Volumen",
+        "meaning": "Espacio que ocupa un cuerpo en tres dimensiones; se mide en unidades cúbicas como cm³."
+      },
+      {
+        "term": "Cubo",
+        "meaning": "Cuerpo geométrico con 6 caras cuadradas iguales, como un dado."
+      },
+      {
+        "term": "Arista",
+        "meaning": "Segmento donde se juntan dos caras de un cuerpo; en el cubo, todas miden lo mismo (el lado)."
+      },
+      {
+        "term": "Centímetro cúbico (cm³)",
+        "meaning": "Volumen de un cubo de 1 cm de lado; equivale a 1 mililitro."
+      }
+    ],
     "steps": [
       "La fórmula es V = lado³.",
       "Reemplazamos: 3 × 3 × 3.",
       "3 × 3 = 9 y 9 × 3 = 27, así que V = 27 cm³."
     ],
     "distractors": [
-      {"option": "9 cm³", "why": "Es 3 × 3, el área de una sola cara; falta multiplicar por la tercera dimensión."},
-      {"option": "18 cm³", "why": "Es 3 × 3 × 2; se multiplicó por 2 en lugar de por 3."},
-      {"option": "36 cm³", "why": "Es 4 caras de 9 cm²; mezcla áreas de caras con volumen."}
+      {
+        "option": "9 cm³",
+        "why": "Es 3 × 3, el área de una sola cara; falta multiplicar por la tercera dimensión."
+      },
+      {
+        "option": "18 cm³",
+        "why": "Es 3 × 3 × 2; se multiplicó por 2 en lugar de por 3."
+      },
+      {
+        "option": "36 cm³",
+        "why": "Es 4 caras de 9 cm²; mezcla áreas de caras con volumen."
+      }
     ],
+    "deeper": "Un centímetro cúbico equivale exactamente a un mililitro, y un cubo de 10 cm de lado (1000 cm³) contiene un litro; por eso un cubo de 3 cm de lado podría contener 27 ml de agua. Un hecho sorprendente es que si duplicas el lado de un cubo, su volumen no se duplica, sino que se multiplica por 8 (2³). En la antigua Grecia existía un problema famoso, el de “duplicar el cubo”: construir solo con regla y compás un cubo con el doble de volumen que otro. Siglos después se demostró que es imposible con esas herramientas. El cubo de Rubik clásico, de 3 × 3 × 3, está formado precisamente por 27 cubitos aparentes, aunque el del centro no existe realmente.",
     "remember": "Volumen del cubo = lado × lado × lado."
   },
   {
     "id": "MATH_M_014",
     "title": "Porcentaje complementario",
-    "basics": "Un total completo siempre es el 100%. Si una parte del grupo representa cierto porcentaje, el resto representa lo que falta para llegar a 100%; a eso se le llama porcentaje complementario. Por ejemplo, si el 30% de una torta ya se comió, queda el 70%. Leer bien qué se pregunta evita responder con la parte equivocada.",
+    "basics": "Un total completo siempre corresponde al 100%. Si un grupo se divide en dos partes que no se mezclan, como hombres y mujeres en un curso, los porcentajes de ambas partes deben sumar 100%. Por eso, si conocemos el porcentaje de una parte, el de la otra es lo que falta para llegar a 100%; a eso se le llama porcentaje complementario. Por ejemplo, si el 30% de una torta ya se comió, queda el 70%. Luego, para saber cuántos elementos son, se calcula ese porcentaje del total. Leer bien qué se pregunta es clave para no responder con la parte equivocada.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Porcentaje complementario",
+        "meaning": "Lo que le falta a un porcentaje para llegar al 100%; el complemento de 40% es 60%."
+      },
+      {
+        "term": "Total",
+        "meaning": "Cantidad completa del grupo, que equivale al 100%; aquí, 30 estudiantes."
+      },
+      {
+        "term": "Partes excluyentes",
+        "meaning": "Partes de un grupo que no se superponen, de modo que cada elemento pertenece solo a una."
+      }
+    ],
     "steps": [
       "Si el 40% son hombres, las mujeres son 100% − 40% = 60%.",
       "Calculamos el 60% de 30: 0,60 × 30 = 18.",
       "Comprobación: los hombres son 0,40 × 30 = 12, y 12 + 18 = 30."
     ],
     "distractors": [
-      {"option": "12", "why": "Es la cantidad de hombres (40%), pero se pregunta por las mujeres."},
-      {"option": "15", "why": "Es la mitad del curso (50%), no el 60%."},
-      {"option": "20", "why": "20 de 30 es aproximadamente el 66,7%, no el 60%."}
+      {
+        "option": "12",
+        "why": "Es la cantidad de hombres (40%), pero se pregunta por las mujeres."
+      },
+      {
+        "option": "15",
+        "why": "Es la mitad del curso (50%), no el 60%."
+      },
+      {
+        "option": "20",
+        "why": "20 de 30 es aproximadamente el 66,7%, no el 60%."
+      }
     ],
+    "deeper": "El porcentaje complementario se usa todo el tiempo sin darnos cuenta: si la probabilidad de lluvia es 20%, la de que no llueva es 80%; si una batería está al 35%, ya gastó el 65%. En estadística, esta idea se llama “complemento” y es muy útil en probabilidad, porque a veces es más fácil calcular lo contrario de lo que se pregunta. También aparece en los descuentos: con 25% de rebaja pagas el 75%. Hay que tener cuidado cuando las categorías no son excluyentes, como en las encuestas donde se puede marcar más de una opción, porque ahí los porcentajes pueden sumar más de 100%. En este problema, además, había un atajo: 10% de 30 es 3, así que 60% es 6 × 3 = 18.",
     "remember": "Lo que falta para el 100% es el resto del grupo."
   },
   {
     "id": "MATH_M_015",
     "title": "Secuencias geométricas",
-    "basics": "En una secuencia geométrica, cada número se obtiene multiplicando el anterior por un mismo valor, llamado razón. Para descubrirla, se divide un término por el anterior. Estas secuencias crecen muy rápido. Por ejemplo, si una bacteria se divide en dos cada hora: 1, 2, 4, 8, 16...",
+    "basics": "En una secuencia geométrica, cada término se obtiene multiplicando el anterior por un mismo número, llamado razón. Es distinta de una secuencia aritmética, donde se suma siempre la misma cantidad. Para descubrir la razón, se divide un término por el anterior; si siempre da lo mismo, la secuencia es geométrica. Cuando la razón es mayor que 1, estas secuencias crecen muy rápido, porque cada vez se multiplica un número más grande. Por ejemplo, si una bacteria se divide en dos cada hora, la cantidad de bacterias sigue la secuencia 1, 2, 4, 8, 16, 32... Una pista para reconocerlas es que las diferencias entre términos van creciendo.",
+    "people": [
+      {
+        "name": "Thomas Malthus",
+        "bio": "Thomas Robert Malthus (1766–1834) fue un clérigo y economista inglés. En su “Ensayo sobre el principio de la población” (1798) planteó que la población tiende a crecer de forma geométrica (multiplicándose), mientras que los alimentos crecen de forma aritmética (sumando), lo que llevaría a crisis de escasez. Aunque sus predicciones no se cumplieron como él pensaba, su idea influyó mucho en la economía y en la biología."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Secuencia geométrica",
+        "meaning": "Secuencia en la que cada término es el anterior multiplicado por un número fijo."
+      },
+      {
+        "term": "Razón",
+        "meaning": "Número fijo por el que se multiplica cada término; aquí, 2."
+      },
+      {
+        "term": "Crecimiento exponencial",
+        "meaning": "Crecimiento en que la cantidad se multiplica por el mismo factor en cada paso, y por eso se dispara rápidamente."
+      }
+    ],
     "steps": [
       "Dividimos términos seguidos: 6 ÷ 3 = 2, 12 ÷ 6 = 2, 24 ÷ 12 = 2.",
       "La regla es multiplicar por 2.",
       "El siguiente término es 24 × 2 = 48."
     ],
     "distractors": [
-      {"option": "30", "why": "Suma 6 al 24, tratando la secuencia como si sumara una cantidad fija."},
-      {"option": "36", "why": "Suma 12 (la diferencia anterior), pero la regla es multiplicar, no sumar."},
-      {"option": "42", "why": "Suma 18, lo que no sigue la regla de duplicar."}
+      {
+        "option": "30",
+        "why": "Suma 6 al 24, tratando la secuencia como si sumara una cantidad fija."
+      },
+      {
+        "option": "36",
+        "why": "Suma 12 (la diferencia anterior), pero la regla es multiplicar, no sumar."
+      },
+      {
+        "option": "42",
+        "why": "Suma 18, lo que no sigue la regla de duplicar."
+      }
     ],
+    "deeper": "Una leyenda muy conocida cuenta que el inventor del ajedrez pidió como premio un grano de trigo en la primera casilla, dos en la segunda, cuatro en la tercera, y así duplicando hasta la casilla 64. El total supera los 18 trillones de granos, mucho más trigo del que se ha producido en toda la historia. Las secuencias geométricas describen el interés compuesto, la propagación de epidemias, las cadenas de mensajes y la reproducción de microorganismos. También existen con razón menor que 1, que decrecen: por ejemplo, la cantidad de un medicamento que queda en el cuerpo puede reducirse a la mitad cada cierto tiempo. El término número n se calcula como el primero por la razón elevada a (n − 1): aquí, 3 × 2⁴ = 48.",
     "remember": "Si las diferencias crecen, prueba dividir: aquí cada término se duplica."
   },
   {
     "id": "MATH_M_016",
     "title": "Velocidad, distancia y tiempo",
-    "basics": "La velocidad indica cuánta distancia se recorre en una unidad de tiempo; 90 km/h significa 90 kilómetros en cada hora. La fórmula es distancia = velocidad × tiempo. Es importante que el tiempo esté en la misma unidad que la velocidad: si la velocidad está en km/h, el tiempo debe estar en horas. Por ejemplo, a 60 km/h, en media hora recorres 30 km.",
+    "basics": "La velocidad indica cuánta distancia se recorre en una unidad de tiempo: 90 km/h significa que se recorren 90 kilómetros en cada hora. Las tres cantidades se relacionan con la fórmula distancia = velocidad × tiempo. De ella se obtienen las otras dos: velocidad = distancia ÷ tiempo, y tiempo = distancia ÷ velocidad. Es fundamental que las unidades coincidan: si la velocidad está en km/h, el tiempo debe estar en horas. Por eso, antes de calcular, hay que convertir los minutos a horas dividiendo por 60. Por ejemplo, a 60 km/h, en media hora (0,5 h) se recorren 30 km.",
+    "people": [
+      {
+        "name": "Galileo Galilei",
+        "bio": "Galileo Galilei (1564–1642) fue un físico, matemático y astrónomo italiano, considerado uno de los padres de la ciencia moderna. En su obra “Discursos y demostraciones matemáticas en torno a dos nuevas ciencias” (1638) estudió con rigor el movimiento, incluyendo la relación entre distancia, velocidad y tiempo. Insistió en medir y usar la matemática para describir la naturaleza."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Velocidad",
+        "meaning": "Distancia recorrida por unidad de tiempo, como kilómetros por hora (km/h)."
+      },
+      {
+        "term": "Conversión de unidades",
+        "meaning": "Cambiar una medida a otra unidad equivalente, como 40 minutos = 2/3 de hora."
+      },
+      {
+        "term": "Velocidad constante",
+        "meaning": "Velocidad que no cambia durante el trayecto; es lo que se supone en este tipo de problemas."
+      }
+    ],
     "steps": [
       "Pasamos los minutos a horas: 40 min = 40/60 h = 2/3 de hora.",
       "Aplicamos distancia = velocidad × tiempo: 90 × 2/3.",
       "90 ÷ 3 = 30, y 30 × 2 = 60 km."
     ],
     "distractors": [
-      {"option": "45 km", "why": "Es lo que se recorre en media hora (30 minutos), no en 40."},
-      {"option": "50 km", "why": "A 90 km/h, 50 km se recorren en unos 33 minutos, no en 40."},
-      {"option": "75 km", "why": "Es lo que se recorre en 50 minutos (90 × 5/6)."}
+      {
+        "option": "45 km",
+        "why": "Es lo que se recorre en media hora (30 minutos), no en 40."
+      },
+      {
+        "option": "50 km",
+        "why": "A 90 km/h, 50 km se recorren en unos 33 minutos, no en 40."
+      },
+      {
+        "option": "75 km",
+        "why": "Es lo que se recorre en 50 minutos (90 × 5/6)."
+      }
     ],
+    "deeper": "Un atajo para este tipo de problemas es calcular cuánto se recorre en un minuto: 90 km/h equivale a 90 ÷ 60 = 1,5 km por minuto, y en 40 minutos son 40 × 1,5 = 60 km. En la vida real, la velocidad casi nunca es constante, por eso se habla de velocidad media: la distancia total dividida por el tiempo total. Las aplicaciones de navegación como los GPS usan esta misma fórmula para estimar la hora de llegada. En física, la velocidad se mide en metros por segundo (m/s), y para pasar de km/h a m/s se divide por 3,6: 90 km/h son 25 m/s. Galileo fue de los primeros en estudiar el movimiento midiendo tiempos con experimentos, como dejar rodar bolas por planos inclinados.",
     "remember": "Convierte los minutos a horas antes de multiplicar: 40 min = 2/3 h."
   },
   {
     "id": "MATH_M_017",
     "title": "Ángulos del triángulo",
-    "basics": "En todo triángulo, la suma de sus tres ángulos interiores es siempre 180°. Un triángulo equilátero tiene sus tres lados iguales, y por eso también sus tres ángulos son iguales. Si conocemos la suma total y que los ángulos son iguales, basta dividir. Por ejemplo, las señales de tránsito triangulares de “ceda el paso” son triángulos equiláteros.",
+    "basics": "Un triángulo es un polígono de tres lados y tres ángulos interiores. En todo triángulo, sin importar su forma ni su tamaño, la suma de sus tres ángulos interiores es siempre 180°. Los triángulos se clasifican según sus lados: el equilátero tiene sus tres lados iguales, el isósceles tiene dos iguales y el escaleno los tiene todos distintos. En un triángulo equilátero, como los tres lados son iguales, también sus tres ángulos son iguales. Si conocemos la suma total y sabemos que los tres ángulos son iguales, basta dividir 180° por 3. Por ejemplo, las señales de tránsito triangulares de “ceda el paso” tienen forma de triángulo equilátero.",
+    "people": [
+      {
+        "name": "Euclides",
+        "bio": "Euclides (c. 300 a. C.) fue un matemático griego de Alejandría, autor de “Elementos”, la obra de geometría más influyente de la historia. En ella demostró que los tres ángulos interiores de cualquier triángulo suman dos ángulos rectos, es decir, 180° (Libro I, proposición 32). Su forma de razonar, partiendo de definiciones y postulados, sirvió de modelo a la matemática durante siglos."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Triángulo equilátero",
+        "meaning": "Triángulo con sus tres lados iguales y sus tres ángulos iguales, de 60° cada uno."
+      },
+      {
+        "term": "Ángulo interior",
+        "meaning": "Ángulo que se forma dentro de un polígono entre dos lados que se juntan."
+      },
+      {
+        "term": "Ángulo exterior",
+        "meaning": "Ángulo formado entre un lado y la prolongación del lado vecino; suma 180° con el interior."
+      }
+    ],
     "steps": [
       "La suma de los ángulos de cualquier triángulo es 180°.",
       "En el equilátero los tres ángulos son iguales.",
       "Cada ángulo mide 180° ÷ 3 = 60°."
     ],
     "distractors": [
-      {"option": "45°", "why": "Tres ángulos de 45° suman 135°, no 180°."},
-      {"option": "90°", "why": "Es un ángulo recto; tres de ellos sumarían 270°."},
-      {"option": "120°", "why": "Es el ángulo exterior del equilátero (180° − 60°), no el interior."}
+      {
+        "option": "45°",
+        "why": "Tres ángulos de 45° suman 135°, no 180°."
+      },
+      {
+        "option": "90°",
+        "why": "Es un ángulo recto; tres de ellos sumarían 270°."
+      },
+      {
+        "option": "120°",
+        "why": "Es el ángulo exterior del equilátero (180° − 60°), no el interior."
+      }
     ],
+    "deeper": "Se puede comprobar que los ángulos de un triángulo suman 180° con un experimento sencillo: recorta un triángulo de papel, corta sus tres esquinas y júntalas; formarán una línea recta. Esta propiedad vale en la geometría plana, la de una hoja de papel. Sobre una superficie curva, como la Tierra, los triángulos pueden sumar más de 180°: un triángulo con un vértice en el polo norte y dos en el ecuador puede tener tres ángulos rectos. El estudio de estas geometrías distintas, llamadas no euclidianas, fue clave en el siglo XIX y luego en la teoría de la relatividad. Seis triángulos equiláteros juntos forman un hexágono regular, porque 6 × 60° = 360°.",
     "remember": "Triángulo: 180° en total; equilátero: 60° cada ángulo."
   },
   {
     "id": "MATH_H_001",
     "title": "Sistemas de ecuaciones",
-    "basics": "Un sistema de ecuaciones es un conjunto de dos o más ecuaciones con las mismas incógnitas, que deben cumplirse al mismo tiempo. Un método para resolverlo es el de reducción: se suman o restan las ecuaciones para que una incógnita desaparezca. Por ejemplo, si la suma de dos números es 10 y su diferencia es 4, podemos encontrar ambos. Al final, se comprueba en ambas ecuaciones.",
+    "basics": "Un sistema de ecuaciones es un conjunto de dos o más ecuaciones con las mismas incógnitas, que deben cumplirse al mismo tiempo. Resolverlo es encontrar los valores de las incógnitas que hacen verdaderas todas las ecuaciones a la vez. Hay varios métodos: sustitución, igualación y reducción. En el método de reducción, se suman o restan las ecuaciones para que una de las incógnitas se cancele y quede una ecuación con una sola letra. Por ejemplo, si la suma de dos números es 10 y su diferencia es 4, al sumar ambas ecuaciones la y desaparece. Al final, se reemplaza para encontrar la otra incógnita y se comprueba en ambas ecuaciones.",
+    "people": [
+      {
+        "name": "Carl Friedrich Gauss",
+        "bio": "Carl Friedrich Gauss (1777–1855) fue un matemático alemán, considerado uno de los más grandes de la historia. El método de “eliminación gaussiana”, que generaliza la reducción para resolver sistemas con muchas ecuaciones e incógnitas, lleva su nombre porque lo usó y sistematizó en sus cálculos astronómicos. Sin embargo, una versión de ese método ya aparecía en un antiguo libro chino de matemática, los “Nueve capítulos sobre el arte matemático”."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Sistema de ecuaciones",
+        "meaning": "Grupo de ecuaciones con las mismas incógnitas que deben cumplirse simultáneamente."
+      },
+      {
+        "term": "Método de reducción",
+        "meaning": "Técnica que suma o resta ecuaciones para eliminar una incógnita."
+      },
+      {
+        "term": "Sustitución",
+        "meaning": "Reemplazar el valor conocido de una incógnita en otra ecuación para encontrar la que falta."
+      }
+    ],
     "steps": [
       "Sumamos las ecuaciones: (x + y) + (x − y) = 10 + 4, y la y se cancela.",
       "Queda 2x = 14, entonces x = 14 ÷ 2 = 7.",
@@ -555,16 +1622,50 @@
       "Comprobación: 7 − 3 = 4. Entonces x = 7."
     ],
     "distractors": [
-      {"option": "5", "why": "Con x = 5, y = 5, pero entonces x − y = 0, no 4."},
-      {"option": "6", "why": "Con x = 6, y = 4, pero entonces x − y = 2, no 4."},
-      {"option": "8", "why": "Con x = 8, y = 2, pero entonces x − y = 6, no 4."}
+      {
+        "option": "5",
+        "why": "Con x = 5, y = 5, pero entonces x − y = 0, no 4."
+      },
+      {
+        "option": "6",
+        "why": "Con x = 6, y = 4, pero entonces x − y = 2, no 4."
+      },
+      {
+        "option": "8",
+        "why": "Con x = 8, y = 2, pero entonces x − y = 6, no 4."
+      }
     ],
+    "deeper": "Gráficamente, cada ecuación de este sistema es una recta en el plano cartesiano, y la solución (7, 3) es el punto donde ambas rectas se cruzan. Si las rectas fueran paralelas, el sistema no tendría solución; si fueran la misma recta, tendría infinitas. Los sistemas de ecuaciones se usan para resolver problemas de mezclas, precios, horarios y repartos, y en ingeniería se resuelven sistemas con miles o millones de incógnitas mediante computadores. Un truco para este tipo de problema de “suma y diferencia”: el número mayor es (suma + diferencia) ÷ 2 = (10 + 4) ÷ 2 = 7. Los sistemas también son la base del álgebra lineal, una rama esencial en la inteligencia artificial y los gráficos por computador.",
     "remember": "Suma las ecuaciones para cancelar una letra y despeja la otra."
   },
   {
     "id": "MATH_H_002",
     "title": "Ecuaciones cuadráticas",
-    "basics": "Una ecuación cuadrática tiene la incógnita elevada al cuadrado, como x² − 5x + 6 = 0, y puede tener hasta dos soluciones. Una forma de resolverla es factorizar: escribirla como un producto de dos paréntesis. Para x² + bx + c, se buscan dos números que multiplicados den c y sumados den b. Si un producto es cero, al menos uno de los factores debe ser cero.",
+    "basics": "Una ecuación cuadrática, o de segundo grado, es aquella en la que la incógnita aparece elevada al cuadrado, como x² − 5x + 6 = 0. A diferencia de las ecuaciones de primer grado, puede tener hasta dos soluciones, llamadas raíces. Una forma de resolverla es factorizar, es decir, escribirla como un producto de dos paréntesis. Para una expresión del tipo x² + bx + c, se buscan dos números que multiplicados den c y sumados den b. Luego se usa una idea clave: si un producto es cero, al menos uno de los factores debe ser cero. Cuando no es fácil factorizar, se usa la fórmula general: x = (−b ± √(b² − 4ac)) ÷ 2a.",
+    "people": [
+      {
+        "name": "Al-Juarismi",
+        "bio": "Muhammad ibn Musa al-Juarismi (c. 780 – c. 850) fue un matemático y astrónomo persa que trabajó en la Casa de la Sabiduría de Bagdad. En su libro sobre “al-jabr” y “al-muqabala” explicó de forma sistemática cómo resolver ecuaciones cuadráticas, usando dibujos de cuadrados y rectángulos para justificar los pasos. De ese libro viene la palabra “álgebra”, y de su nombre latinizado viene la palabra “algoritmo”."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Ecuación cuadrática",
+        "meaning": "Ecuación en que la incógnita está elevada al cuadrado, de la forma ax² + bx + c = 0."
+      },
+      {
+        "term": "Factorizar",
+        "meaning": "Escribir una expresión como una multiplicación de factores más simples, como (x − 2)(x − 3)."
+      },
+      {
+        "term": "Raíz (solución)",
+        "meaning": "Valor de x que hace verdadera la ecuación, es decir, que la deja igual a cero."
+      },
+      {
+        "term": "Fórmula general",
+        "meaning": "Fórmula que resuelve cualquier ecuación cuadrática: x = (−b ± √(b² − 4ac)) ÷ 2a."
+      }
+    ],
     "steps": [
       "Buscamos dos números que multiplicados den 6 y sumados den −5: son −2 y −3.",
       "Factorizamos: (x − 2)(x − 3) = 0.",
@@ -572,176 +1673,548 @@
       "Comprobación: 2² − 5·2 + 6 = 0 y 3² − 5·3 + 6 = 0."
     ],
     "distractors": [
-      {"option": "x=1, x=6", "why": "Multiplican 6, pero suman 7; además 1² − 5·1 + 6 = 2, no 0."},
-      {"option": "x=-2, x=-3", "why": "Tiene los signos invertidos: con x = −2 se obtiene 4 + 10 + 6 = 20, no 0."},
-      {"option": "x=1, x=5", "why": "Con x = 1 se obtiene 2 y con x = 5 se obtiene 6; ninguno da 0."}
+      {
+        "option": "x=1, x=6",
+        "why": "Multiplican 6, pero suman 7; además 1² − 5·1 + 6 = 2, no 0."
+      },
+      {
+        "option": "x=-2, x=-3",
+        "why": "Tiene los signos invertidos: con x = −2 se obtiene 4 + 10 + 6 = 20, no 0."
+      },
+      {
+        "option": "x=1, x=5",
+        "why": "Con x = 1 se obtiene 2 y con x = 5 se obtiene 6; ninguno da 0."
+      }
     ],
+    "deeper": "Los babilonios ya resolvían problemas equivalentes a ecuaciones cuadráticas hace casi 4000 años, aunque los escribían en palabras. Con la fórmula general también se obtiene el resultado: con a = 1, b = −5 y c = 6, queda x = (5 ± √1) ÷ 2, es decir, 3 o 2. La expresión b² − 4ac se llama discriminante: si es positiva hay dos soluciones reales, si es cero hay una y si es negativa no hay soluciones reales. Gráficamente, la ecuación corresponde a una parábola, y las soluciones son los puntos donde corta al eje x. Las parábolas describen la trayectoria de un balón lanzado, la forma de las antenas satelitales y el diseño de algunos puentes.",
     "remember": "Para factorizar x² + bx + c, busca dos números que multipliquen c y sumen b."
   },
   {
     "id": "MATH_H_003",
     "title": "Volumen del cilindro",
-    "basics": "Un cilindro es un cuerpo con dos bases circulares iguales y paralelas, como una lata de bebida. Su volumen se calcula multiplicando el área de la base (un círculo, π × r²) por la altura h. La fórmula es V = π × r² × h, y se mide en unidades cúbicas. Es como apilar muchos círculos uno sobre otro hasta la altura del cilindro.",
+    "basics": "Un cilindro es un cuerpo geométrico con dos bases circulares iguales y paralelas, unidas por una superficie curva, como una lata de bebida o un tubo. Su volumen, es decir, el espacio que ocupa, se calcula multiplicando el área de la base por la altura. Como la base es un círculo, su área es π × r², donde r es el radio. Por eso la fórmula del volumen es V = π × r² × h, donde h es la altura, y el resultado se mide en unidades cúbicas como cm³. Una forma de imaginarlo es apilar muchos círculos delgados, uno sobre otro, hasta alcanzar la altura del cilindro. Es importante elevar el radio al cuadrado antes de multiplicar.",
+    "people": [
+      {
+        "name": "Arquímedes",
+        "bio": "Arquímedes de Siracusa (c. 287 – c. 212 a. C.) fue un matemático, físico e inventor griego, uno de los científicos más importantes de la Antigüedad. Demostró que una esfera ocupa exactamente 2/3 del volumen del cilindro que la contiene justo, y según relatos antiguos pidió que ese dibujo se grabara en su tumba. También es famoso por el principio que explica por qué flotan los objetos y por la exclamación “¡Eureka!”."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Cilindro",
+        "meaning": "Cuerpo con dos bases circulares iguales y paralelas unidas por una superficie curva."
+      },
+      {
+        "term": "Volumen",
+        "meaning": "Espacio que ocupa un cuerpo; se mide en unidades cúbicas como cm³."
+      },
+      {
+        "term": "Área de la base",
+        "meaning": "Superficie del círculo de la base: π × r²."
+      },
+      {
+        "term": "Área lateral",
+        "meaning": "Superficie curva que rodea el cilindro: 2 × π × r × h; no es un volumen."
+      }
+    ],
     "steps": [
       "La fórmula es V = π × r² × h.",
       "Elevamos el radio al cuadrado: 3² = 9.",
       "Multiplicamos: 3,14 × 9 = 28,26, y 28,26 × 10 = 282,6 cm³."
     ],
     "distractors": [
-      {"option": "94.2 cm³", "why": "Es π × r × h (3,14 × 3 × 10); falta elevar el radio al cuadrado."},
-      {"option": "188.4 cm³", "why": "Es 2 × π × r × h, el área lateral del cilindro (en cm²), no su volumen."},
-      {"option": "235.5 cm³", "why": "Equivale a 3,14 × 75, y 75 no es r² × h = 90."}
+      {
+        "option": "94.2 cm³",
+        "why": "Es π × r × h (3,14 × 3 × 10); falta elevar el radio al cuadrado."
+      },
+      {
+        "option": "188.4 cm³",
+        "why": "Es 2 × π × r × h, el área lateral del cilindro (en cm²), no su volumen."
+      },
+      {
+        "option": "235.5 cm³",
+        "why": "Equivale a 3,14 × 75, y 75 no es r² × h = 90."
+      }
     ],
+    "deeper": "Como 1 cm³ equivale a 1 mililitro, un cilindro de 3 cm de radio y 10 cm de altura contiene unos 282,6 ml, un poco menos que una lata típica de bebida de 350 ml. Las latas, tuberías, estanques de agua y silos tienen forma cilíndrica porque es fácil de fabricar y resiste bien la presión. La fórmula del cilindro sirve de base para otras: el volumen de un cono con la misma base y altura es exactamente un tercio del cilindro. Los ingenieros usan estos cálculos para saber cuánta agua cabe en un estanque o cuánto combustible tiene un tanque. Arquímedes estaba tan orgulloso de su descubrimiento sobre la esfera y el cilindro que lo consideraba su mayor logro.",
     "remember": "Volumen del cilindro = área del círculo × altura = π r² h."
   },
   {
     "id": "MATH_H_004",
     "title": "Probabilidad simple",
-    "basics": "La probabilidad mide qué tan posible es que ocurra un suceso, con un número entre 0 (imposible) y 1 (seguro). Cuando todos los resultados son igual de posibles, se calcula como casos favorables divididos por casos totales. Por ejemplo, al lanzar una moneda, la probabilidad de cara es 1/2. Las fracciones obtenidas conviene simplificarlas.",
+    "basics": "La probabilidad mide qué tan posible es que ocurra un suceso, con un número entre 0 y 1. Un suceso con probabilidad 0 es imposible, y uno con probabilidad 1 es seguro. Cuando todos los resultados posibles tienen la misma posibilidad de ocurrir, la probabilidad se calcula con la regla de Laplace: casos favorables divididos por casos totales. Los casos favorables son los que cumplen lo que buscamos, y los casos totales son todos los resultados posibles. Por ejemplo, al lanzar una moneda, la probabilidad de que salga cara es 1/2, porque hay 1 caso favorable de 2 posibles. Las fracciones obtenidas conviene simplificarlas, y también se pueden expresar como porcentaje.",
+    "people": [
+      {
+        "name": "Blaise Pascal",
+        "bio": "Blaise Pascal (1623–1662) fue un matemático, físico y filósofo francés. En 1654 mantuvo una famosa correspondencia con Pierre de Fermat sobre cómo repartir justamente las apuestas de un juego interrumpido, que se considera el nacimiento de la teoría de la probabilidad. También inventó una de las primeras calculadoras mecánicas."
+      },
+      {
+        "name": "Pierre de Fermat",
+        "bio": "Pierre de Fermat (nacido a comienzos del siglo XVII, fallecido en 1665) fue un abogado y matemático francés que, junto con Pascal, sentó las bases de la probabilidad en sus cartas de 1654."
+      },
+      {
+        "name": "Pierre-Simon Laplace",
+        "bio": "Pierre-Simon Laplace (1749–1827) fue un matemático y astrónomo francés que formuló de manera clásica la regla “casos favorables entre casos posibles”, que hoy lleva su nombre."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Probabilidad",
+        "meaning": "Número entre 0 y 1 que mide qué tan posible es que ocurra un suceso."
+      },
+      {
+        "term": "Casos favorables",
+        "meaning": "Resultados que cumplen la condición buscada; aquí, las 4 bolas rojas."
+      },
+      {
+        "term": "Casos totales",
+        "meaning": "Todos los resultados posibles del experimento; aquí, las 10 bolas."
+      },
+      {
+        "term": "Regla de Laplace",
+        "meaning": "Probabilidad = casos favorables ÷ casos totales, válida cuando todos los resultados son igual de probables."
+      }
+    ],
     "steps": [
       "Casos favorables (bolas rojas): 4.",
       "Casos totales: 4 + 6 = 10 bolas.",
       "Probabilidad = 4/10, que simplificada (÷2) es 2/5."
     ],
     "distractors": [
-      {"option": "1/4", "why": "Equivale a 2,5 de cada 10 bolas; no corresponde a 4 rojas de 10."},
-      {"option": "1/2", "why": "Supone que hay igual cantidad de rojas y azules, pero hay 4 y 6."},
-      {"option": "3/5", "why": "Es 6/10, la probabilidad de sacar una bola azul."}
+      {
+        "option": "1/4",
+        "why": "Equivale a 2,5 de cada 10 bolas; no corresponde a 4 rojas de 10."
+      },
+      {
+        "option": "1/2",
+        "why": "Supone que hay igual cantidad de rojas y azules, pero hay 4 y 6."
+      },
+      {
+        "option": "3/5",
+        "why": "Es 6/10, la probabilidad de sacar una bola azul."
+      }
     ],
+    "deeper": "La probabilidad de 2/5 equivale a 0,4 o 40%: si repitieras el experimento muchas veces, devolviendo la bola cada vez, sacarías una roja aproximadamente 4 de cada 10 veces. Fíjate que la probabilidad de roja (2/5) y la de azul (3/5) suman 1, porque una de las dos tiene que salir. La teoría de la probabilidad nació del estudio de los juegos de azar, pero hoy se usa en seguros, medicina, meteorología, encuestas, inteligencia artificial y control de calidad. Por ejemplo, cuando el pronóstico dice “60% de probabilidad de lluvia”, está aplicando estas ideas. Un error común es la “falacia del jugador”: creer que si salió roja varias veces seguidas, ahora “le toca” a la azul, aunque cada extracción con devolución es independiente.",
     "remember": "Probabilidad = casos favorables ÷ casos totales."
   },
   {
     "id": "MATH_H_005",
     "title": "Sucesión de Fibonacci",
-    "basics": "La sucesión de Fibonacci es una lista de números donde cada término es la suma de los dos anteriores. Comienza con 1, 1, y continúa 2 (1 + 1), 3 (1 + 2), 5 (2 + 3), y así sucesivamente. Lleva el nombre del matemático italiano Leonardo de Pisa, llamado Fibonacci. Aparece en la naturaleza, por ejemplo en la disposición de las semillas de un girasol.",
+    "basics": "La sucesión de Fibonacci es una lista de números en la que cada término es la suma de los dos anteriores. Comienza con 1 y 1, y continúa así: 2 (1 + 1), 3 (1 + 2), 5 (2 + 3), 8 (3 + 5), 13 (5 + 8), y así sucesivamente. A diferencia de las secuencias aritméticas o geométricas, aquí no se suma ni se multiplica siempre lo mismo: la regla depende de los dos términos anteriores. A este tipo de regla se le llama recursiva, porque cada término se calcula a partir de términos previos. Lleva el nombre del matemático italiano Leonardo de Pisa, apodado Fibonacci. Esta sucesión aparece sorprendentemente en la naturaleza, por ejemplo en la disposición de las semillas de un girasol o en las espirales de una piña.",
+    "people": [
+      {
+        "name": "Leonardo de Pisa (Fibonacci)",
+        "bio": "Leonardo de Pisa (c. 1170 – c. 1250), conocido como Fibonacci, fue un matemático italiano que aprendió matemática en el norte de África durante sus viajes comerciales. En su libro “Liber Abaci” (1202) difundió en Europa los números indoarábigos (0 al 9) y planteó un problema sobre la reproducción de conejos cuya solución es esta sucesión. Su obra ayudó a que Europa abandonara los números romanos para hacer cálculos."
+      },
+      {
+        "name": "Édouard Lucas",
+        "bio": "Édouard Lucas (1842–1891) fue un matemático francés que estudió a fondo esta sucesión y le dio el nombre de “sucesión de Fibonacci” en el siglo XIX."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Sucesión",
+        "meaning": "Lista ordenada de números que siguen una regla."
+      },
+      {
+        "term": "Regla recursiva",
+        "meaning": "Regla en la que cada término se calcula usando términos anteriores, como sumar los dos últimos."
+      },
+      {
+        "term": "Razón áurea",
+        "meaning": "Número aproximadamente igual a 1,618 al que se acerca el cociente entre dos términos seguidos de Fibonacci."
+      }
+    ],
     "steps": [
       "La regla es: cada término es la suma de los dos anteriores.",
       "Los dos últimos términos son 8 y 13.",
       "El siguiente es 8 + 13 = 21."
     ],
     "distractors": [
-      {"option": "18", "why": "Es 13 + 5, suma el término equivocado en lugar del 8."},
-      {"option": "20", "why": "No es la suma de los dos anteriores (8 + 13 = 21)."},
-      {"option": "24", "why": "Se pasa: la suma de 8 y 13 es 21, no 24."}
+      {
+        "option": "18",
+        "why": "Es 13 + 5, suma el término equivocado en lugar del 8."
+      },
+      {
+        "option": "20",
+        "why": "No es la suma de los dos anteriores (8 + 13 = 21)."
+      },
+      {
+        "option": "24",
+        "why": "Se pasa: la suma de 8 y 13 es 21, no 24."
+      }
     ],
+    "deeper": "El problema original del “Liber Abaci” preguntaba cuántas parejas de conejos habría al cabo de un año si cada pareja produce una nueva pareja cada mes a partir de su segundo mes de vida; la respuesta sigue esta sucesión. Siglos antes, matemáticos de la India ya conocían estos números al estudiar los ritmos de la poesía en sánscrito. Si divides un término por el anterior (21 ÷ 13 ≈ 1,615), el resultado se acerca cada vez más a la razón áurea, 1,618..., muy usada en arte y diseño. En la naturaleza, la cantidad de espirales en girasoles, piñas y algunas flores suele ser un número de Fibonacci. En informática, la sucesión se usa como ejemplo clásico para enseñar programación recursiva.",
     "remember": "Fibonacci: suma los dos últimos para obtener el siguiente."
   },
   {
     "id": "MATH_H_006",
     "title": "Interés compuesto",
-    "basics": "El interés es el dinero extra que gana un capital invertido. En el interés simple, se gana siempre sobre el monto inicial; en el interés compuesto, los intereses ganados se suman al capital y también generan intereses. La fórmula del compuesto es M = C × (1 + i)ⁿ, donde i es la tasa en decimal y n el número de períodos. Es como una bola de nieve que crece más rápido a medida que avanza.",
+    "basics": "El interés es el dinero extra que gana un capital (el dinero inicial) cuando se invierte o se presta durante un tiempo. En el interés simple, se gana siempre sobre el monto inicial, así que cada año se gana lo mismo. En el interés compuesto, en cambio, los intereses ganados se suman al capital, y en el período siguiente también generan intereses: se ganan “intereses sobre los intereses”. La fórmula del interés compuesto es M = C × (1 + i)ⁿ, donde C es el capital, i es la tasa en decimal y n el número de períodos. Por ejemplo, una tasa del 10% se escribe 0,10, y (1 + 0,10) = 1,10. Es como una bola de nieve que, al rodar, crece cada vez más rápido.",
+    "people": [
+      {
+        "name": "Jacob Bernoulli",
+        "bio": "Jacob Bernoulli (1655–1705) fue un matemático suizo de una familia famosa de científicos. En 1683, estudiando qué pasaría si el interés compuesto se calculara cada vez más seguido (cada mes, cada día, cada instante), descubrió que el resultado se acerca a un número especial, aproximadamente 2,718. Ese número hoy se llama “e” y es uno de los más importantes de la matemática."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Capital",
+        "meaning": "Dinero inicial que se invierte o se presta; aquí, $1000."
+      },
+      {
+        "term": "Tasa de interés",
+        "meaning": "Porcentaje que se gana o se paga por período sobre el dinero; aquí, 10% anual."
+      },
+      {
+        "term": "Interés simple",
+        "meaning": "Interés que se calcula siempre sobre el capital inicial, sin sumar los intereses anteriores."
+      },
+      {
+        "term": "Interés compuesto",
+        "meaning": "Interés que se calcula sobre el capital más los intereses acumulados de períodos anteriores."
+      }
+    ],
     "steps": [
       "Año 1: 1000 × 1,10 = 1100.",
       "Año 2: el interés se calcula sobre 1100: 1100 × 1,10 = 1210.",
       "Con la fórmula: 1000 × (1,10)² = 1000 × 1,21 = $1210."
     ],
     "distractors": [
-      {"option": "$1100", "why": "Es el monto después de solo 1 año."},
-      {"option": "$1200", "why": "Es interés simple (100 + 100), sin ganar intereses sobre los intereses."},
-      {"option": "$1221", "why": "Es un error de cálculo: 1,1² = 1,21, por lo que el monto es 1210, no 1221."}
+      {
+        "option": "$1100",
+        "why": "Es el monto después de solo 1 año."
+      },
+      {
+        "option": "$1200",
+        "why": "Es interés simple (100 + 100), sin ganar intereses sobre los intereses."
+      },
+      {
+        "option": "$1221",
+        "why": "Es un error de cálculo: 1,1² = 1,21, por lo que el monto es 1210, no 1221."
+      }
     ],
+    "deeper": "La diferencia entre interés simple y compuesto parece pequeña al principio ($1200 contra $1210), pero crece enormemente con el tiempo: al 10% anual, en 30 años el interés simple da $4000, mientras que el compuesto supera los $17.000. Existe la “regla del 72”: dividiendo 72 por la tasa de interés se estima en cuántos años se duplica el dinero; al 10%, unos 7,2 años. El interés compuesto juega a favor cuando se ahorra o invierte, pero en contra cuando se deben tarjetas de crédito o préstamos, porque la deuda crece de la misma forma. Por eso es importante entender la tasa de interés antes de pedir un crédito. El número e, descubierto por Bernoulli al estudiar este tema, aparece hoy en física, biología y estadística.",
     "remember": "Compuesto: el interés de cada año se calcula sobre el nuevo total."
   },
   {
     "id": "MATH_H_007",
     "title": "Permutaciones",
-    "basics": "Una permutación es una forma de ordenar un grupo de elementos, donde el orden importa. La cantidad de maneras de ordenar n elementos distintos es n! (n factorial), que significa n × (n − 1) × ... × 1. Por ejemplo, 3 personas pueden formar una fila de 3! = 6 maneras distintas. La idea es que para el primer lugar hay n opciones, para el segundo una menos, y así sucesivamente.",
+    "basics": "La combinatoria es la parte de la matemática que cuenta de cuántas maneras pueden ocurrir las cosas. Una permutación es una forma de ordenar un grupo de elementos en la que el orden importa: ABC y BAC son ordenamientos distintos. La cantidad de maneras de ordenar n elementos distintos es n! (se lee “n factorial”), que significa multiplicar n × (n − 1) × ... × 1. La idea es sencilla: para el primer lugar hay n opciones, para el segundo queda una menos, para el tercero dos menos, y así hasta el último. Por ejemplo, 3 personas pueden formar una fila de 3! = 3 × 2 × 1 = 6 maneras distintas. Este razonamiento se llama principio multiplicativo.",
+    "people": [
+      {
+        "name": "Christian Kramp",
+        "bio": "Christian Kramp (1760–1826) fue un matemático francés nacido en Estrasburgo. En 1808 introdujo la notación n! con signo de exclamación para el factorial, que se sigue usando en todo el mundo. Eligió esa notación como una forma breve y práctica de escribir productos largos."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Permutación",
+        "meaning": "Cada una de las formas de ordenar un conjunto de elementos, donde el orden sí importa."
+      },
+      {
+        "term": "Factorial (n!)",
+        "meaning": "Producto de todos los enteros desde n hasta 1; por ejemplo, 3! = 3 × 2 × 1 = 6."
+      },
+      {
+        "term": "Principio multiplicativo",
+        "meaning": "Si una tarea tiene varias etapas, el total de formas es el producto de las opciones de cada etapa."
+      },
+      {
+        "term": "Combinatoria",
+        "meaning": "Rama de la matemática que estudia cómo contar agrupaciones y ordenamientos."
+      }
+    ],
     "steps": [
       "Para el primer lugar hay 3 letras posibles, para el segundo quedan 2 y para el tercero 1.",
       "Total = 3 × 2 × 1 = 3! = 6.",
       "Son: ABC, ACB, BAC, BCA, CAB, CBA."
     ],
     "distractors": [
-      {"option": "3", "why": "Es solo la cantidad de letras, no la cantidad de ordenamientos."},
-      {"option": "9", "why": "Es 3 × 3, como si las opciones no disminuyeran al ir usando letras."},
-      {"option": "12", "why": "Al listar todas las posibilidades solo hay 6; 12 cuenta de más."}
+      {
+        "option": "3",
+        "why": "Es solo la cantidad de letras, no la cantidad de ordenamientos."
+      },
+      {
+        "option": "9",
+        "why": "Es 3 × 3, como si las opciones no disminuyeran al ir usando letras."
+      },
+      {
+        "option": "12",
+        "why": "Al listar todas las posibilidades solo hay 6; 12 cuenta de más."
+      }
     ],
+    "deeper": "Los factoriales crecen a una velocidad asombrosa: 5! = 120, 10! = 3.628.800, y 52! (las formas de ordenar una baraja inglesa) es un número de 68 cifras. Por eso, casi con seguridad, cada vez que alguien baraja bien un mazo obtiene un orden que nunca ha existido antes. Las permutaciones se usan para calcular contraseñas posibles, organizar horarios, analizar rutas de reparto y en genética. Por convención, 0! = 1, porque hay exactamente una manera de ordenar un conjunto vacío: no hacer nada. Cuando el orden no importa, como al elegir un equipo, se usan las combinaciones en lugar de las permutaciones.",
     "remember": "Ordenar n cosas distintas: n! = n × (n − 1) × ... × 1."
   },
   {
     "id": "MATH_H_008",
     "title": "Tangente de un ángulo",
-    "basics": "En un triángulo rectángulo, la tangente de un ángulo es el cateto opuesto dividido por el cateto adyacente; también es seno ÷ coseno. Si la tangente vale 1, ambos catetos miden lo mismo. Eso ocurre en un triángulo rectángulo isósceles, cuyos ángulos agudos miden 45°. Por ejemplo, al cortar un cuadrado por su diagonal se obtienen dos triángulos con ángulos de 45°.",
+    "basics": "La trigonometría estudia las relaciones entre los ángulos y los lados de los triángulos. En un triángulo rectángulo, para cada ángulo agudo se definen tres razones: seno (cateto opuesto ÷ hipotenusa), coseno (cateto adyacente ÷ hipotenusa) y tangente (cateto opuesto ÷ cateto adyacente). El cateto opuesto es el que está frente al ángulo, y el adyacente es el que lo forma junto a la hipotenusa. Si la tangente vale 1, significa que el cateto opuesto y el adyacente miden lo mismo. Eso ocurre en un triángulo rectángulo isósceles, cuyos dos ángulos agudos son iguales y miden 45° cada uno. Por ejemplo, al cortar un cuadrado por su diagonal se obtienen dos triángulos con ángulos de 45°, 45° y 90°.",
+    "people": [
+      {
+        "name": "Hiparco de Nicea",
+        "bio": "Hiparco de Nicea (c. 190 – c. 120 a. C.) fue un astrónomo y matemático griego, considerado el fundador de la trigonometría. Construyó una de las primeras tablas que relacionaban ángulos con longitudes de cuerdas en un círculo, para calcular posiciones de los astros. También elaboró un catálogo de estrellas y descubrió la precesión de los equinoccios."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Tangente (tan)",
+        "meaning": "En un triángulo rectángulo, cociente entre el cateto opuesto y el cateto adyacente a un ángulo."
+      },
+      {
+        "term": "Seno y coseno",
+        "meaning": "Razones trigonométricas: seno = opuesto ÷ hipotenusa; coseno = adyacente ÷ hipotenusa."
+      },
+      {
+        "term": "Cateto opuesto",
+        "meaning": "Cateto que está frente al ángulo que se estudia."
+      },
+      {
+        "term": "Cateto adyacente",
+        "meaning": "Cateto que forma el ángulo junto con la hipotenusa."
+      }
+    ],
     "steps": [
       "tan(θ) = 1 significa que el cateto opuesto es igual al adyacente.",
       "Con dos catetos iguales, el triángulo es isósceles y sus ángulos agudos son iguales: (180° − 90°) ÷ 2 = 45°.",
       "Por lo tanto, θ = 45°, ya que sen 45° = cos 45°."
     ],
     "distractors": [
-      {"option": "30°", "why": "tan 30° = √3/3 ≈ 0,577, menor que 1."},
-      {"option": "60°", "why": "tan 60° = √3 ≈ 1,732, mayor que 1."},
-      {"option": "90°", "why": "La tangente de 90° no está definida, porque el coseno es 0."}
+      {
+        "option": "30°",
+        "why": "tan 30° = √3/3 ≈ 0,577, menor que 1."
+      },
+      {
+        "option": "60°",
+        "why": "tan 60° = √3 ≈ 1,732, mayor que 1."
+      },
+      {
+        "option": "90°",
+        "why": "La tangente de 90° no está definida, porque el coseno es 0."
+      }
     ],
+    "deeper": "La tangente también mide la pendiente o inclinación de una recta: una pendiente de 1 significa que por cada metro que avanzas en horizontal subes un metro, es decir, una inclinación de 45°. Las señales de tránsito que indican “pendiente 10%” usan esta idea: la tangente del ángulo de la calle es 0,10. La trigonometría nació de la astronomía, para calcular posiciones de estrellas y planetas, y luego se volvió esencial en navegación, topografía, arquitectura y videojuegos. Los valores de 30°, 45° y 60° se llaman ángulos notables porque sus razones trigonométricas tienen valores exactos fáciles de recordar. Para encontrar un ángulo a partir de su tangente se usa la función inversa, arcotangente, presente en toda calculadora científica.",
     "remember": "tan = 1 cuando los catetos son iguales: θ = 45°."
   },
   {
     "id": "MATH_H_009",
     "title": "Máximo común divisor",
-    "basics": "Un divisor de un número es otro número que lo divide exactamente, sin resto. El máximo común divisor (MCD) de dos números es el mayor número que divide a ambos a la vez. Se puede encontrar descomponiendo en factores primos y multiplicando los factores comunes con su menor exponente. Por ejemplo, el MCD de 8 y 12 es 4.",
+    "basics": "Un divisor de un número es otro número que lo divide exactamente, sin dejar resto; por ejemplo, 4 es divisor de 12 porque 12 ÷ 4 = 3. Los divisores comunes de dos números son los que dividen a ambos a la vez. El máximo común divisor (MCD) es el mayor de esos divisores comunes. Una forma de encontrarlo es descomponer cada número en factores primos y multiplicar los factores que se repiten en ambos, cada uno con su menor exponente. Por ejemplo, el MCD de 8 y 12 es 4, porque 4 es el número más grande que divide a los dos. El MCD sirve para simplificar fracciones y para repartir cosas en grupos iguales lo más grandes posible.",
+    "people": [
+      {
+        "name": "Euclides",
+        "bio": "Euclides (c. 300 a. C.) fue un matemático griego que trabajó en Alejandría. En su obra “Elementos” (Libro VII) describió un método para encontrar el máximo común divisor de dos números mediante restas o divisiones sucesivas, conocido hoy como algoritmo de Euclides. Es uno de los algoritmos más antiguos que todavía se usan, incluso en computadores."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Divisor",
+        "meaning": "Número que divide a otro exactamente, sin resto."
+      },
+      {
+        "term": "Máximo común divisor (MCD)",
+        "meaning": "Mayor número que divide exactamente a dos o más números a la vez."
+      },
+      {
+        "term": "Factorización prima",
+        "meaning": "Escribir un número como producto de números primos, como 48 = 2⁴ × 3."
+      },
+      {
+        "term": "Algoritmo de Euclides",
+        "meaning": "Método para hallar el MCD dividiendo repetidamente y quedándose con los restos hasta que el resto sea 0."
+      }
+    ],
     "steps": [
       "Factorizamos: 48 = 2⁴ × 3 y 60 = 2² × 3 × 5.",
       "Factores comunes con menor exponente: 2² y 3.",
       "MCD = 2² × 3 = 4 × 3 = 12. Comprobación: 48 = 12 × 4 y 60 = 12 × 5."
     ],
     "distractors": [
-      {"option": "6", "why": "Divide a ambos, pero no es el mayor divisor común (12 es mayor)."},
-      {"option": "15", "why": "Divide a 60, pero no a 48 (48 ÷ 15 no es exacto)."},
-      {"option": "24", "why": "Divide a 48, pero no a 60 (60 ÷ 24 = 2,5)."}
+      {
+        "option": "6",
+        "why": "Divide a ambos, pero no es el mayor divisor común (12 es mayor)."
+      },
+      {
+        "option": "15",
+        "why": "Divide a 60, pero no a 48 (48 ÷ 15 no es exacto)."
+      },
+      {
+        "option": "24",
+        "why": "Divide a 48, pero no a 60 (60 ÷ 24 = 2,5)."
+      }
     ],
+    "deeper": "Con el algoritmo de Euclides el cálculo es muy rápido: 60 ÷ 48 da resto 12, y luego 48 ÷ 12 da resto 0, así que el MCD es 12. Una aplicación práctica: si tienes 48 lápices y 60 gomas y quieres armar el mayor número de paquetes iguales sin que sobre nada, puedes hacer 12 paquetes, cada uno con 4 lápices y 5 gomas. El MCD también permite simplificar fracciones al máximo: 48/60 = 4/5 dividiendo ambos por 12. Su “pariente” es el mínimo común múltiplo (MCM), que sirve para sumar fracciones con distinto denominador. Hoy el algoritmo de Euclides se usa en la criptografía que protege las comunicaciones por internet.",
     "remember": "MCD: factores primos comunes elevados al menor exponente."
   },
   {
     "id": "MATH_H_010",
-    "title": "Problemas de trabajo conjunto",
-    "basics": "En los problemas de trabajo, conviene pensar en cuánto del trabajo se hace en un día, llamado tasa. Si alguien termina un trabajo en 10 días, cada día hace 1/10 del trabajo. Cuando dos personas trabajan juntas, sus tasas se suman. Por ejemplo, si una llave llena una piscina en 2 horas y otra en 2 horas, juntas hacen 1/2 + 1/2 = 1 piscina por hora.",
+    "title": "Trabajo conjunto",
+    "basics": "En los problemas de trabajo conjunto, la clave es pensar en cuánto del trabajo se hace en una unidad de tiempo, por ejemplo en un día; a eso se le llama tasa o rendimiento. Si alguien termina un trabajo completo en 10 días, cada día hace 1/10 del trabajo. Cuando dos personas trabajan juntas, lo que se suma son sus tasas, no sus días. Si conocemos la tasa de ambos juntos y la de uno, la del otro se obtiene restando. Finalmente, el tiempo que tarda alguien es el inverso de su tasa: si hace 1/15 por día, tarda 15 días. Por ejemplo, si dos llaves llenan cada una un estanque en 2 horas, juntas hacen 1/2 + 1/2 = 1 estanque por hora.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Tasa de trabajo",
+        "meaning": "Fracción del trabajo total que se completa en una unidad de tiempo, como 1/10 por día."
+      },
+      {
+        "term": "Inverso de un número",
+        "meaning": "Número que multiplicado por el original da 1; el inverso de 1/15 es 15."
+      },
+      {
+        "term": "Mínimo común denominador",
+        "meaning": "Menor número que sirve como denominador común para sumar o restar fracciones; para 1/6 y 1/10 es 30."
+      }
+    ],
     "steps": [
       "Juntos hacen 1/6 del trabajo por día; el primero solo hace 1/10 por día.",
       "La tasa del segundo es 1/6 − 1/10 = 5/30 − 3/30 = 2/30 = 1/15.",
       "Si hace 1/15 del trabajo por día, solo tardaría 15 días."
     ],
     "distractors": [
-      {"option": "12", "why": "Juntos harían 1/10 + 1/12 = 11/60 por día y tardarían unos 5,5 días, no 6."},
-      {"option": "18", "why": "Juntos harían 1/10 + 1/18 = 7/45 por día y tardarían unos 6,4 días, no 6."},
-      {"option": "20", "why": "Juntos harían 1/10 + 1/20 = 3/20 por día y tardarían unos 6,7 días, no 6."}
+      {
+        "option": "12",
+        "why": "Juntos harían 1/10 + 1/12 = 11/60 por día y tardarían unos 5,5 días, no 6."
+      },
+      {
+        "option": "18",
+        "why": "Juntos harían 1/10 + 1/18 = 7/45 por día y tardarían unos 6,4 días, no 6."
+      },
+      {
+        "option": "20",
+        "why": "Juntos harían 1/10 + 1/20 = 3/20 por día y tardarían unos 6,7 días, no 6."
+      }
     ],
+    "deeper": "Se puede comprobar el resultado: en 6 días, el primer obrero hace 6/10 del trabajo y el segundo 6/15; como 6/10 + 6/15 = 18/30 + 12/30 = 30/30, juntos completan exactamente el trabajo. Una forma alternativa es imaginar el trabajo como 30 unidades (el mínimo común múltiplo de 6 y 10): juntos hacen 5 por día, el primero 3, así que el segundo hace 2 y tarda 30 ÷ 2 = 15 días. Un error muy común es promediar o sumar los días, pero eso no tiene sentido: trabajar juntos siempre debe tomar menos tiempo que el más rápido trabajando solo. Este mismo razonamiento sirve para llaves que llenan estanques, impresoras que imprimen documentos o computadores que procesan datos en paralelo. En física, la idea de “tasa” se parece a la de velocidad y a la de potencia.",
     "remember": "Trabajo conjunto: suma las tasas (1/días), no los días."
   },
   {
     "id": "MATH_H_011",
     "title": "Ángulos de polígonos",
-    "basics": "Todo polígono se puede dividir en triángulos trazando diagonales desde un mismo vértice. Un polígono de n lados se divide en (n − 2) triángulos, y cada triángulo suma 180°. Por eso, la suma de los ángulos interiores de un polígono es (n − 2) × 180°. Por ejemplo, un cuadrilátero (n = 4) suma (4 − 2) × 180° = 360°.",
+    "basics": "Un polígono es una figura plana cerrada formada por segmentos rectos; sus ángulos interiores son los que quedan dentro de la figura, en cada vértice. Todo polígono convexo se puede dividir en triángulos trazando diagonales desde un mismo vértice. Un polígono de n lados queda dividido en (n − 2) triángulos, y como los ángulos de cada triángulo suman 180°, la suma de los ángulos interiores del polígono es (n − 2) × 180°. Esta fórmula sirve para cualquier polígono convexo, sea regular o no. Por ejemplo, un cuadrilátero (n = 4) se divide en 2 triángulos y sus ángulos suman (4 − 2) × 180° = 360°. Si el polígono es regular, cada ángulo mide la suma total dividida por n.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Ángulo interior",
+        "meaning": "Ángulo formado dentro de un polígono por dos lados que se unen en un vértice."
+      },
+      {
+        "term": "Diagonal",
+        "meaning": "Segmento que une dos vértices no consecutivos de un polígono."
+      },
+      {
+        "term": "Pentágono regular",
+        "meaning": "Polígono de 5 lados iguales y 5 ángulos iguales, de 108° cada uno."
+      },
+      {
+        "term": "Polígono convexo",
+        "meaning": "Polígono sin “entradas”: todos sus ángulos interiores miden menos de 180°."
+      }
+    ],
     "steps": [
       "Un pentágono tiene n = 5 lados.",
-      "Se divide en 5 − 2 = 3 triángulos.",
+      "Desde un vértice se divide en 5 − 2 = 3 triángulos.",
       "Suma = 3 × 180° = 540°."
     ],
     "distractors": [
-      {"option": "360°", "why": "Es la suma de un cuadrilátero (4 lados), o la suma de los ángulos exteriores."},
-      {"option": "450°", "why": "Es 5 × 90°, como si cada ángulo fuera recto, lo cual no es así."},
-      {"option": "720°", "why": "Es la suma de un hexágono (6 lados): (6 − 2) × 180°."}
+      {
+        "option": "360°",
+        "why": "Es la suma de un cuadrilátero (4 lados), o la suma de los ángulos exteriores."
+      },
+      {
+        "option": "450°",
+        "why": "Es 5 × 90°, como si cada ángulo fuera recto, lo cual no es así."
+      },
+      {
+        "option": "720°",
+        "why": "Es la suma de un hexágono (6 lados): (6 − 2) × 180°."
+      }
     ],
+    "deeper": "En un pentágono regular, cada ángulo interior mide 540° ÷ 5 = 108°. Los ángulos exteriores de cualquier polígono convexo siempre suman 360°, sin importar cuántos lados tenga; es como dar una vuelta completa al recorrer su borde. Los pentágonos regulares no pueden cubrir un piso sin dejar huecos, porque 108° no divide exactamente a 360°, a diferencia de triángulos, cuadrados y hexágonos. El pentágono aparece en las estrellas de cinco puntas, en algunas flores y en el famoso edificio del Departamento de Defensa de Estados Unidos. Los balones de fútbol clásicos combinan 12 pentágonos y 20 hexágonos.",
     "remember": "Suma de ángulos interiores = (n − 2) × 180°."
   },
   {
     "id": "MATH_H_012",
     "title": "Logaritmos",
-    "basics": "Un logaritmo responde a la pregunta: ¿a qué exponente hay que elevar la base para obtener cierto número? Por ejemplo, log₁₀(1000) = 3, porque 10³ = 1000. Cuando se escribe “log” sin indicar base, normalmente se entiende base 10. Así, log(x) = 2 equivale a decir 10² = x.",
+    "basics": "Un logaritmo responde a la pregunta: ¿a qué exponente hay que elevar una base para obtener cierto número? Por ejemplo, log₁₀(1000) = 3, porque 10³ = 1000; aquí 10 es la base, 1000 es el número y 3 es el logaritmo. Es decir, el logaritmo es la operación inversa de la potencia, así como la resta es la inversa de la suma. Cuando se escribe “log” sin indicar la base, normalmente se entiende que la base es 10, llamado logaritmo decimal. Así, decir log(x) = 2 equivale a decir 10² = x. Los logaritmos sirven para trabajar con números muy grandes o muy pequeños, porque los convierten en números manejables.",
+    "people": [
+      {
+        "name": "John Napier",
+        "bio": "John Napier (1550–1617) fue un matemático y terrateniente escocés. En 1614 publicó “Mirifici Logarithmorum Canonis Descriptio”, la obra en que presentó los logaritmos, una herramienta que convertía multiplicaciones difíciles en sumas sencillas. Su invento aceleró enormemente los cálculos de astrónomos, navegantes e ingenieros."
+      },
+      {
+        "name": "Henry Briggs",
+        "bio": "Henry Briggs (1561–1630) fue un matemático inglés que, tras conversar con Napier, desarrolló los logaritmos en base 10 y publicó extensas tablas de ellos."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Logaritmo",
+        "meaning": "Exponente al que hay que elevar una base para obtener un número: log₁₀(100) = 2 porque 10² = 100."
+      },
+      {
+        "term": "Base",
+        "meaning": "Número que se eleva a una potencia; en los logaritmos decimales, la base es 10."
+      },
+      {
+        "term": "Logaritmo decimal",
+        "meaning": "Logaritmo en base 10; se escribe simplemente “log”."
+      },
+      {
+        "term": "Operación inversa",
+        "meaning": "Operación que deshace a otra; el logaritmo deshace la potencia."
+      }
+    ],
     "steps": [
       "log(x) = 2 en base 10 significa: 10 elevado a 2 da x.",
       "Calculamos 10² = 10 × 10 = 100.",
       "Por lo tanto, x = 100."
     ],
     "distractors": [
-      {"option": "20", "why": "Es 10 × 2; se multiplicó la base por el logaritmo en lugar de elevarla."},
-      {"option": "200", "why": "Es 2 × 100; log(200) ≈ 2,3, no 2."},
-      {"option": "1000", "why": "Es 10³, que corresponde a log(x) = 3."}
+      {
+        "option": "20",
+        "why": "Es 10 × 2; se multiplicó la base por el logaritmo en lugar de elevarla."
+      },
+      {
+        "option": "200",
+        "why": "Es 2 × 100; log(200) ≈ 2,3, no 2."
+      },
+      {
+        "option": "1000",
+        "why": "Es 10³, que corresponde a log(x) = 3."
+      }
     ],
+    "deeper": "Antes de las calculadoras, los científicos usaban tablas de logaritmos y reglas de cálculo para multiplicar números grandes, gracias a la propiedad log(a × b) = log(a) + log(b). Muchas escalas de la vida real son logarítmicas: la escala de pH en química, los decibeles para medir el sonido y las escalas de magnitud de los terremotos. En ellas, subir una unidad significa multiplicar por un factor fijo; por ejemplo, en la escala de pH, cada unidad representa diez veces más o menos acidez. Además del logaritmo decimal, es muy importante el logaritmo natural, cuya base es el número e (aproximadamente 2,718). Una forma rápida de calcular logaritmos decimales de potencias de 10 es contar los ceros: log(100) = 2 y log(1.000.000) = 6.",
     "remember": "log(x) = n en base 10 significa x = 10ⁿ."
   },
   {
     "id": "MATH_H_013",
     "title": "Problemas con cuadráticas",
-    "basics": "Algunos problemas geométricos llevan a una ecuación cuadrática. Se nombra con una letra la medida desconocida y se expresan las demás en función de ella. Al resolver, pueden salir dos soluciones, pero se descarta la que no tiene sentido, como una longitud negativa. Por ejemplo, si un lado mide w, otro 4 m más largo mide w + 4.",
+    "basics": "Algunos problemas geométricos llevan a una ecuación cuadrática, es decir, una ecuación donde la incógnita aparece al cuadrado. Esto pasa, por ejemplo, cuando se conoce el área de un rectángulo y la relación entre sus lados, porque el área se obtiene multiplicando dos medidas que dependen de la misma incógnita. El primer paso es nombrar con una letra la medida desconocida y expresar las demás en función de ella: si el ancho es w y el largo es 4 m mayor, el largo es w + 4. Luego se plantea la ecuación, se ordena igualándola a cero y se resuelve, por ejemplo factorizando. Al resolver pueden salir dos soluciones, pero se descarta la que no tiene sentido en el problema, como una longitud negativa. Al final se comprueba con los datos originales.",
+    "people": [
+      {
+        "name": "Al-Juarismi",
+        "bio": "Muhammad ibn Musa al-Juarismi (c. 780 – c. 850) fue un matemático persa que trabajó en Bagdad. En su libro de álgebra resolvía ecuaciones cuadráticas con un método geométrico llamado “completar el cuadrado”, dibujando cuadrados y rectángulos, muy parecido a este problema de terrenos. De su obra provienen las palabras “álgebra” y “algoritmo”."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Ecuación cuadrática",
+        "meaning": "Ecuación donde la incógnita está elevada al cuadrado, como w² + 4w − 96 = 0."
+      },
+      {
+        "term": "Factorización",
+        "meaning": "Escribir una expresión como producto de factores, como (w − 8)(w + 12)."
+      },
+      {
+        "term": "Solución válida",
+        "meaning": "Solución matemática que además tiene sentido en el contexto del problema, como una longitud positiva."
+      },
+      {
+        "term": "Completar el cuadrado",
+        "meaning": "Técnica que transforma la ecuación para obtener un cuadrado perfecto, como (w + 2)² = 100."
+      }
+    ],
     "steps": [
       "Ancho = w, largo = w + 4; área: w × (w + 4) = 96.",
       "Queda w² + 4w − 96 = 0, que se factoriza como (w − 8)(w + 12) = 0.",
@@ -749,58 +2222,152 @@
       "El ancho es 8 m. Comprobación: 8 × 12 = 96."
     ],
     "distractors": [
-      {"option": "10 m", "why": "Con ancho 10 el largo sería 14 y el área 140 m², no 96."},
-      {"option": "12 m", "why": "Es el largo del terreno, no el ancho."},
-      {"option": "14 m", "why": "Con ancho 14 el largo sería 18 y el área 252 m², no 96."}
+      {
+        "option": "10 m",
+        "why": "Con ancho 10 el largo sería 14 y el área 140 m², no 96."
+      },
+      {
+        "option": "12 m",
+        "why": "Es el largo del terreno, no el ancho."
+      },
+      {
+        "option": "14 m",
+        "why": "Con ancho 14 el largo sería 18 y el área 252 m², no 96."
+      }
     ],
+    "deeper": "Con el método de completar el cuadrado, este problema se resuelve así: w² + 4w = 96; se suma 4 a ambos lados y queda w² + 4w + 4 = 100, es decir, (w + 2)² = 100, de donde w + 2 = 10 y w = 8. Un camino más intuitivo es buscar dos números que se diferencien en 4 y cuyo producto sea 96, probando pares de factores: 8 × 12 = 96 cumple. Los babilonios ya resolvían problemas de terrenos rectangulares de este tipo en tablillas de arcilla hace casi 4000 años. Hoy estos cálculos se usan en arquitectura, diseño de envases y agricultura, cuando hay que ajustar medidas a un área fija. Aprender a descartar soluciones sin sentido es una habilidad clave al aplicar la matemática al mundo real.",
     "remember": "Descarta la solución negativa: una longitud siempre es positiva."
   },
   {
     "id": "MATH_H_014",
     "title": "Conteo sistemático",
-    "basics": "Contar de forma sistemática significa revisar todas las posibilidades en orden, para no olvidar ni repetir ninguna. Un número de dos cifras va de 10 a 99: la cifra de las decenas va de 1 a 9 (no puede ser 0) y la de las unidades de 0 a 9. Para resolver un conteo, se recorre cada valor posible de la primera cifra y se ve qué valor debe tener la segunda.",
+    "basics": "Contar de forma sistemática significa revisar todas las posibilidades en un orden fijo, para no olvidar ni repetir ninguna. Es una técnica básica de la combinatoria, la rama de la matemática que cuenta posibilidades. Un número de dos cifras va de 10 a 99: la cifra de las decenas puede ir de 1 a 9 (no puede ser 0, porque entonces el número tendría una sola cifra), y la de las unidades de 0 a 9. Para resolver un conteo con una condición, se recorre cada valor posible de la primera cifra y se ve qué valor debe tener la segunda. Si para cada decena hay exactamente una unidad que sirve, el total es igual a la cantidad de decenas posibles. Hacer una lista ordenada es la mejor forma de verificar.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Cifra (dígito)",
+        "meaning": "Cada uno de los símbolos del 0 al 9 que forman un número."
+      },
+      {
+        "term": "Número de dos cifras",
+        "meaning": "Número entre 10 y 99, cuya cifra de las decenas no puede ser 0."
+      },
+      {
+        "term": "Conteo sistemático",
+        "meaning": "Forma ordenada de enumerar todos los casos posibles sin omitir ni repetir ninguno."
+      }
+    ],
     "steps": [
       "Para cada decena d de 1 a 9, la unidad debe ser 9 − d, que siempre es una cifra válida (0 a 8).",
       "Los números son: 18, 27, 36, 45, 54, 63, 72, 81 y 90.",
       "En total hay 9 números."
     ],
     "distractors": [
-      {"option": "8", "why": "Olvida el 90, cuya unidad es 0."},
-      {"option": "10", "why": "Cuenta el 09, que no es un número de dos cifras."},
-      {"option": "11", "why": "Cuenta de más: solo hay una posibilidad por cada decena de 1 a 9."}
+      {
+        "option": "8",
+        "why": "Olvida el 90, cuya unidad es 0."
+      },
+      {
+        "option": "10",
+        "why": "Cuenta el 09, que no es un número de dos cifras."
+      },
+      {
+        "option": "11",
+        "why": "Cuenta de más: solo hay una posibilidad por cada decena de 1 a 9."
+      }
     ],
+    "deeper": "Los números de esta lista tienen algo en común: todos son múltiplos de 9. Esto se relaciona con la regla de divisibilidad del 9: un número es divisible por 9 si la suma de sus cifras es divisible por 9. Además, los números de la lista aumentan de 9 en 9, formando una secuencia aritmética. Si se pidiera que las cifras sumaran 10, habría también 9 números (19, 28, ..., 91), pero si sumaran 18 habría solo uno: el 99. El conteo sistemático se usa en informática para probar todos los casos de un programa, en probabilidad para contar casos favorables y en la vida diaria para organizar horarios o turnos.",
     "remember": "En números de dos cifras, la decena va de 1 a 9: no olvides el 90 ni cuentes el 09."
   },
   {
     "id": "MATH_H_015",
     "title": "Probabilidad con dados",
-    "basics": "Al lanzar un dado dos veces, cada lanzamiento tiene 6 resultados posibles, así que hay 6 × 6 = 36 combinaciones en total, todas igual de probables. Importa el orden: sacar 1 y luego 6 es distinto de sacar 6 y luego 1. La probabilidad de un suceso es casos favorables ÷ casos totales. Por ejemplo, la probabilidad de sacar dos seis es 1/36.",
+    "basics": "Un dado común tiene 6 caras, numeradas del 1 al 6, y si no está cargado cada cara tiene la misma probabilidad de salir: 1/6. Al lanzar un dado dos veces, cada resultado del primero se combina con cada resultado del segundo, así que hay 6 × 6 = 36 combinaciones posibles, todas igual de probables. En este conteo importa el orden: sacar 1 y luego 6 es un caso distinto de sacar 6 y luego 1. La probabilidad de un suceso se calcula como casos favorables ÷ casos totales. Las distintas sumas no son igual de probables: hay más formas de obtener 7 que de obtener 2 o 12. Por ejemplo, la probabilidad de sacar dos seis es solo 1/36, porque hay una única combinación (6, 6).",
+    "people": [
+      {
+        "name": "Gerolamo Cardano",
+        "bio": "Gerolamo Cardano (1501–1576) fue un médico, matemático y jugador italiano. Escribió “Liber de ludo aleae” (Libro sobre los juegos de azar), uno de los primeros estudios matemáticos de la probabilidad, donde analizó los resultados posibles al lanzar dados. El libro se publicó casi un siglo después de su muerte, en 1663."
+      },
+      {
+        "name": "Galileo Galilei",
+        "bio": "Galileo Galilei (1564–1642) fue un científico italiano que, además de sus trabajos en física y astronomía, escribió un breve estudio sobre los dados. En él explicó por qué con tres dados la suma 10 sale con más frecuencia que la suma 9, contando todas las combinaciones ordenadas."
+      }
+    ],
+    "terms": [
+      {
+        "term": "Espacio muestral",
+        "meaning": "Conjunto de todos los resultados posibles de un experimento; con dos dados tiene 36 elementos."
+      },
+      {
+        "term": "Par ordenado",
+        "meaning": "Pareja de resultados en la que importa el orden, como (1, 6), distinto de (6, 1)."
+      },
+      {
+        "term": "Sucesos equiprobables",
+        "meaning": "Resultados que tienen todos la misma probabilidad de ocurrir."
+      }
+    ],
     "steps": [
       "Casos totales: 6 × 6 = 36.",
       "Combinaciones que suman 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), es decir 6.",
       "Probabilidad = 6/36 = 1/6."
     ],
     "distractors": [
-      {"option": "1/9", "why": "Es 4/36, que corresponde a la suma 5 o a la suma 9."},
-      {"option": "5/36", "why": "Corresponde a la suma 6 o a la suma 8, que tienen 5 combinaciones."},
-      {"option": "1/12", "why": "Es 3/36, que corresponde a contar sin orden las 3 parejas (1-6, 2-5, 3-4)."}
+      {
+        "option": "1/9",
+        "why": "Es 4/36, que corresponde a la suma 5 o a la suma 9."
+      },
+      {
+        "option": "5/36",
+        "why": "Corresponde a la suma 6 o a la suma 8, que tienen 5 combinaciones."
+      },
+      {
+        "option": "1/12",
+        "why": "Es 3/36, que corresponde a contar sin orden las 3 parejas (1-6, 2-5, 3-4)."
+      }
     ],
+    "deeper": "Si haces una tabla con las 36 combinaciones, verás que las sumas forman una especie de pirámide: la suma 2 y la suma 12 tienen 1 caso cada una, la 3 y la 11 tienen 2, y así hasta la 7, que tiene 6. Por eso el 7 es la suma más probable con dos dados, y muchos juegos de mesa y de casino se basan en ese hecho. Es interesante notar que, para el 7, cada resultado del primer dado tiene exactamente un compañero que completa la suma, así que la probabilidad es 6/36 = 1/6. Un error histórico muy común fue contar sin orden, como si (1, 6) y (6, 1) fueran el mismo caso, lo que da probabilidades equivocadas. Estas ideas son la base de la estadística moderna y de las simulaciones por computador.",
     "remember": "Con dos dados hay 36 casos; el 7 es la suma más probable (6 casos)."
   },
   {
     "id": "MATH_H_016",
     "title": "Ecuaciones exponenciales",
-    "basics": "Una ecuación exponencial tiene la incógnita en el exponente, como 2^(x+1) = 32. Para resolverla, se escriben ambos lados como potencias de la misma base. Si las bases son iguales, los exponentes también deben serlo. Por ejemplo, si 3^x = 9 = 3², entonces x = 2.",
+    "basics": "Una ecuación exponencial es aquella en la que la incógnita aparece en el exponente, como 2^(x+1) = 32. En ellas no basta con despejar sumando o dividiendo, porque la x está “arriba”, en la potencia. La estrategia más sencilla es escribir ambos lados como potencias de la misma base. Si las bases son iguales, entonces los exponentes también deben ser iguales, y eso nos deja una ecuación común y corriente. Por ejemplo, si 3^x = 9, como 9 = 3², entonces x = 2. Cuando no se puede escribir con la misma base, se usan logaritmos para bajar el exponente.",
+    "people": [],
+    "terms": [
+      {
+        "term": "Ecuación exponencial",
+        "meaning": "Ecuación en la que la incógnita está en el exponente, como 2^(x+1) = 32."
+      },
+      {
+        "term": "Potencia",
+        "meaning": "Multiplicación repetida de una base; 2⁵ = 2 × 2 × 2 × 2 × 2 = 32."
+      },
+      {
+        "term": "Igualación de exponentes",
+        "meaning": "Regla que dice que si dos potencias de la misma base son iguales, sus exponentes también lo son."
+      }
+    ],
     "steps": [
       "Escribimos 32 como potencia de 2: 2 × 2 × 2 × 2 × 2 = 2⁵.",
       "Igualamos exponentes: x + 1 = 5.",
       "Despejamos: x = 5 − 1 = 4. Comprobación: 2^(4+1) = 2⁵ = 32."
     ],
     "distractors": [
-      {"option": "3", "why": "2^(3+1) = 2⁴ = 16, no 32."},
-      {"option": "5", "why": "5 es el exponente completo x + 1; falta restar 1 (2⁶ = 64)."},
-      {"option": "6", "why": "2^(6+1) = 2⁷ = 128, no 32."}
+      {
+        "option": "3",
+        "why": "2^(3+1) = 2⁴ = 16, no 32."
+      },
+      {
+        "option": "5",
+        "why": "5 es el exponente completo x + 1; falta restar 1 (2⁶ = 64)."
+      },
+      {
+        "option": "6",
+        "why": "2^(6+1) = 2⁷ = 128, no 32."
+      }
     ],
+    "deeper": "Las ecuaciones exponenciales aparecen cada vez que algo crece o decrece multiplicándose: poblaciones de bacterias, interés compuesto, desintegración radiactiva o la propagación de un virus. Por ejemplo, si una colonia de bacterias se duplica cada hora, la pregunta “¿cuándo habrá 32 veces más?” lleva a resolver 2^t = 32, cuya respuesta es t = 5 horas. Conviene memorizar las primeras potencias de 2 (2, 4, 8, 16, 32, 64, 128, 256...) porque aparecen constantemente, sobre todo en informática. Cuando el número no es una potencia exacta de la base, como en 2^x = 50, se usan logaritmos y el resultado no es entero. El símbolo ^ se usa en calculadoras y computadores para indicar potencias cuando no se puede escribir el exponente arriba.",
     "remember": "Iguala las bases y luego iguala los exponentes."
   }
 ]

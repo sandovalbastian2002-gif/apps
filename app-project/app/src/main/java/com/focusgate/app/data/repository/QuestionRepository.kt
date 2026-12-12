@@ -19,7 +19,7 @@ class QuestionRepository(private val questionDao: QuestionDao) {
      *  - Avoids repeating recently-shown questions while a fresh pool exists for that
      *    category/difficulty bucket. */
     suspend fun generateSession(settings: AppSettings): List<PresentedQuestion> {
-        val total = settings.questionsPerSession.coerceIn(5, 20)
+        val total = settings.questionsPerSession.coerceIn(3, 20)
         val categories = settings.enabledCategories.ifEmpty { Category.entries.toSet() }.toList()
         val difficultySequence = buildDifficultySequence(total, settings)
         val categorySequence = buildCategorySequence(total, categories)
