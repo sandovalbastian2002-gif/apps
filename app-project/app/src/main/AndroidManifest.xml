@@ -7,9 +7,18 @@
     <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"
         tools:ignore="ProtectedPermissions" />
 
-    <!-- Package visibility: we only ever need to check for / launch Instagram specifically. -->
+    <!-- Package visibility: Instagram (to relaunch it after a challenge), plus the home
+         launcher and keyboard apps so the gate can tell "went to the home screen" apart from
+         "the keyboard popped up inside Instagram". -->
     <queries>
         <package android:name="com.instagram.android" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.HOME" />
+        </intent>
+        <intent>
+            <action android:name="android.view.InputMethod" />
+        </intent>
     </queries>
 
     <application

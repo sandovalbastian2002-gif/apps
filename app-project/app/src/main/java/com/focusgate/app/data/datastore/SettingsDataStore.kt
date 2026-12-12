@@ -19,7 +19,7 @@ enum class ThemeMode { SYSTEM, LIGHT, DARK }
 
 data class AppSettings(
     val blockingEnabled: Boolean = true,
-    val questionsPerSession: Int = 10,
+    val questionsPerSession: Int = 5,
     val difficultyMode: DifficultyMode = DifficultyMode.PROGRESSIVE,
     val fixedDifficulty: Difficulty = Difficulty.MEDIUM,
     val enabledCategories: Set<Category> = Category.entries.toSet(),
@@ -42,7 +42,7 @@ class SettingsDataStore(private val context: Context) {
     val settingsFlow: Flow<AppSettings> = context.dataStore.data.map { prefs ->
         AppSettings(
             blockingEnabled = prefs[Keys.BLOCKING_ENABLED] ?: true,
-            questionsPerSession = prefs[Keys.QUESTIONS_PER_SESSION] ?: 10,
+            questionsPerSession = prefs[Keys.QUESTIONS_PER_SESSION] ?: 5,
             difficultyMode = prefs[Keys.DIFFICULTY_MODE]?.let { runCatching { DifficultyMode.valueOf(it) }.getOrNull() }
                 ?: DifficultyMode.PROGRESSIVE,
             fixedDifficulty = prefs[Keys.FIXED_DIFFICULTY]?.let { Difficulty.fromStorageKey(it) } ?: Difficulty.MEDIUM,

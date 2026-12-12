@@ -1,7 +1,8 @@
 # FocusGate
 
 Aplicación Android nativa (Kotlin + Jetpack Compose) que intercepta la apertura de Instagram
-y exige completar un desafío de 10 preguntas de conocimiento general antes de dejar pasar.
+y exige completar un desafío de preguntas de conocimiento general (5 por defecto) antes de
+dejar pasar.
 
 ## Estado de este entregable: compilado y funcionando
 
@@ -74,9 +75,12 @@ está disponible y es la que usan apps de bloqueo conocidas en Google Play:
 2. En cuanto ese evento dice `com.instagram.android` y el usuario no tiene ya un "pase" de
    desafío completado, el servicio lanza inmediatamente `BlockOverlayActivity` como una tarea
    nueva, que cubre toda la pantalla con el desafío de FocusGate.
-3. Completar las 10 preguntas otorga el pase y relanza Instagram. Salir de Instagram hacia
-   cualquier otra app (o al launcher) consume el pase: la próxima vez que se abra Instagram,
-   vuelve a pedirse el desafío completo.
+3. Completar las preguntas (5 por defecto, configurable) otorga el pase y relanza Instagram.
+   Mientras navegas dentro de Instagram (historias, mensajes, teclado, menús de compartir,
+   diálogos del sistema) el pase se mantiene: esas ventanas flotantes no cuentan como salir.
+4. El pase se consume —y la próxima apertura vuelve a pedir el desafío— cuando sales de
+   verdad: al ir a la pantalla de inicio se consume de inmediato; si cambias a otra app, solo
+   se consume si tardas más de 60 segundos en volver a Instagram.
 
 **Limitación documentada:** entre el paso 1 y el paso 2 hay un intervalo — normalmente muy
 por debajo de medio segundo, pero no estrictamente cero — en el que Instagram puede llegar a
