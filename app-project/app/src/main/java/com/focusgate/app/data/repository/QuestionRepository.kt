@@ -42,6 +42,21 @@ class QuestionRepository(private val questionDao: QuestionDao) {
         return chosen.mapIndexed { index, entity -> entity.toPresented(index + 1, chosen.size) }
     }
 
+    /** A different question for the same slot (same category and difficulty when possible),
+     *  used when the current one was answered wrong or its lesson was opened before answering,
+     *  so the user can't just pick the answer they were shown. Null if nothing unused is left. */
+    suspend fun replacementFor(
+        current: PresentedQuestion,
+        usedIds: Set<String>,
+        settings: AppSettings
+    ): PresentedQuestion? {
+        val categories = settings.enabledCategories.ifEmpty { Category.entries.toSet() }.toList()
+        val entity = pickQuestion(current.question.category, current.question.difficulty, usedIds, categories)
+            ?: return null
+        questionDao.markShown(entity.id, System.currentTimeMillis())
+        return entity.toPresented(current.positionInSession, current.totalInSession)
+    }
+
     private suspend fun pickQuestion(
         category: Category,
         difficulty: Difficulty,

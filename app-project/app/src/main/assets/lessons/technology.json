@@ -1,0 +1,802 @@
+[
+  {
+    "id": "TECHNOLOGY_E_001",
+    "title": "La CPU",
+    "basics": "Una computadora tiene muchas piezas, pero hay una que actúa como su \"cerebro\": la CPU. Su trabajo es leer las instrucciones de los programas y ejecutarlas una tras otra, haciendo cálculos y tomando decisiones simples a gran velocidad. Muchas siglas de informática vienen del inglés, y conviene conocer su significado para entender qué hace cada pieza. Piensa en la CPU como el cocinero de un restaurante: recibe las recetas (instrucciones) y las prepara con los ingredientes (datos).",
+    "steps": [
+      "CPU es una sigla en inglés: cada letra es la inicial de una palabra.",
+      "C = Central, P = Processing (procesamiento), U = Unit (unidad).",
+      "Por lo tanto, CPU significa Central Processing Unit, es decir, Unidad Central de Procesamiento."
+    ],
+    "distractors": [
+      {"option": "Central Process Unit", "why": "Se parece mucho, pero la palabra correcta es \"Processing\" (procesamiento), no \"Process\" (proceso)."},
+      {"option": "Computer Power Unit", "why": "Inventa palabras que empiezan con C y P; la CPU no es una unidad de energía de la computadora."},
+      {"option": "Central Printing Utility", "why": "La CPU no tiene nada que ver con imprimir; procesa instrucciones y datos."}
+    ],
+    "remember": "CPU = Unidad Central de Procesamiento: el cerebro que ejecuta las instrucciones."
+  },
+  {
+    "id": "TECHNOLOGY_E_002",
+    "title": "Memoria RAM",
+    "basics": "La memoria RAM es un tipo de memoria muy rápida donde la computadora guarda lo que está usando en este momento: los programas abiertos y los datos con los que trabajan. Es temporal (se dice \"volátil\"): cuando apagas el equipo, todo lo que había en la RAM se borra. Es distinta del disco o almacenamiento, que guarda tus archivos de forma permanente. Una buena analogía es un escritorio: en él pones los papeles que estás usando ahora, mientras que el archivador (el disco) guarda todo lo demás a largo plazo.",
+    "steps": [
+      "La pregunta pide la función principal de la RAM.",
+      "La RAM guarda datos y programas en uso para que la CPU los tenga a mano rápidamente.",
+      "Como su contenido se pierde al apagar, su almacenamiento es temporal: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Almacenar permanentemente todos los archivos del usuario", "why": "Eso lo hace el disco (SSD o HDD); la RAM se borra al apagar el equipo."},
+      {"option": "Enfriar el procesador", "why": "De enfriar se encargan ventiladores y disipadores, no la memoria."},
+      {"option": "Conectar la computadora a internet", "why": "La conexión a internet depende de la tarjeta de red y el router, no de la RAM."}
+    ],
+    "remember": "RAM = escritorio de trabajo: rápida, pero se vacía al apagar."
+  },
+  {
+    "id": "TECHNOLOGY_E_003",
+    "title": "La World Wide Web",
+    "basics": "Internet es la gran red física que conecta computadoras de todo el mundo. La World Wide Web (WWW, o simplemente \"la web\") es uno de los servicios que funcionan sobre internet: el conjunto de páginas conectadas entre sí mediante enlaces que abres con un navegador. Si internet fuera la red de carreteras, la web sería una de las cosas que circulan por ella, como los buses que te llevan de página en página. Por eso muchas direcciones de sitios comienzan con \"www\".",
+    "steps": [
+      "WWW son tres iniciales en inglés.",
+      "El orden correcto es World (mundo), Wide (amplia) y Web (red o telaraña).",
+      "Juntas forman World Wide Web: una \"telaraña\" de páginas que abarca todo el mundo."
+    ],
+    "distractors": [
+      {"option": "World Web Wide", "why": "Usa las palabras correctas pero en un orden que no tiene sentido en inglés."},
+      {"option": "Web World Wide", "why": "También desordena las palabras; el nombre real empieza con \"World\"."},
+      {"option": "Wide World Web", "why": "Invierte las dos primeras palabras; el nombre oficial es World Wide Web."}
+    ],
+    "remember": "WWW = World Wide Web: \"la red que se extiende por todo el mundo\"."
+  },
+  {
+    "id": "TECHNOLOGY_E_004",
+    "title": "Inteligencia artificial",
+    "basics": "La inteligencia artificial (IA) es el área de la informática que busca que las máquinas hagan tareas que normalmente requieren inteligencia humana. Algunos ejemplos son reconocer caras en una foto, entender lo que dices, traducir idiomas o recomendarte una película. No es un objeto físico ni un programa único: es un campo de estudio con muchas técnicas. Cuando tu celular sugiere la siguiente palabra mientras escribes, está usando una forma de IA.",
+    "steps": [
+      "La pregunta pide una definición básica de IA.",
+      "La IA se define por lo que logra: realizar tareas propias de la inteligencia humana.",
+      "La única opción que describe esa capacidad de los sistemas computacionales es la correcta."
+    ],
+    "distractors": [
+      {"option": "Un tipo de hardware exclusivo para videojuegos", "why": "La IA no es una pieza física y se usa en muchísimos ámbitos, no solo en videojuegos."},
+      {"option": "Un virus informático avanzado", "why": "Un virus es software malicioso; la IA es un campo de la informática con fines muy diversos."},
+      {"option": "Una red social especializada", "why": "Algunas redes sociales usan IA, pero la IA en sí no es una red social."}
+    ],
+    "remember": "IA = máquinas haciendo tareas que antes requerían inteligencia humana."
+  },
+  {
+    "id": "TECHNOLOGY_E_005",
+    "title": "El router",
+    "basics": "En una casa suele haber varios dispositivos conectados: celulares, computadores, televisores. El router es el aparato que organiza esa red: decide hacia dónde debe ir cada paquete de datos y conecta tu red local con internet. Funciona como un cartero o un controlador de tránsito: recibe la información y la envía al destinatario correcto, ya sea otro dispositivo de la casa o un servidor en internet. Muchos routers domésticos además emiten la señal Wi-Fi.",
+    "steps": [
+      "Piensa en qué hace falta para que varios dispositivos compartan una conexión a internet.",
+      "Alguien debe dirigir el tráfico de datos entre ellos y hacia afuera.",
+      "Esa es justamente la función del router: dirigir datos y conectar la red local a internet."
+    ],
+    "distractors": [
+      {"option": "Almacenar archivos de respaldo", "why": "Para respaldar archivos se usan discos o servicios en la nube, no el router."},
+      {"option": "Generar energía eléctrica para los dispositivos", "why": "El router consume electricidad; no la genera para otros aparatos."},
+      {"option": "Proteger físicamente los equipos del polvo", "why": "El router trabaja con datos, no es una cubierta física de protección."}
+    ],
+    "remember": "Router = controlador de tránsito de los datos de tu casa."
+  },
+  {
+    "id": "TECHNOLOGY_E_006",
+    "title": "Malware",
+    "basics": "\"Malware\" viene del inglés \"malicious software\", es decir, software malicioso. Es cualquier programa creado para dañar un equipo, robar información, espiar o tomar el control sin permiso del usuario. Dentro del malware hay varios tipos: virus, troyanos, gusanos, ransomware (que secuestra tus archivos), spyware (que te espía), entre otros. Es como un ladrón que entra a tu casa disfrazado de visita: se instala sin que lo notes y actúa en tu contra.",
+    "steps": [
+      "Separa la palabra: \"mal\" (de malicious, malicioso) + \"ware\" (de software).",
+      "Entonces malware es un software, no una pieza física.",
+      "Su objetivo es dañar, infiltrarse o alterar el sistema sin tu consentimiento: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Un tipo de hardware de última generación", "why": "El malware es software (programas), no un componente físico."},
+      {"option": "Una aplicación oficial de actualización del sistema", "why": "Las actualizaciones oficiales protegen el sistema; el malware busca dañarlo."},
+      {"option": "Un componente físico de la placa madre", "why": "La placa madre tiene piezas físicas; el malware es un programa."}
+    ],
+    "remember": "Malware = MALicious softWARE: programa hecho para hacer daño."
+  },
+  {
+    "id": "TECHNOLOGY_E_007",
+    "title": "La nube",
+    "basics": "Cuando se habla de \"la nube\" no se trata de algo en el cielo, sino de computadores muy potentes (servidores) que están en otro lugar, en grandes centros de datos, y a los que accedes por internet. En vez de guardar tus fotos solo en tu celular, puedes guardarlas en esos servidores y verlas desde cualquier dispositivo. También pueden ejecutar programas por ti, como un editor de documentos en línea. Es como guardar tus cosas en una bodega arrendada en lugar de en tu casa: no la ves, pero puedes ir a buscar lo tuyo cuando quieras.",
+    "steps": [
+      "La nube no está dentro de tu equipo: está en servidores remotos.",
+      "Para usarla necesitas internet, porque los servidores están lejos.",
+      "Esos servidores almacenan y procesan datos por ti: esa es la definición correcta."
+    ],
+    "distractors": [
+      {"option": "Un componente físico dentro de la computadora", "why": "La nube es justamente lo contrario: recursos fuera de tu equipo."},
+      {"option": "Un tipo de virus informático", "why": "La nube es un servicio legítimo de almacenamiento y procesamiento, no malware."},
+      {"option": "Una red exclusivamente local sin conexión a internet", "why": "La nube depende de internet para acceder a servidores remotos."}
+    ],
+    "remember": "La nube = computadores de otros a los que accedes por internet."
+  },
+  {
+    "id": "TECHNOLOGY_E_008",
+    "title": "Bits y bytes",
+    "basics": "Las computadoras guardan toda la información usando solo dos valores: 0 y 1. Cada uno de esos valores se llama bit (de \"binary digit\", dígito binario) y es la unidad de información más pequeña. Como un bit solo dice muy poco, se agrupan de a 8 para formar un byte, que alcanza para representar, por ejemplo, una letra. Es como las letras y las palabras: un bit sería una letra suelta y un byte una pequeña palabra con más significado.",
+    "steps": [
+      "La unidad mínima es el bit (0 o 1).",
+      "Por convención, los bits se agrupan de a 8 para formar un byte.",
+      "Por lo tanto, un byte tiene 8 bits."
+    ],
+    "distractors": [
+      {"option": "4 bits", "why": "Un grupo de 4 bits se llama \"nibble\" y equivale a medio byte."},
+      {"option": "16 bits", "why": "16 bits son 2 bytes, no uno."},
+      {"option": "2 bits", "why": "2 bits es muy poco; un byte reúne 8."}
+    ],
+    "remember": "1 byte = 8 bits (\"byte\" y \"ocho\" van juntos)."
+  },
+  {
+    "id": "TECHNOLOGY_E_009",
+    "title": "Wi-Fi",
+    "basics": "Wi-Fi es una tecnología que permite conectar dispositivos a una red sin cables. Funciona con ondas de radio, parecidas a las de una radio FM pero de otra frecuencia, que viajan por el aire entre tu dispositivo y un punto de acceso, normalmente el router. Gracias a eso puedes usar internet en cualquier parte de tu casa sin enchufar nada. Es como hablar con alguien en otra pieza: no necesitas un tubo entre ambos, el sonido viaja por el aire.",
+    "steps": [
+      "La clave del Wi-Fi es que es inalámbrico, es decir, sin cables.",
+      "Transmite los datos usando ondas de radio.",
+      "Por eso la respuesta correcta es conectar dispositivos a una red de forma inalámbrica con ondas de radio."
+    ],
+    "distractors": [
+      {"option": "Conectar dispositivos a internet mediante cables de fibra óptica obligatoriamente", "why": "El Wi-Fi existe precisamente para no necesitar cables."},
+      {"option": "Aumentar la velocidad del procesador de una computadora", "why": "El Wi-Fi tiene que ver con la conexión de red, no con la velocidad de la CPU."},
+      {"option": "Proteger los dispositivos contra virus informáticos", "why": "Eso lo hacen los antivirus y otras herramientas de seguridad, no el Wi-Fi."}
+    ],
+    "remember": "Wi-Fi = red sin cables que viaja por ondas de radio."
+  },
+  {
+    "id": "TECHNOLOGY_E_010",
+    "title": "Software",
+    "basics": "Un computador tiene dos grandes partes: lo que puedes tocar y lo que no. El software es la parte que no se toca: los programas, aplicaciones y sistemas operativos, es decir, las instrucciones que le dicen a la máquina qué hacer. El hardware, en cambio, son las piezas físicas como el teclado, la pantalla o el disco. Una analogía: el hardware es un piano y el software es la partitura que indica qué notas tocar.",
+    "steps": [
+      "Pregúntate si lo que se describe se puede tocar o no.",
+      "El software no se toca: son programas e instrucciones.",
+      "La opción que habla del conjunto de programas que permiten realizar tareas es la correcta."
+    ],
+    "distractors": [
+      {"option": "Un componente físico de la computadora, como el teclado o el monitor", "why": "Eso es hardware, la parte física que sí se puede tocar."},
+      {"option": "Un tipo de cable de conexión", "why": "Un cable es un objeto físico, por lo tanto es hardware."},
+      {"option": "Un dispositivo de almacenamiento externo", "why": "Un disco externo es hardware; el software es lo que se guarda o ejecuta en él."}
+    ],
+    "remember": "Hardware se toca; software se ejecuta."
+  },
+  {
+    "id": "TECHNOLOGY_E_011",
+    "title": "Contraseñas seguras",
+    "basics": "Una contraseña es una clave secreta que demuestra que eres tú quien quiere entrar a una cuenta o dispositivo. Una contraseña segura es larga, mezcla letras, números y símbolos, y no es fácil de adivinar (nada de \"123456\" ni tu fecha de nacimiento). Funciona igual que la llave de tu casa: si es fácil de copiar, cualquiera puede entrar. Su único propósito es proteger el acceso, no mejorar el rendimiento del equipo.",
+    "steps": [
+      "Piensa para qué sirve cualquier llave o clave: para que solo entre quien debe entrar.",
+      "Una contraseña segura dificulta que personas no autorizadas la adivinen.",
+      "Por eso su propósito es proteger el acceso a una cuenta o sistema."
+    ],
+    "distractors": [
+      {"option": "Hacer que el dispositivo funcione más rápido", "why": "La contraseña no influye en la velocidad del equipo."},
+      {"option": "Aumentar el espacio de almacenamiento disponible", "why": "Una contraseña no ocupa ni libera espacio relevante en el disco."},
+      {"option": "Mejorar la calidad de la conexión a internet", "why": "La calidad de la conexión depende de la red, no de tu contraseña."}
+    ],
+    "remember": "Contraseña segura = llave difícil de copiar para tu cuenta."
+  },
+  {
+    "id": "TECHNOLOGY_E_012",
+    "title": "GPS",
+    "basics": "GPS significa \"Sistema de Posicionamiento Global\". Alrededor de la Tierra giran decenas de satélites que envían constantemente señales con la hora exacta y su posición. Tu celular recibe señales de varios de ellos a la vez y, midiendo cuánto tardó cada señal en llegar, calcula dónde estás. Es como saber dónde estás parado midiendo tu distancia a varios faros conocidos. Por eso las aplicaciones de mapas pueden mostrarte tu ubicación.",
+    "steps": [
+      "La palabra clave es \"posicionamiento\": el GPS sirve para saber la posición.",
+      "Lo logra usando señales que llegan desde satélites.",
+      "Por lo tanto, se usa para determinar la ubicación geográfica de un dispositivo."
+    ],
+    "distractors": [
+      {"option": "Para aumentar la velocidad de procesamiento de un dispositivo", "why": "El GPS no acelera el procesador; solo calcula la ubicación."},
+      {"option": "Para almacenar grandes cantidades de datos", "why": "Almacenar datos es función del disco o la memoria, no del GPS."},
+      {"option": "Para proteger un dispositivo contra virus informáticos", "why": "La protección contra virus la dan los antivirus; el GPS es para ubicarse."}
+    ],
+    "remember": "GPS = satélites que te dicen dónde estás."
+  },
+  {
+    "id": "TECHNOLOGY_E_013",
+    "title": "Hardware",
+    "basics": "El hardware es toda la parte física de un computador: lo que puedes ver y tocar, como la pantalla, el teclado, el procesador o el disco duro. Lo opuesto es el software, que son los programas e información que funcionan dentro de esas piezas. Una regla sencilla: si se puede tocar con la mano, es hardware; si no, es software. Un archivo, por ejemplo, vive dentro del disco, pero el archivo en sí no es una pieza física.",
+    "steps": [
+      "Revisa cada opción y pregúntate: ¿se puede tocar?",
+      "El sistema operativo, la aplicación y el archivo de texto no se tocan: son software o datos.",
+      "El disco duro es una pieza física dentro del computador, así que es hardware."
+    ],
+    "distractors": [
+      {"option": "Un sistema operativo", "why": "Un sistema operativo (como Windows o Android) es software."},
+      {"option": "Una aplicación de mensajería", "why": "Una aplicación es un programa, por lo tanto software."},
+      {"option": "Un archivo de texto", "why": "Un archivo es información guardada, no una pieza física."}
+    ],
+    "remember": "Si lo puedes tocar, es hardware."
+  },
+  {
+    "id": "TECHNOLOGY_E_014",
+    "title": "Firewall",
+    "basics": "Todo lo que entra y sale de tu computador por la red viaja en pequeños paquetes de datos. Un firewall o cortafuegos es un filtro que revisa esos paquetes y decide cuáles dejar pasar y cuáles bloquear según unas reglas de seguridad. Puede ser un programa en tu computador o un aparato en la red. Es como el guardia en la entrada de un edificio: revisa quién entra y quién sale, y detiene a quien no está autorizado.",
+    "steps": [
+      "Un firewall trabaja con el tráfico de red, es decir, los datos que entran y salen.",
+      "Revisa ese tráfico según reglas y bloquea lo no autorizado.",
+      "Por eso la respuesta es monitorear y controlar el tráfico para bloquear accesos no autorizados."
+    ],
+    "distractors": [
+      {"option": "Aumentar la velocidad de descarga de archivos", "why": "El firewall filtra el tráfico; no hace más rápida la conexión."},
+      {"option": "Almacenar copias de seguridad automáticas", "why": "Las copias de seguridad son tarea de programas de respaldo, no del firewall."},
+      {"option": "Mejorar la resolución de la pantalla", "why": "La resolución depende de la pantalla y la tarjeta gráfica, no de la seguridad de red."}
+    ],
+    "remember": "Firewall = guardia de seguridad del tráfico de red."
+  },
+  {
+    "id": "TECHNOLOGY_E_015",
+    "title": "Aprendizaje automático",
+    "basics": "Tradicionalmente, para que un computador hiciera algo, un programador escribía cada regla paso a paso. El aprendizaje automático (machine learning) es una rama de la inteligencia artificial donde, en vez de eso, se le muestran muchos ejemplos al sistema y este descubre los patrones por sí mismo. Por ejemplo, si le muestras miles de correos marcados como \"spam\" o \"no spam\", aprende a reconocer el spam sin que nadie le escriba las reglas. Es parecido a cómo un niño aprende a reconocer perros viendo muchos perros, no leyendo una definición.",
+    "steps": [
+      "La idea central es que el sistema aprende de los datos.",
+      "Con esos datos detecta patrones y mejora su desempeño.",
+      "No hace falta programar cada regla a mano: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Un método para enseñar manualmente cada regla posible a una computadora", "why": "Eso es la programación tradicional; el aprendizaje automático evita escribir cada regla."},
+      {"option": "Un tipo de hardware especializado en videojuegos", "why": "El aprendizaje automático es un método de software, no una pieza física."},
+      {"option": "Un protocolo de seguridad para redes inalámbricas", "why": "Los protocolos de seguridad Wi-Fi son otra cosa; aquí se habla de aprender de datos."}
+    ],
+    "remember": "Machine learning = aprender de ejemplos en vez de seguir reglas escritas a mano."
+  },
+  {
+    "id": "TECHNOLOGY_E_016",
+    "title": "Puertos USB",
+    "basics": "USB significa \"Bus Serie Universal\" y es un estándar, o sea, un acuerdo común sobre cómo conectar aparatos. Gracias a él, un mismo tipo de enchufe sirve para conectar teclados, ratones, pendrives, impresoras o cargar el celular. Un cable USB puede transportar datos (por ejemplo, copiar fotos) y también energía (por ejemplo, cargar una batería). Es como un enchufe universal que muchos aparatos distintos entienden.",
+    "steps": [
+      "La U de USB significa \"universal\": sirve para conectar muchos tipos de dispositivos.",
+      "A través de él viajan datos y también energía.",
+      "Por eso se usa para conectar periféricos y transferir datos o energía."
+    ],
+    "distractors": [
+      {"option": "Para medir la temperatura del procesador", "why": "La temperatura se mide con sensores internos, no con el puerto USB."},
+      {"option": "Para transmitir señales de televisión exclusivamente", "why": "El USB conecta muchos tipos de aparatos; no es exclusivo para televisión."},
+      {"option": "Para aumentar la memoria RAM de forma permanente", "why": "La RAM se amplía instalando módulos en la placa madre, no por USB."}
+    ],
+    "remember": "USB = conector universal para datos y energía."
+  },
+  {
+    "id": "TECHNOLOGY_E_017",
+    "title": "Chatbots",
+    "basics": "Un chatbot es un programa que conversa contigo por escrito o por voz, como si fuera una persona. La palabra combina \"chat\" (conversación) y \"bot\" (robot o programa automático). Los más simples siguen respuestas predefinidas; los más modernos usan inteligencia artificial para entender lo que escribes y responder de forma natural. Seguramente has hablado con uno al pedir ayuda en la página de un banco o una tienda.",
+    "steps": [
+      "Divide la palabra: \"chat\" = conversación, \"bot\" = programa automático.",
+      "Entonces un chatbot es un programa que conversa.",
+      "Simula una conversación con personas, muchas veces usando IA: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Un virus informático que se propaga por correo electrónico", "why": "Un chatbot es un programa útil para conversar, no malware."},
+      {"option": "Un componente físico del teclado", "why": "El chatbot es software, no una pieza física."},
+      {"option": "Un tipo de cable de red", "why": "Un cable es hardware; el chatbot es un programa conversacional."}
+    ],
+    "remember": "Chatbot = chat + bot: un programa que conversa contigo."
+  },
+  {
+    "id": "TECHNOLOGY_M_001",
+    "title": "RAM versus almacenamiento",
+    "basics": "Un computador usa dos tipos de lugares para guardar información. La RAM es memoria de trabajo: muy rápida, pero volátil, es decir, se borra cuando se corta la energía. El almacenamiento (un SSD o un HDD) es más lento, pero persistente: tus archivos siguen ahí aunque apagues el equipo. Imagina una pizarra (la RAM), donde escribes rápido pero se borra al final del día, y un cuaderno (el disco), donde lo escrito queda guardado.",
+    "steps": [
+      "La pregunta pide la diferencia fundamental, no cualquier diferencia.",
+      "La RAM pierde sus datos sin energía; el SSD o HDD los conserva.",
+      "Esa diferencia entre volátil y permanente es la que describe la opción correcta."
+    ],
+    "distractors": [
+      {"option": "No hay ninguna diferencia, ambos cumplen exactamente la misma función", "why": "Cumplen funciones distintas: una es memoria de trabajo temporal y el otro guarda datos a largo plazo."},
+      {"option": "El SSD siempre es más lento que la RAM en todos los casos de uso", "why": "Aunque la RAM suele ser más rápida, la velocidad no es la diferencia fundamental: lo clave es que la RAM es volátil y el SSD no."},
+      {"option": "La RAM solo se usa para almacenar fotos y videos", "why": "La RAM guarda cualquier dato o programa en uso, y además de forma temporal."}
+    ],
+    "remember": "RAM = pizarra que se borra; disco = cuaderno que se conserva."
+  },
+  {
+    "id": "TECHNOLOGY_M_002",
+    "title": "Direcciones IPv4 e IPv6",
+    "basics": "Cada dispositivo conectado a internet necesita una dirección IP, que funciona como la dirección postal de una casa: permite que los datos lleguen al lugar correcto. El sistema IPv4, creado en los años 80, usa números de 32 bits, lo que da unos 4.300 millones de direcciones posibles. Eso parecía muchísimo, pero con la llegada de miles de millones de celulares, computadores y aparatos conectados, las direcciones empezaron a agotarse. IPv6 usa números de 128 bits, lo que da una cantidad prácticamente inagotable de direcciones.",
+    "steps": [
+      "IPv4 tiene un número fijo y limitado de direcciones (unos 4.300 millones).",
+      "El crecimiento masivo de dispositivos conectados fue agotando esas direcciones.",
+      "IPv6 se creó para ampliar enormemente ese espacio: esa es la razón principal."
+    ],
+    "distractors": [
+      {"option": "IPv4 no permitía conectar impresoras a la red", "why": "Las impresoras en red funcionan perfectamente con IPv4."},
+      {"option": "IPv6 funciona exclusivamente con redes inalámbricas", "why": "IPv6 funciona tanto en redes con cable como inalámbricas."},
+      {"option": "IPv4 nunca tuvo direcciones suficientes desde su creación", "why": "Al crearse sí alcanzaban; el problema apareció después, con el crecimiento de internet."}
+    ],
+    "remember": "IPv6 existe porque a IPv4 se le acabaron las \"direcciones de casa\"."
+  },
+  {
+    "id": "TECHNOLOGY_M_003",
+    "title": "Supervisado vs. no supervisado",
+    "basics": "En el aprendizaje automático, un modelo aprende a partir de datos, y hay dos formas básicas de hacerlo. En el aprendizaje supervisado, cada ejemplo viene con su respuesta correcta (una \"etiqueta\"), como fotos marcadas \"gato\" o \"perro\", y el modelo aprende a predecir esa etiqueta. En el no supervisado, los datos no traen respuesta, y el modelo busca por sí solo grupos o patrones, como agrupar clientes con gustos parecidos. Es la diferencia entre estudiar con un solucionario y ordenar una caja de botones por colores sin que nadie te diga las categorías.",
+    "steps": [
+      "Fíjate en si los datos de entrenamiento traen la respuesta correcta.",
+      "Supervisado: datos etiquetados, con respuestas conocidas.",
+      "No supervisado: datos sin etiquetas, donde se buscan patrones; eso describe la opción correcta."
+    ],
+    "distractors": [
+      {"option": "El supervisado no utiliza ningún dato de entrenamiento", "why": "Al revés: el supervisado necesita datos, y además etiquetados."},
+      {"option": "Ambos métodos requieren exactamente los mismos datos etiquetados", "why": "El no supervisado trabaja justamente con datos sin etiquetas."},
+      {"option": "El no supervisado siempre es más preciso que el supervisado", "why": "Ninguno es siempre mejor; sirven para problemas distintos."}
+    ],
+    "remember": "Supervisado = con solucionario; no supervisado = sin respuestas, buscando patrones."
+  },
+  {
+    "id": "TECHNOLOGY_M_004",
+    "title": "HTTP y HTTPS",
+    "basics": "Cuando visitas una página web, tu navegador y el servidor se comunican usando un protocolo, que es un conjunto de reglas para conversar. HTTP es el protocolo básico de la web, pero envía la información \"en texto plano\", de modo que alguien en medio podría leerla. HTTPS es la versión segura (la S es de \"seguro\"): agrega cifrado mediante TLS, por lo que los datos viajan codificados. Es como enviar una postal (HTTP), que cualquiera puede leer, frente a una carta en un sobre sellado (HTTPS).",
+    "steps": [
+      "La diferencia entre HTTP y HTTPS es la letra S, de \"secure\" (seguro).",
+      "Esa seguridad viene del cifrado de la comunicación.",
+      "Por eso HTTPS indica que lo que viaja entre navegador y servidor está cifrado y protegido."
+    ],
+    "distractors": [
+      {"option": "Que el sitio web es necesariamente gratuito", "why": "HTTPS habla de seguridad en la conexión, no del precio del sitio."},
+      {"option": "Que el sitio no requiere conexión a internet", "why": "HTTPS es un protocolo de internet; sin conexión no funciona."},
+      {"option": "Que el sitio solo puede visitarse desde dispositivos móviles", "why": "HTTPS funciona en cualquier dispositivo con navegador."}
+    ],
+    "remember": "La S de HTTPS es de \"seguro\": la conexión va cifrada."
+  },
+  {
+    "id": "TECHNOLOGY_M_005",
+    "title": "Memoria caché",
+    "basics": "El procesador es tan rápido que muchas veces tiene que esperar a que lleguen los datos desde la RAM. Para reducir esa espera existe la memoria caché: una memoria pequeña pero rapidísima, ubicada dentro o muy cerca del procesador. Allí se guardan los datos e instrucciones que se usan con más frecuencia, para tenerlos a mano. Es como tener en tu escritorio los útiles que más usas, en vez de ir cada vez a buscarlos a la bodega.",
+    "steps": [
+      "El problema es que acceder a la RAM es lento comparado con la velocidad del procesador.",
+      "La caché guarda cerca del procesador lo que se usa a menudo.",
+      "Así el procesador espera menos: esa es la función de la caché."
+    ],
+    "distractors": [
+      {"option": "Almacenar permanentemente archivos del usuario", "why": "La caché es temporal y pequeña; los archivos permanentes van en el disco."},
+      {"option": "Aumentar la resolución de la pantalla", "why": "La resolución depende de la pantalla y la tarjeta gráfica, no de la caché del procesador."},
+      {"option": "Conectar el dispositivo a redes inalámbricas", "why": "La conexión inalámbrica es tarea de la tarjeta Wi-Fi."}
+    ],
+    "remember": "Caché = los útiles más usados, siempre a mano del procesador."
+  },
+  {
+    "id": "TECHNOLOGY_M_006",
+    "title": "Sistema DNS",
+    "basics": "En internet, cada servidor se identifica con una dirección IP numérica, como 93.184.216.34, que es difícil de recordar. Las personas, en cambio, preferimos nombres como \"ejemplo.com\". El DNS (Sistema de Nombres de Dominio) es el servicio que traduce esos nombres a la dirección IP correspondiente. Funciona como la agenda de contactos de tu celular: tú buscas \"Mamá\" y el teléfono marca el número por ti.",
+    "steps": [
+      "Los computadores se comunican usando direcciones IP numéricas.",
+      "Las personas escribimos nombres de dominio fáciles de recordar.",
+      "El DNS traduce un nombre como ejemplo.com a su dirección IP: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Cifra toda la información que se transmite por la red", "why": "Cifrar es tarea de protocolos como TLS (HTTPS), no del DNS."},
+      {"option": "Aumenta la velocidad de la conexión a internet", "why": "El DNS solo traduce nombres; la velocidad depende de la conexión."},
+      {"option": "Bloquea automáticamente los sitios web maliciosos", "why": "Algunos servicios DNS filtran sitios, pero esa no es la función básica del DNS."}
+    ],
+    "remember": "DNS = agenda de contactos de internet: nombre → número IP."
+  },
+  {
+    "id": "TECHNOLOGY_M_007",
+    "title": "Código abierto",
+    "basics": "Todo programa nace como código fuente: el texto que escriben los programadores con las instrucciones. En el software privativo, ese código se mantiene en secreto. En el software de código abierto (open source), el código se publica para que cualquiera pueda leerlo, estudiarlo, modificarlo y compartirlo, según lo que permita su licencia. Es como una receta de cocina publicada: puedes ver los ingredientes, cambiarla a tu gusto y compartir tu versión.",
+    "steps": [
+      "\"Abierto\" se refiere al código fuente: está disponible públicamente.",
+      "Eso permite estudiarlo, modificarlo y redistribuirlo.",
+      "Siempre dentro de lo que diga su licencia: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Su código fuente nunca puede ser modificado por nadie", "why": "Es lo contrario: el código abierto permite modificarlo."},
+      {"option": "Siempre es de pago y requiere licencia comercial", "why": "Mucho software libre es gratuito; el código abierto no implica pagar."},
+      {"option": "Solo puede ejecutarse en un tipo específico de hardware", "why": "Ser de código abierto no tiene que ver con el hardware donde se ejecuta."}
+    ],
+    "remember": "Código abierto = receta publicada que puedes leer, cambiar y compartir."
+  },
+  {
+    "id": "TECHNOLOGY_M_008",
+    "title": "Redes neuronales artificiales",
+    "basics": "Una red neuronal artificial es un modelo matemático usado en inteligencia artificial, inspirado de forma muy simplificada en cómo se conectan las neuronas del cerebro. Está formada por capas de pequeñas unidades llamadas nodos: cada nodo recibe números, los combina y pasa un resultado a la siguiente capa. Durante el entrenamiento, la red ajusta la fuerza de esas conexiones para aprender patrones, como reconocer un número escrito a mano. Imagina una cadena de personas pasándose mensajes y aprendiendo, con la práctica, a quién hacerle más caso.",
+    "steps": [
+      "\"Neuronal\" indica que se inspira en las neuronas biológicas.",
+      "\"Red\" indica que tiene muchos nodos conectados, organizados en capas.",
+      "Esos nodos procesan información para aprender patrones: esa es la definición correcta."
+    ],
+    "distractors": [
+      {"option": "Un tipo de cable de red física para conectar computadoras", "why": "\"Red\" aquí no es una red de computadores; es un modelo matemático."},
+      {"option": "Un protocolo de seguridad para proteger contraseñas", "why": "Las redes neuronales sirven para aprender patrones, no son protocolos de seguridad."},
+      {"option": "Un sistema exclusivo para almacenar archivos de video", "why": "No es un sistema de almacenamiento; procesa información para aprender."}
+    ],
+    "remember": "Red neuronal = capas de nodos conectados que aprenden patrones."
+  },
+  {
+    "id": "TECHNOLOGY_M_009",
+    "title": "Virtualización",
+    "basics": "La virtualización permite que un solo computador físico se comporte como si fueran varios. Un programa especial (llamado hipervisor) reparte el procesador, la memoria y el disco entre varias \"máquinas virtuales\", y cada una puede tener su propio sistema operativo, aislada de las demás. Por ejemplo, puedes tener Linux funcionando dentro de una ventana en Windows. Es como dividir una casa grande en departamentos independientes: un mismo edificio, pero varias viviendas separadas.",
+    "steps": [
+      "La virtualización crea máquinas \"virtuales\", es decir, simuladas por software.",
+      "Varias de ellas comparten el mismo hardware físico.",
+      "Cada una corre de forma aislada: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Aumentar físicamente la cantidad de memoria RAM instalada", "why": "La virtualización reparte los recursos existentes; no agrega RAM física."},
+      {"option": "Eliminar la necesidad de usar electricidad en los servidores", "why": "Las máquinas virtuales corren sobre hardware real, que sigue necesitando electricidad."},
+      {"option": "Conectar dispositivos únicamente mediante cables físicos", "why": "La virtualización no trata de cómo se conectan los dispositivos."}
+    ],
+    "remember": "Virtualizar = un computador físico, varios computadores \"de mentira\" adentro."
+  },
+  {
+    "id": "TECHNOLOGY_M_010",
+    "title": "Autenticación de dos factores",
+    "basics": "Autenticarse es demostrar que eres quien dices ser. Hay tres tipos de pruebas, llamadas factores: algo que sabes (una contraseña), algo que tienes (tu celular o una llave física) y algo que eres (tu huella). La autenticación de dos factores (2FA) exige dos pruebas de tipos distintos, por ejemplo la contraseña y un código que llega a tu teléfono. Así, aunque alguien robe tu contraseña, no puede entrar sin tu celular; es como una puerta con dos cerraduras distintas.",
+    "steps": [
+      "\"Dos factores\" significa dos pruebas de identidad diferentes.",
+      "Deben ser de tipos distintos, como una contraseña y un código en el teléfono.",
+      "La opción que describe dos métodos distintos de verificación es la correcta."
+    ],
+    "distractors": [
+      {"option": "Usar dos contraseñas iguales para mayor seguridad", "why": "Repetir la misma prueba no añade seguridad; los factores deben ser de distinto tipo."},
+      {"option": "Permitir el acceso sin ninguna verificación si el usuario lo solicita", "why": "Eso eliminaría la seguridad, lo opuesto a la 2FA."},
+      {"option": "Cambiar la contraseña automáticamente cada dos días", "why": "El \"dos\" se refiere a dos métodos de verificación, no a días."}
+    ],
+    "remember": "2FA = algo que sabes + algo que tienes (o eres)."
+  },
+  {
+    "id": "TECHNOLOGY_M_011",
+    "title": "Calidad de una conexión",
+    "basics": "La calidad de una conexión se describe con dos medidas distintas. El ancho de banda es cuántos datos pueden pasar por segundo (se mide, por ejemplo, en megabits por segundo). La latencia es cuánto tarda un dato en ir de un punto a otro (se mide en milisegundos). Piensa en una carretera: el ancho de banda es la cantidad de pistas (cuántos autos caben a la vez) y la latencia es cuánto demora un auto en llegar al destino.",
+    "steps": [
+      "Ancho de banda = cantidad de datos por unidad de tiempo (capacidad).",
+      "Latencia = retraso o tiempo de viaje de un dato.",
+      "La opción que asigna cada definición a su término correcto es la respuesta."
+    ],
+    "distractors": [
+      {"option": "Son términos equivalentes que describen exactamente lo mismo", "why": "Miden cosas distintas: capacidad y retraso."},
+      {"option": "La latencia mide la cantidad de datos transmitidos y el ancho de banda mide el retraso", "why": "Tiene las definiciones intercambiadas."},
+      {"option": "Ambos términos se refieren exclusivamente a la velocidad del procesador", "why": "Son medidas de la red, no del procesador."}
+    ],
+    "remember": "Ancho de banda = cuántas pistas; latencia = cuánto demora el viaje."
+  },
+  {
+    "id": "TECHNOLOGY_M_012",
+    "title": "API",
+    "basics": "Los programas muchas veces necesitan pedirse cosas entre sí, por ejemplo, una app del clima que pide el pronóstico a un servidor. Una API (Interfaz de Programación de Aplicaciones) es el conjunto de reglas que define cómo hacer esas peticiones y cómo llegarán las respuestas. Es como el menú y el mesero de un restaurante: tú no entras a la cocina, solo pides lo que está en el menú siguiendo cierto formato, y te traen el plato. Así, distintos sistemas pueden comunicarse sin conocer cómo funciona el otro por dentro.",
+    "steps": [
+      "La palabra clave es \"interfaz\": un punto de contacto entre programas.",
+      "La API define reglas para pedir y recibir información.",
+      "Por eso es un conjunto de reglas que permite que programas distintos se comuniquen."
+    ],
+    "distractors": [
+      {"option": "Un tipo de virus informático avanzado", "why": "Una API es una herramienta legítima de comunicación entre programas."},
+      {"option": "Un componente físico dentro del procesador", "why": "La API es software (reglas), no hardware."},
+      {"option": "Un cable utilizado para conectar monitores externos", "why": "Para monitores se usan cables como HDMI; una API no es un objeto físico."}
+    ],
+    "remember": "API = el menú del restaurante: dice qué puedes pedir y cómo."
+  },
+  {
+    "id": "TECHNOLOGY_M_013",
+    "title": "Autenticación biométrica",
+    "basics": "La biometría consiste en medir características del cuerpo o del comportamiento que son únicas de cada persona. Algunos ejemplos son la huella digital, la forma de la cara, el iris del ojo o la voz. La autenticación biométrica usa esas características para confirmar tu identidad: en vez de algo que sabes (una contraseña), usa algo que eres. Por eso tu celular puede desbloquearse con tu dedo o tu cara.",
+    "steps": [
+      "Huellas y rostro son características físicas de la persona.",
+      "Usar características del cuerpo para identificarse se llama biometría (\"bio\" = vida, \"metría\" = medición).",
+      "Por lo tanto, es autenticación biométrica."
+    ],
+    "distractors": [
+      {"option": "Autenticación basada en contraseñas tradicionales", "why": "Las contraseñas son algo que sabes, no una característica física."},
+      {"option": "Autenticación basada exclusivamente en tarjetas físicas", "why": "Una tarjeta es algo que tienes, no algo que eres."},
+      {"option": "Autenticación basada en direcciones IP", "why": "La IP identifica un dispositivo en la red, no el cuerpo de una persona."}
+    ],
+    "remember": "Biometría = te identificas con algo que eres."
+  },
+  {
+    "id": "TECHNOLOGY_M_014",
+    "title": "Internet de las cosas",
+    "basics": "Durante años, a internet solo se conectaban computadores y luego celulares. El Internet de las Cosas (IoT) es la idea de conectar también objetos cotidianos: refrigeradores, ampolletas, relojes, autos, cámaras o sensores. Esos objetos pueden recopilar datos y compartirlos, o recibir órdenes a distancia. Por ejemplo, una ampolleta inteligente que enciendes desde el celular, o un sensor que avisa si hay una fuga de agua.",
+    "steps": [
+      "\"Cosas\" se refiere a objetos cotidianos, no solo a computadores.",
+      "Esos objetos se conectan a internet.",
+      "Así pueden recopilar y compartir datos: esa es la descripción correcta."
+    ],
+    "distractors": [
+      {"option": "Una red exclusiva para conectar computadoras de escritorio entre sí", "why": "El IoT va justamente más allá de las computadoras."},
+      {"option": "Un tipo de virus que ataca exclusivamente routers", "why": "El IoT es un concepto de conectividad, no un virus."},
+      {"option": "Un protocolo de seguridad para proteger contraseñas bancarias", "why": "El IoT no es un protocolo de seguridad."}
+    ],
+    "remember": "IoT = objetos de todos los días conectados a internet."
+  },
+  {
+    "id": "TECHNOLOGY_M_015",
+    "title": "Phishing",
+    "basics": "El phishing es un engaño en línea: el atacante se hace pasar por alguien de confianza, como tu banco, una tienda o un servicio conocido, para que le entregues datos sensibles. Suele llegar como un correo, mensaje o página falsa que imita a la real y te pide tu contraseña o los datos de tu tarjeta. El nombre viene de \"fishing\" (pescar): el atacante lanza un anzuelo esperando que alguien pique. La mejor defensa es desconfiar de mensajes urgentes y revisar bien de dónde vienen los enlaces.",
+    "steps": [
+      "La clave del phishing es el engaño, no una falla técnica.",
+      "El atacante finge ser una entidad confiable.",
+      "Su objetivo es que reveles información sensible: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Un método legítimo para recuperar contraseñas olvidadas", "why": "El phishing es un fraude; a veces imita mensajes de recuperación, pero no es legítimo."},
+      {"option": "Un tipo de hardware diseñado para proteger redes", "why": "El phishing es una técnica de engaño, no un aparato."},
+      {"option": "Un protocolo de transferencia de archivos seguro", "why": "Los protocolos de transferencia son otra cosa; el phishing es un ataque."}
+    ],
+    "remember": "Phishing = \"pescar\" datos con un anzuelo disfrazado de confianza."
+  },
+  {
+    "id": "TECHNOLOGY_M_016",
+    "title": "Ley de Moore",
+    "basics": "Los procesadores están hechos de transistores, diminutos interruptores que, combinados por millones o miles de millones, permiten hacer cálculos. En 1965, Gordon Moore, cofundador de Intel, observó que la cantidad de transistores en un chip crecía a un ritmo muy regular, y en 1975 ajustó su estimación a una duplicación cada dos años aproximadamente. No es una ley física, sino una tendencia observada que la industria siguió durante décadas. Gracias a ella, los aparatos se volvieron cada vez más potentes y pequeños.",
+    "steps": [
+      "La Ley de Moore habla de transistores en un circuito integrado (chip).",
+      "Su observación es que esa cantidad se duplica aproximadamente cada dos años.",
+      "La opción que dice exactamente eso es la correcta."
+    ],
+    "distractors": [
+      {"option": "El precio de las computadoras siempre se mantiene exactamente igual", "why": "La ley no habla de precios fijos, sino de la cantidad de transistores."},
+      {"option": "El consumo de energía de los procesadores se duplica cada año sin excepción", "why": "La ley trata de transistores, no de consumo energético."},
+      {"option": "La cantidad de usuarios de internet se duplica cada mes", "why": "No tiene relación con usuarios de internet; es sobre chips."}
+    ],
+    "remember": "Moore: el doble de transistores cada ~2 años."
+  },
+  {
+    "id": "TECHNOLOGY_M_017",
+    "title": "Blockchain",
+    "basics": "Una blockchain o cadena de bloques es un registro de transacciones, como un libro de contabilidad. La diferencia es que no lo guarda una sola empresa: muchas computadoras de la red tienen una copia y verifican juntas cada cambio. Las transacciones se agrupan en bloques, y cada bloque queda enlazado al anterior mediante criptografía, por lo que alterar uno rompería toda la cadena siguiente. Es como un cuaderno compartido por todo un curso, donde cualquier borrón sería notado por todos.",
+    "steps": [
+      "Blockchain es un registro distribuido: muchas copias en muchos participantes.",
+      "Los bloques están encadenados, lo que lo hace prácticamente inmutable.",
+      "Los participantes verifican las transacciones entre todos: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Almacena toda la información en un único servidor centralizado controlado por una empresa", "why": "Es lo opuesto: blockchain es descentralizada y distribuida."},
+      {"option": "Solo puede utilizarse para crear criptomonedas", "why": "Las criptomonedas son su uso más conocido, pero también sirve para otros registros."},
+      {"option": "Requiere que un solo administrador apruebe cada transacción", "why": "Las transacciones se validan por consenso de la red, no por un único administrador."}
+    ],
+    "remember": "Blockchain = cuaderno compartido y encadenado que nadie puede borrar a escondidas."
+  },
+  {
+    "id": "TECHNOLOGY_H_001",
+    "title": "Jerarquía de la IA",
+    "basics": "La inteligencia artificial (IA) es el campo más amplio: todo intento de que las máquinas realicen tareas inteligentes. Dentro de la IA está el aprendizaje automático (machine learning), que se enfoca en sistemas que aprenden a partir de datos. Y dentro del aprendizaje automático está el aprendizaje profundo (deep learning), que usa redes neuronales con muchas capas. Se parecen a unas muñecas rusas: la más grande es la IA, dentro está el machine learning y dentro de ese, el deep learning.",
+    "steps": [
+      "Empieza por el concepto más amplio: la inteligencia artificial.",
+      "El aprendizaje automático es una forma de lograr IA, por lo que está contenido en ella.",
+      "El aprendizaje profundo es un tipo de aprendizaje automático, así que está dentro de este: deep learning ⊂ machine learning ⊂ IA."
+    ],
+    "distractors": [
+      {"option": "Son sinónimos exactos y completamente intercambiables", "why": "No son sinónimos: cada uno es un subconjunto más específico del anterior."},
+      {"option": "La inteligencia artificial es un subconjunto del aprendizaje profundo", "why": "Invierte la jerarquía: la IA es la más amplia, no la más pequeña."},
+      {"option": "El aprendizaje automático no tiene relación alguna con la inteligencia artificial", "why": "El aprendizaje automático es una rama de la IA."}
+    ],
+    "remember": "Muñecas rusas: IA ⊃ machine learning ⊃ deep learning."
+  },
+  {
+    "id": "TECHNOLOGY_H_002",
+    "title": "Sobreajuste (overfitting)",
+    "basics": "Un modelo de aprendizaje automático se entrena con datos para luego hacer predicciones sobre datos nuevos; esa capacidad de funcionar bien con datos nunca vistos se llama generalizar. El sobreajuste ocurre cuando el modelo aprende los datos de entrenamiento demasiado al pie de la letra, incluyendo detalles casuales o errores (el \"ruido\"). Así obtiene resultados excelentes en el entrenamiento, pero falla con datos nuevos. Es como un estudiante que memoriza las respuestas de una guía sin entender la materia: le va perfecto en esa guía, pero mal en la prueba con preguntas distintas.",
+    "steps": [
+      "Sobreajustar significa ajustarse \"de más\" a los datos de entrenamiento.",
+      "El modelo memoriza incluso el ruido, en lugar de aprender el patrón general.",
+      "Como resultado, pierde capacidad de generalizar a datos nuevos: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Cuando un modelo es demasiado simple y no logra capturar los patrones de los datos", "why": "Eso es el problema opuesto, llamado subajuste (underfitting)."},
+      {"option": "Cuando un modelo utiliza demasiados pocos datos de entrenamiento siempre", "why": "Tener pocos datos puede favorecer el sobreajuste, pero no es su definición."},
+      {"option": "Cuando un modelo se entrena más rápido de lo esperado", "why": "La velocidad de entrenamiento no define el sobreajuste."}
+    ],
+    "remember": "Sobreajuste = memorizar la guía en vez de entender la materia."
+  },
+  {
+    "id": "TECHNOLOGY_H_003",
+    "title": "Criptografía asimétrica",
+    "basics": "Cifrar es transformar un mensaje para que solo quien tenga la clave adecuada pueda leerlo. En la criptografía simétrica, ambas partes usan la misma clave secreta, lo que obliga a compartirla antes de forma segura. En la asimétrica (de clave pública), cada persona tiene un par de claves relacionadas matemáticamente: una pública, que puede repartir a todos, y una privada, que nunca comparte; lo que se cifra con la pública solo se descifra con la privada. Es como un candado abierto que regalas a cualquiera: todos pueden cerrarlo, pero solo tú tienes la llave para abrirlo. En HTTPS se usa para identificar al servidor y acordar de forma segura una clave con la que luego se cifra la conversación.",
+    "steps": [
+      "La palabra \"asimétrica\" indica que no se usa una sola clave igual para ambos lados.",
+      "Se usa un par: una clave pública para cifrar y una privada para descifrar.",
+      "Así no hace falta compartir un secreto antes de comunicarse: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Usa una única clave secreta que deben compartir ambas partes antes de comunicarse", "why": "Eso describe la criptografía simétrica, no la asimétrica."},
+      {"option": "No requiere ningún tipo de clave para funcionar", "why": "Toda criptografía de este tipo depende de claves; aquí se usan dos."},
+      {"option": "Cifra los datos usando únicamente el nombre de usuario como clave", "why": "Un nombre de usuario es público y fácil de adivinar; no sirve como clave."}
+    ],
+    "remember": "Clave pública = candado que regalas; clave privada = la única llave que lo abre."
+  },
+  {
+    "id": "TECHNOLOGY_H_004",
+    "title": "Qubits y superposición",
+    "basics": "Un computador normal guarda información en bits, que en cada momento valen 0 o 1, como un interruptor apagado o encendido. Un computador cuántico usa qubits, que siguen las reglas de la física cuántica. Gracias a la superposición, un qubit puede estar en una combinación de 0 y 1 al mismo tiempo, y solo al medirlo \"se decide\" por uno de los dos valores. Una imagen aproximada es una moneda girando en el aire: mientras gira no es ni cara ni sello, y al atraparla queda en uno de los dos.",
+    "steps": [
+      "Un bit clásico solo puede ser 0 o 1 en un momento dado.",
+      "La propiedad cuántica que permite una combinación de ambos estados se llama superposición.",
+      "El qubit permanece en esa combinación hasta que se mide: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Los qubits solo pueden almacenar el valor 0, nunca el valor 1", "why": "Un qubit puede medirse como 0 o como 1, y además estar en superposición de ambos."},
+      {"option": "Los qubits funcionan exactamente igual que los bits clásicos sin ninguna diferencia", "why": "La superposición es precisamente lo que los hace distintos."},
+      {"option": "Los qubits requieren obligatoriamente electricidad alterna para funcionar", "why": "Lo que define a un qubit es su comportamiento cuántico, no el tipo de corriente eléctrica."}
+    ],
+    "remember": "Qubit = moneda girando: 0 y 1 a la vez hasta que la miras."
+  },
+  {
+    "id": "TECHNOLOGY_H_005",
+    "title": "Neutralidad de la red",
+    "basics": "Las empresas que te dan internet (proveedores o ISP) transportan todos los datos que usas: videos, redes sociales, correos, juegos. La neutralidad de la red es el principio de que deben tratar todo ese tráfico por igual, sin bloquear, hacer más lento ni dar prioridad pagada a ciertos sitios o aplicaciones. Es como una carretera pública: los autos pasan igual sin importar de qué marca son o a dónde van. Este principio busca proteger la libre competencia y la libertad de los usuarios para elegir qué ver.",
+    "steps": [
+      "\"Neutral\" significa no tomar partido ni favorecer a nadie.",
+      "Aplicado a la red, el proveedor no debe discriminar ni priorizar contenido o aplicaciones.",
+      "La opción que dice que todo el tráfico se trata de forma igualitaria es la correcta."
+    ],
+    "distractors": [
+      {"option": "Que los proveedores de internet pueden cobrar tarifas distintas según el contenido que el usuario visite", "why": "Eso es justamente lo que la neutralidad de la red busca evitar."},
+      {"option": "Que solo el gobierno puede acceder a internet sin restricciones", "why": "La neutralidad trata sobre cómo los proveedores manejan el tráfico, no sobre privilegios del gobierno."},
+      {"option": "Que la velocidad de internet debe ser gratuita para todos los usuarios sin excepción", "why": "No habla de que internet sea gratis, sino de que el tráfico se trate por igual."}
+    ],
+    "remember": "Neutralidad = todos los datos viajan por la misma carretera, sin carriles VIP."
+  },
+  {
+    "id": "TECHNOLOGY_H_006",
+    "title": "Ejemplos adversarios",
+    "basics": "Los modelos de inteligencia artificial que reconocen imágenes o sonidos pueden ser engañados de formas sorprendentes. Un ejemplo adversario es una entrada (una foto, un audio, un texto) modificada a propósito, muchas veces con cambios tan pequeños que una persona no los nota, para que el modelo se equivoque. Por ejemplo, unos pocos píxeles alterados pueden hacer que un modelo vea un \"avestruz\" donde hay un autobús, o unas pegatinas en una señal de PARE pueden confundir a un sistema de conducción. Es como una ilusión óptica diseñada especialmente para la máquina.",
+    "steps": [
+      "La palabra \"adversario\" indica que alguien actúa en contra del modelo, a propósito.",
+      "Esa persona modifica la entrada, a menudo de forma casi imperceptible.",
+      "El objetivo es que el modelo dé una salida incorrecta: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Datos de entrenamiento etiquetados incorrectamente por error humano", "why": "Eso es un error accidental en los datos; los ejemplos adversarios se crean deliberadamente."},
+      {"option": "Modelos de IA que compiten entre sí en videojuegos", "why": "\"Adversario\" aquí no se refiere a rivales en un juego, sino a entradas diseñadas para engañar."},
+      {"option": "Un tipo de hardware diseñado específicamente para entrenar redes neuronales", "why": "Ese hardware existe (GPU, TPU), pero no tiene relación con los ejemplos adversarios."}
+    ],
+    "remember": "Ejemplo adversario = ilusión óptica hecha a medida para engañar a una IA."
+  },
+  {
+    "id": "TECHNOLOGY_H_007",
+    "title": "Computación en el borde",
+    "basics": "En la computación en la nube, los datos viajan desde tu dispositivo hasta un centro de datos lejano, se procesan allí y la respuesta vuelve; ese viaje toma tiempo. La computación en el borde (edge computing) procesa los datos cerca de donde se generan: en el mismo dispositivo o en un servidor cercano. Así la respuesta llega más rápido (menor latencia) y se envían menos datos por la red. Es como tener un médico en el consultorio de tu barrio para lo urgente, en vez de viajar siempre al hospital central.",
+    "steps": [
+      "\"Borde\" se refiere al extremo de la red, cerca del usuario o del sensor.",
+      "Procesar ahí evita el viaje de ida y vuelta hasta servidores lejanos.",
+      "Eso reduce la latencia y el volumen de datos enviados: esa es la ventaja principal."
+    ],
+    "distractors": [
+      {"option": "Elimina por completo la necesidad de cualquier conexión a internet", "why": "Reduce cuántos datos se envían, pero normalmente sigue usando la red."},
+      {"option": "Siempre es más costosa y lenta que depender exclusivamente de servidores centralizados", "why": "Su ventaja es precisamente responder más rápido; no es siempre más lenta."},
+      {"option": "Solo puede utilizarse en teléfonos móviles", "why": "Se usa en muchos dispositivos: sensores industriales, autos, cámaras y más."}
+    ],
+    "remember": "Edge = procesar cerca para responder rápido."
+  },
+  {
+    "id": "TECHNOLOGY_H_008",
+    "title": "Deepfakes y GAN",
+    "basics": "Un deepfake es un video, imagen o audio falso, creado por computador, que parece real; por ejemplo, un video donde una persona dice algo que nunca dijo. Se fabrican con técnicas de aprendizaje profundo (deep learning) capaces de generar contenido nuevo. Una técnica famosa son las redes generativas antagónicas (GAN): dos redes neuronales compiten, una crea imágenes falsas y la otra intenta detectarlas, y así la primera aprende a hacerlas cada vez más realistas. Es como un falsificador y un detective que se entrenan mutuamente.",
+    "steps": [
+      "El nombre \"deepfake\" viene de \"deep learning\" (aprendizaje profundo) y \"fake\" (falso).",
+      "Para crear contenido sintético realista se usan modelos generativos de deep learning.",
+      "Las GAN son el ejemplo clásico de esa técnica: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Hojas de cálculo automatizadas", "why": "Las hojas de cálculo organizan datos; no generan videos ni audios realistas."},
+      {"option": "Bases de datos relacionales tradicionales", "why": "Una base de datos almacena información, no crea contenido nuevo."},
+      {"option": "Protocolos de red como TCP/IP", "why": "TCP/IP sirve para transmitir datos por internet, no para generarlos."}
+    ],
+    "remember": "Deepfake = deep learning + fake; las GAN son falsificador contra detective."
+  },
+  {
+    "id": "TECHNOLOGY_H_009",
+    "title": "Vulnerabilidad de día cero",
+    "basics": "Una vulnerabilidad es una falla en un programa que un atacante puede aprovechar. Normalmente, cuando el fabricante la descubre, publica un parche (una actualización que la corrige). Una vulnerabilidad de \"día cero\" es una que el fabricante todavía no conoce o para la que aún no hay parche: el fabricante ha tenido \"cero días\" para arreglarla. Es como si un ladrón descubriera que una cerradura se abre con un truco antes de que el fabricante se entere: nadie está protegido todavía.",
+    "steps": [
+      "\"Día cero\" se refiere a los días que ha tenido el fabricante para reaccionar: cero.",
+      "Es decir, la falla es desconocida para el desarrollador o no tiene parche.",
+      "Por eso puede explotarse antes de que exista una corrección: esa es la opción correcta."
+    ],
+    "distractors": [
+      {"option": "Una falla de seguridad que ya ha sido corregida hace años", "why": "Es lo contrario: una de día cero aún no tiene corrección."},
+      {"option": "Un tipo de virus que solo afecta a sistemas con cero usuarios activos", "why": "El \"cero\" se refiere a días sin parche, no a usuarios."},
+      {"option": "Una contraseña que se debe cambiar cada día", "why": "No tiene relación con contraseñas; es un tipo de falla de software."}
+    ],
+    "remember": "Día cero = el fabricante ha tenido cero días para parchar."
+  },
+  {
+    "id": "TECHNOLOGY_H_010",
+    "title": "Arquitectura de Von Neumann",
+    "basics": "La mayoría de los computadores siguen la arquitectura de Von Neumann: los programas y los datos se guardan en la misma memoria, y la CPU los trae a través de un canal compartido (llamado bus). El problema es que la CPU puede procesar mucho más rápido de lo que ese canal puede entregarle datos e instrucciones, así que a menudo queda esperando. A esto se le llama cuello de botella, porque, igual que en una botella, por más líquido que haya adentro solo puede salir por el cuello angosto. Las memorias caché son una de las soluciones para aliviarlo.",
+    "steps": [
+      "En la arquitectura de Von Neumann, CPU y memoria se comunican por un canal compartido.",
+      "Ese canal tiene una velocidad limitada para transferir datos e instrucciones.",
+      "La CPU queda esperando y el rendimiento se limita: eso describe la primera opción."
+    ],
+    "distractors": [
+      {"option": "La imposibilidad de que una computadora tenga más de un núcleo de procesamiento", "why": "Los computadores modernos tienen varios núcleos; el cuello de botella trata del canal con la memoria."},
+      {"option": "Un error exclusivo de los sistemas operativos antiguos", "why": "Es una limitación del diseño del hardware, no un error de software antiguo."},
+      {"option": "La falta de memoria RAM en dispositivos modernos", "why": "El problema no es la cantidad de memoria, sino la velocidad del canal hacia ella."}
+    ],
+    "remember": "Von Neumann: la CPU es rápida, pero los datos pasan por un cuello angosto."
+  },
+  {
+    "id": "TECHNOLOGY_H_011",
+    "title": "Transformers y atención",
+    "basics": "Para procesar texto, los modelos de IA más antiguos, como las redes recurrentes (RNN), leían las palabras una por una, en orden, lo que era lento y les hacía \"olvidar\" palabras lejanas. La arquitectura Transformer, presentada en 2017, introdujo el mecanismo de atención: cada palabra puede mirar directamente a todas las demás y decidir cuáles son importantes para entenderla. Además, como no depende de ir en orden, puede procesar toda la frase en paralelo. Es como leer una oración viéndola completa y conectando cada palabra con las que le dan sentido, en vez de deletrearla de izquierda a derecha.",
+    "steps": [
+      "Las redes recurrentes procesaban la secuencia estrictamente en orden.",
+      "El Transformer introdujo la \"atención\", que relaciona todas las partes de la secuencia entre sí.",
+      "Eso permite procesar en paralelo: esa es la innovación clave."
+    ],
+    "distractors": [
+      {"option": "Eliminó por completo la necesidad de usar datos de entrenamiento", "why": "Los Transformers necesitan enormes cantidades de datos para entrenarse."},
+      {"option": "Solo puede procesar un carácter de texto a la vez", "why": "Es al revés: procesa muchos elementos de la secuencia en paralelo."},
+      {"option": "Reemplazó por completo la necesidad de usar procesadores gráficos (GPU)", "why": "Los Transformers se entrenan precisamente en GPU, porque aprovechan bien el paralelismo."}
+    ],
+    "remember": "Transformer = atención: cada palabra mira a todas las demás a la vez."
+  },
+  {
+    "id": "TECHNOLOGY_H_012",
+    "title": "SSD versus HDD",
+    "basics": "Un HDD (disco duro tradicional) guarda los datos en discos magnéticos que giran, y un brazo mecánico con un cabezal se mueve para leerlos, como una tornamesa con un disco de vinilo. Antes de leer, hay que esperar que el brazo llegue al lugar correcto y que el disco gire hasta el dato. Un SSD guarda los datos en chips de memoria flash, como un pendrive, sin ninguna pieza que se mueva. Por eso el SSD accede a los datos casi al instante, mientras el HDD pierde tiempo en movimientos mecánicos.",
+    "steps": [
+      "El HDD necesita mover un brazo y esperar que el disco gire (tiempo de búsqueda y rotación).",
+      "El SSD usa memoria flash electrónica, sin partes mecánicas móviles.",
+      "Al eliminar esas esperas mecánicas, el SSD es mucho más rápido: esa es la razón principal."
+    ],
+    "distractors": [
+      {"option": "El SSD tiene un disco magnético que gira a mayor velocidad que el HDD", "why": "El SSD no tiene discos ni partes que giren; eso es propio del HDD."},
+      {"option": "El HDD siempre utiliza una conexión más rápida que el SSD", "why": "Ocurre lo contrario: los SSD suelen usar conexiones iguales o más rápidas, como NVMe."},
+      {"option": "No existe ninguna diferencia real de velocidad entre ambos tipos de almacenamiento", "why": "La diferencia es grande, sobre todo al acceder a muchos datos dispersos."}
+    ],
+    "remember": "HDD = tornamesa con brazo; SSD = chip sin partes móviles."
+  },
+  {
+    "id": "TECHNOLOGY_H_013",
+    "title": "Firma digital",
+    "basics": "Una firma digital sirve para demostrar quién firmó un documento electrónico y que nadie lo modificó después. Primero se calcula un hash: un \"resumen\" corto del documento, como una huella dactilar, que cambia por completo si se altera aunque sea una coma. Luego el firmante procesa ese hash con su clave privada, que solo él tiene, y adjunta el resultado. Cualquiera puede verificarlo con la clave pública del firmante: si coincide, sabe que vino de esa persona (autenticidad) y que el documento está intacto (integridad).",
+    "steps": [
+      "Se obtiene el hash, la huella digital del documento.",
+      "El firmante cifra ese hash con su clave privada, algo que solo él puede hacer.",
+      "Otros lo verifican con su clave pública: si cuadra, el documento es auténtico y no fue alterado."
+    ],
+    "distractors": [
+      {"option": "Simplemente adjuntando una imagen de la firma manuscrita de la persona al documento", "why": "Una imagen se puede copiar y pegar en cualquier documento; no prueba nada criptográficamente."},
+      {"option": "Enviando el documento por correo electrónico certificado", "why": "El medio de envío no garantiza que el contenido no haya sido alterado ni quién lo firmó."},
+      {"option": "Protegiendo el documento únicamente con una contraseña compartida", "why": "Si varios conocen la contraseña, no se puede probar quién firmó."}
+    ],
+    "remember": "Firma digital = hash del documento + clave privada; se verifica con la pública."
+  },
+  {
+    "id": "TECHNOLOGY_H_014",
+    "title": "Compresión de datos",
+    "basics": "Comprimir un archivo es reducir su tamaño para que ocupe menos espacio o viaje más rápido. En la compresión sin pérdida (como ZIP o PNG), se reorganiza la información de forma más eficiente y, al descomprimir, se recupera exactamente el original, bit por bit. En la compresión con pérdida (como JPEG o MP3), se descartan para siempre detalles que el ojo o el oído casi no perciben, logrando archivos mucho más pequeños. Es como resumir un texto: puedes abreviar palabras y luego reconstruirlo igual, o puedes borrar frases poco importantes, y esas ya no vuelven.",
+    "steps": [
+      "Pregúntate si se puede recuperar el original exacto tras descomprimir.",
+      "Sin pérdida: sí, se reconstruye exactamente.",
+      "Con pérdida: no, se descarta parte de la información a cambio de un tamaño menor; eso dice la opción correcta."
+    ],
+    "distractors": [
+      {"option": "La compresión con pérdida nunca reduce el tamaño del archivo", "why": "Reducir el tamaño es justamente su objetivo, y suele lograrlo más que la sin pérdida."},
+      {"option": "Ambos tipos de compresión producen exactamente el mismo resultado final", "why": "La con pérdida no recupera el original exacto; la sin pérdida sí."},
+      {"option": "La compresión con pérdida solo se aplica a archivos de texto", "why": "Se usa sobre todo en imágenes, audio y video; en texto se usa compresión sin pérdida."}
+    ],
+    "remember": "Sin pérdida = vuelve idéntico (ZIP); con pérdida = más chico, pero algo se va (JPEG, MP3)."
+  },
+  {
+    "id": "TECHNOLOGY_H_015",
+    "title": "Prueba de Turing",
+    "basics": "En 1950, el matemático británico Alan Turing se preguntó cómo saber si una máquina puede \"pensar\". Propuso un juego: un evaluador humano conversa por escrito con dos interlocutores ocultos, una persona y una máquina, sin saber cuál es cuál. Si el evaluador no logra distinguir de forma consistente cuál es la máquina, se dice que esta pasó la prueba. La idea es juzgar la inteligencia por el comportamiento en una conversación, no por cómo está construida la máquina.",
+    "steps": [
+      "La prueba se basa en una conversación.",
+      "Un evaluador humano intenta distinguir entre las respuestas de una máquina y las de un humano.",
+      "Eso es exactamente lo que describe la opción correcta."
+    ],
+    "distractors": [
+      {"option": "La velocidad de procesamiento de una computadora en operaciones por segundo", "why": "La prueba no mide velocidad; mide si la máquina conversa como un humano."},
+      {"option": "La cantidad de memoria RAM necesaria para ejecutar un programa de IA", "why": "La prueba no tiene que ver con recursos de hardware."},
+      {"option": "La capacidad de una máquina para resolver ecuaciones matemáticas complejas", "why": "Resolver ecuaciones no es el criterio; lo es parecer humano al conversar."}
+    ],
+    "remember": "Turing: si no distingues a la máquina del humano al conversar, la máquina pasa."
+  },
+  {
+    "id": "TECHNOLOGY_H_016",
+    "title": "Redes móviles 5G",
+    "basics": "Las redes de telefonía móvil han avanzado por generaciones: 2G, 3G, 4G y ahora 5G (la G es de \"generación\"). Cada generación mejora cómo se transmiten los datos por el aire entre tu teléfono y las antenas. Las principales mejoras de 5G frente a 4G son una latencia mucho más baja (las respuestas llegan casi al instante), velocidades potencialmente mayores y la capacidad de conectar muchísimos más dispositivos a la vez en una misma zona. Esto es clave para cosas como autos conectados, fábricas automatizadas o el Internet de las Cosas.",
+    "steps": [
+      "5G es la quinta generación de redes móviles y debe mejorar a la 4G.",
+      "Sus mejoras más destacadas son menor latencia y mayor capacidad de dispositivos conectados.",
+      "La opción que menciona ambas cosas es la correcta."
+    ],
+    "distractors": [
+      {"option": "5G solo funciona en interiores, nunca en espacios abiertos", "why": "5G es una red móvil que funciona en exteriores, igual que 4G."},
+      {"option": "5G elimina por completo la necesidad de antenas o infraestructura física", "why": "5G necesita antenas, e incluso más numerosas que 4G en algunas bandas."},
+      {"option": "5G reduce la velocidad de transmisión de datos respecto a 4G para ahorrar energía", "why": "5G ofrece velocidades iguales o mayores, no menores."}
+    ],
+    "remember": "5G = menos espera y muchos más dispositivos conectados a la vez."
+  }
+]

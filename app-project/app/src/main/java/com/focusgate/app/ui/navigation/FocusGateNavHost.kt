@@ -57,6 +57,7 @@ fun FocusGateNavHost(container: AppContainer, navController: NavHostController =
                     container.questionRepository,
                     container.statsRepository,
                     container.settingsDataStore,
+                    container.lessonRepository,
                     triggeredByInstagram = false
                 )
             )

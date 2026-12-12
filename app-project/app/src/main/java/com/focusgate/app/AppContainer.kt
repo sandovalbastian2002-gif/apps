@@ -5,6 +5,7 @@ import androidx.room.Room
 import com.focusgate.app.data.datastore.SettingsDataStore
 import com.focusgate.app.data.local.AppDatabase
 import com.focusgate.app.data.local.seed.QuestionSeeder
+import com.focusgate.app.data.repository.LessonRepository
 import com.focusgate.app.data.repository.QuestionRepository
 import com.focusgate.app.data.repository.StatsRepository
 
@@ -20,5 +21,6 @@ class AppContainer(context: Context) {
     val settingsDataStore = SettingsDataStore(context.applicationContext)
     val questionRepository = QuestionRepository(database.questionDao())
     val statsRepository = StatsRepository(database.statsDao())
+    val lessonRepository = LessonRepository(context.applicationContext)
     val questionSeeder = QuestionSeeder(context.applicationContext, database.questionDao())
 }

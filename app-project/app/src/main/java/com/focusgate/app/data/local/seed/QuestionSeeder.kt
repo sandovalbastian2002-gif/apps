@@ -28,8 +28,14 @@ class QuestionSeeder(
         "questions/logic.json"
     )
 
+    private val prefs = context.getSharedPreferences("question_seed", Context.MODE_PRIVATE)
+
+    /** Loads the bank on first run, and reloads it whenever [SEED_VERSION] is bumped after
+     *  editing the bundled JSON, keeping each question's "last shown" time so recently seen
+     *  questions still aren't repeated. */
     suspend fun seedIfNeeded() {
-        if (questionDao.count() > 0) return
+        val hasQuestions = questionDao.count() > 0
+        if (hasQuestions && prefs.getInt(KEY_SEED_VERSION, 0) >= SEED_VERSION) return
 
         val entities = mutableListOf<QuestionEntity>()
         for (path in assetFiles) {
@@ -39,9 +45,17 @@ class QuestionSeeder(
                 entities += parsed.map { it.toEntity() }
             }
         }
-        if (entities.isNotEmpty()) {
-            questionDao.insertAll(entities)
-        }
+        if (entities.isEmpty()) return
+
+        val shownAt = questionDao.shownTimes().associate { it.id to it.lastShownAtMillis }
+        questionDao.upsertAll(entities.map { it.copy(lastShownAtMillis = shownAt[it.id] ?: 0L) })
+        prefs.edit().putInt(KEY_SEED_VERSION, SEED_VERSION).apply()
+    }
+
+    companion object {
+        /** Bump whenever the bundled question JSON changes. */
+        private const val SEED_VERSION = 2
+        private const val KEY_SEED_VERSION = "seed_version"
     }
 }
 

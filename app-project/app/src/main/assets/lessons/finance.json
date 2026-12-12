@@ -1,0 +1,806 @@
+[
+{
+  "id": "FINANCE_E_001",
+  "title": "El interés",
+  "basics": "Cuando alguien te presta dinero, no lo hace gratis: le devuelves lo que te prestó más un extra, que es el interés. Del mismo modo, cuando tú ahorras en un banco, el banco usa tu dinero y te paga un interés por ello. El interés se expresa normalmente como un porcentaje del monto, por ejemplo un 5% al año. Así, si pides $100.000 al 5% anual, al año debes devolver $105.000.",
+  "steps": [
+    "El interés aparece siempre que alguien usa dinero ajeno durante un tiempo.",
+    "Para quien pide prestado es un costo; para quien presta o ahorra es una ganancia.",
+    "Como se expresa como porcentaje del monto, la respuesta es el costo o beneficio de prestar o pedir prestado, expresado como porcentaje."
+  ],
+  "distractors": [
+    {"option": "El dinero que se pierde al gastar", "why": "Gastar dinero no genera interés; el interés es el precio por usar dinero ajeno en el tiempo."},
+    {"option": "Un impuesto obligatorio del gobierno", "why": "Los impuestos los cobra el Estado; el interés se pacta entre quien presta y quien recibe el préstamo."},
+    {"option": "El valor total de una propiedad", "why": "Eso es el valor de un bien, no el costo de usar dinero prestado."}
+  ],
+  "remember": "El interés es el «arriendo» del dinero: quien lo usa paga, quien lo presta gana."
+},
+{
+  "id": "FINANCE_E_002",
+  "title": "Presupuesto personal",
+  "basics": "Un presupuesto es un plan que compara el dinero que entra (ingresos, como el sueldo) con el dinero que sale (gastos, como comida, arriendo o transporte) durante un período, normalmente un mes. Sirve para saber en qué se va tu dinero y decidir de antemano cuánto destinarás a cada cosa. Por ejemplo, si ganas $800.000 y planificas gastar $700.000, sabes que puedes ahorrar $100.000. Sin presupuesto es fácil gastar más de lo que se gana sin darse cuenta.",
+  "steps": [
+    "Un presupuesto anota los ingresos esperados de un período.",
+    "Luego asigna esos ingresos a los distintos gastos y al ahorro.",
+    "Por eso es un plan que organiza los ingresos y gastos durante un período de tiempo."
+  ],
+  "distractors": [
+    {"option": "Un préstamo bancario sin intereses", "why": "Un presupuesto no implica pedir dinero a nadie; es solo un plan de tus propias finanzas."},
+    {"option": "Un tipo de inversión de alto riesgo", "why": "Un presupuesto no es una inversión; es una herramienta de organización sin riesgo."},
+    {"option": "Un documento legal para comprar una casa", "why": "Un presupuesto personal no es un documento legal ni sirve para formalizar compras."}
+  ],
+  "remember": "Presupuesto = decirle a tu dinero adónde ir antes de que se vaya solo."
+},
+{
+  "id": "FINANCE_E_003",
+  "title": "Inflación",
+  "basics": "La inflación es el aumento generalizado y sostenido de los precios de bienes y servicios en un país. «Generalizado» significa que suben muchos precios, no solo uno; «sostenido» significa que ocurre durante un tiempo, no un solo día. Cuando hay inflación, con el mismo dinero puedes comprar menos cosas: por ejemplo, si el pan cuesta $1.000 y luego $1.100, tus billetes rinden menos. A esto se le llama pérdida de poder de compra.",
+  "steps": [
+    "La inflación tiene que ver con los precios de la economía en general.",
+    "Se trata de un alza, no una baja, y que se mantiene en el tiempo.",
+    "Por eso la inflación es el aumento generalizado y sostenido de los precios de bienes y servicios."
+  ],
+  "distractors": [
+    {"option": "La disminución generalizada de los precios de bienes y servicios", "why": "Eso es lo opuesto, y se llama deflación."},
+    {"option": "El crecimiento del número de empleos en un país", "why": "Eso describe el mercado laboral, no la evolución de los precios."},
+    {"option": "La cantidad de dinero que una persona ahorra al mes", "why": "Eso es el ahorro personal, un concepto distinto."}
+  ],
+  "remember": "Inflación: los precios «se inflan» y tu dinero alcanza para menos."
+},
+{
+  "id": "FINANCE_E_004",
+  "title": "El ahorro",
+  "basics": "Ahorrar es guardar una parte de lo que ganas en lugar de gastarlo todo de inmediato, para usarlo más adelante. El ahorro permite cumplir metas (como comprar un computador o viajar) y enfrentar imprevistos sin pedir préstamos. Una regla práctica es apartar el ahorro apenas recibes tu ingreso, antes de empezar a gastar. Por ejemplo, si ganas $500.000 y guardas $50.000 cada mes, en un año juntarás $600.000.",
+  "steps": [
+    "Ahorrar implica no gastar todo lo que se recibe.",
+    "Esa parte que se aparta queda disponible para el futuro.",
+    "Por eso ahorrar es reservar una parte del ingreso para uso futuro en lugar de gastarla de inmediato."
+  ],
+  "distractors": [
+    {"option": "Gastar todo el ingreso disponible de inmediato", "why": "Es justo lo contrario de ahorrar."},
+    {"option": "Pedir un préstamo al banco", "why": "Pedir un préstamo es endeudarse, no ahorrar."},
+    {"option": "Invertir en acciones de alto riesgo", "why": "Invertir es otra decisión; ahorrar es simplemente apartar dinero, y no implica asumir alto riesgo."}
+  ],
+  "remember": "Ahorrar es pagarte a ti mismo primero, pensando en tu yo del futuro."
+},
+{
+  "id": "FINANCE_E_005",
+  "title": "Acciones",
+  "basics": "Una empresa grande puede dividir su propiedad en millones de partes iguales llamadas acciones. Quien compra una acción se convierte en accionista, es decir, en dueño de un pedacito de la empresa. Si a la empresa le va bien, el valor de la acción puede subir y, a veces, la empresa reparte parte de sus ganancias entre los accionistas, lo que se llama dividendo. Si le va mal, el valor de la acción puede bajar y el accionista pierde dinero.",
+  "steps": [
+    "La propiedad de la empresa se divide en muchas partes iguales.",
+    "Cada una de esas partes es una acción, que se compra y vende en la bolsa.",
+    "Por eso una acción representa una pequeña parte de la propiedad de la empresa."
+  ],
+  "distractors": [
+    {"option": "Un préstamo que la empresa debe pagar con intereses fijos", "why": "Eso describe un bono, que es deuda; la acción es propiedad."},
+    {"option": "Un impuesto que paga la empresa", "why": "Los impuestos son pagos al Estado y no tienen relación con ser dueño de la empresa."},
+    {"option": "Un seguro contra pérdidas de la empresa", "why": "Una acción no protege contra pérdidas; al contrario, el accionista comparte las pérdidas si la empresa va mal."}
+  ],
+  "remember": "Acción = un trocito de la empresa; tener acciones es ser dueño en parte."
+},
+{
+  "id": "FINANCE_E_006",
+  "title": "La deuda",
+  "basics": "Una deuda nace cuando recibes dinero (o algo de valor) prestado y te comprometes a devolverlo más adelante. Normalmente se devuelve con intereses, que son el costo de haber usado ese dinero. Ejemplos comunes son un crédito de consumo, un crédito hipotecario para comprar una casa o lo que se debe en la tarjeta de crédito. Una deuda bien manejada puede ayudar a lograr metas, pero si se acumula sin control puede volverse muy difícil de pagar.",
+  "steps": [
+    "Una deuda implica que alguien le debe dinero a otra persona o entidad.",
+    "Ese dinero debe devolverse en un plazo acordado.",
+    "Generalmente se devuelve con intereses, así que esa es la definición correcta."
+  ],
+  "distractors": [
+    {"option": "Dinero que una persona ha ahorrado", "why": "El ahorro es dinero propio, mientras que la deuda es dinero que se debe a otro."},
+    {"option": "Un tipo de impuesto anual", "why": "Un impuesto se paga al Estado por ley; la deuda surge de un préstamo."},
+    {"option": "El valor de mercado de una propiedad", "why": "Eso es el precio de un bien, no una obligación de pago."}
+  ],
+  "remember": "Deuda = dinero ajeno que tendrás que devolver, casi siempre con intereses."
+},
+{
+  "id": "FINANCE_E_007",
+  "title": "Cuenta de ahorro",
+  "basics": "Los bancos reciben el dinero de las personas y lo prestan a otras, cobrándoles intereses. Para atraer ese dinero, ofrecen cuentas de ahorro que pagan un interés a quien deposita. Es decir, el banco te «paga el arriendo» por usar tu dinero mientras lo tienes guardado ahí. Por ejemplo, si depositas $1.000.000 en una cuenta que paga un 2% anual, al año recibirás unos $20.000 de intereses.",
+  "steps": [
+    "El banco usa el dinero depositado para prestarlo a otros clientes.",
+    "A cambio, le paga un interés al dueño de la cuenta.",
+    "Por eso el beneficio típico de una cuenta de ahorro es que paga intereses al titular."
+  ],
+  "distractors": [
+    {"option": "Cobra intereses al titular por guardar su dinero", "why": "Es al revés: en una cuenta de ahorro el banco paga intereses (aunque puede cobrar comisiones por mantención)."},
+    {"option": "Garantiza ganancias ilimitadas sin riesgo", "why": "Las cuentas de ahorro pagan intereses bajos y limitados; ninguna inversión da ganancias ilimitadas."},
+    {"option": "Elimina automáticamente todas las deudas del titular", "why": "Tener una cuenta de ahorro no cancela deudas; habría que usar ese dinero para pagarlas."}
+  ],
+  "remember": "En una cuenta de ahorro el banco te paga a ti por guardar tu dinero."
+},
+{
+  "id": "FINANCE_E_008",
+  "title": "Capital o principal",
+  "basics": "En un préstamo o una inversión hay dos partes: el dinero original y lo que ese dinero genera con el tiempo. El dinero original se llama capital o principal. Lo que se agrega encima son los intereses. Por ejemplo, si inviertes $100.000 y al año tienes $105.000, el capital es $100.000 y los intereses son $5.000.",
+  "steps": [
+    "En el ejemplo de $100.000 que se convierten en $105.000, hay que separar las dos partes.",
+    "Los $5.000 extra son intereses.",
+    "Los $100.000 iniciales, sin contar intereses, son el capital o principal."
+  ],
+  "distractors": [
+    {"option": "El interés acumulado a lo largo del tiempo", "why": "Los intereses son lo que el capital genera, no el capital en sí."},
+    {"option": "El impuesto aplicado a la transacción", "why": "Un impuesto es un cobro aparte y no forma parte del monto original prestado o invertido."},
+    {"option": "La ganancia total obtenida al final del período", "why": "La ganancia corresponde a los intereses o rendimientos, no al monto inicial."}
+  ],
+  "remember": "Capital = el punto de partida; intereses = lo que se suma encima."
+},
+{
+  "id": "FINANCE_E_009",
+  "title": "Diversificación",
+  "basics": "Diversificar significa repartir tu dinero entre varias inversiones distintas en lugar de ponerlo todo en una sola. La idea es que si una inversión pierde valor, las otras pueden mantenerse o subir y compensar la pérdida. Es el famoso consejo de no poner todos los huevos en la misma canasta: si se cae la canasta, no se rompen todos. Se puede diversificar entre empresas, sectores, países o tipos de instrumentos, como acciones y bonos.",
+  "steps": [
+    "Si todo el dinero está en un solo activo, una mala noticia de ese activo te afecta por completo.",
+    "Si lo repartes entre muchos activos distintos, una caída afecta solo a una parte.",
+    "Por eso diversificar es repartir el dinero entre distintos activos para reducir el riesgo."
+  ],
+  "distractors": [
+    {"option": "Invertir todo el dinero en un solo activo para maximizar ganancias", "why": "Eso es concentrar, lo opuesto a diversificar, y aumenta el riesgo."},
+    {"option": "Gastar el dinero en artículos de lujo", "why": "Eso es consumo, no una estrategia de inversión."},
+    {"option": "Guardar todo el dinero en efectivo bajo el colchón", "why": "Eso es mantener todo en un solo lugar, sin invertir y expuesto a la inflación y al robo."}
+  ],
+  "remember": "No pongas todos los huevos en la misma canasta."
+},
+{
+  "id": "FINANCE_E_010",
+  "title": "Tarjeta de crédito",
+  "basics": "Una tarjeta de crédito te permite comprar ahora usando dinero que el banco te presta, hasta un límite llamado cupo. Cada mes recibes un estado de cuenta: si pagas el total facturado antes de la fecha de vencimiento, normalmente no pagas intereses por esas compras. Si pagas solo una parte (por ejemplo, el pago mínimo), el resto genera intereses, que suelen ser altos. La tarjeta de débito, en cambio, solo usa el dinero que ya tienes en tu cuenta.",
+  "steps": [
+    "Con una tarjeta de crédito, el banco paga la compra por ti en el momento.",
+    "Luego tú debes devolverle ese dinero al banco.",
+    "Si no lo devuelves a tiempo, se cobran intereses, por eso es un instrumento para pedir prestado y pagar después."
+  ],
+  "distractors": [
+    {"option": "Una tarjeta que solo permite usar el dinero que ya se tiene depositado", "why": "Eso describe una tarjeta de débito, no una de crédito."},
+    {"option": "Un documento de identidad bancaria sin función financiera", "why": "La tarjeta de crédito sí tiene función financiera: otorga una línea de crédito para comprar."},
+    {"option": "Un seguro médico vinculado al banco", "why": "Una tarjeta de crédito no es un seguro, aunque algunas incluyan beneficios adicionales."}
+  ],
+  "remember": "Crédito = el banco te presta; débito = usas tu propio dinero."
+},
+{
+  "id": "FINANCE_E_011",
+  "title": "Producto Interno Bruto",
+  "basics": "El Producto Interno Bruto (PIB) es una medida del tamaño de la economía de un país. Suma el valor en dinero de todos los bienes (como autos o alimentos) y servicios (como cortes de pelo o clases) finales producidos dentro del país en un período, normalmente un año o un trimestre. Si el PIB crece, en general significa que el país está produciendo más; si cae, la economía se está contrayendo. «Interno» indica que se cuenta lo producido dentro de las fronteras del país.",
+  "steps": [
+    "El PIB busca medir cuánto produce una economía.",
+    "Para eso suma el valor de los bienes y servicios finales producidos en el país.",
+    "Lo hace para un período determinado, como un año, que es justamente lo que dice la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "La cantidad total de dinero impreso por el gobierno", "why": "Eso tiene que ver con la oferta monetaria, no con la producción del país."},
+    {"option": "El número total de empresas registradas", "why": "Contar empresas no mide cuánto producen; el PIB mide el valor de lo producido."},
+    {"option": "La deuda externa total del país", "why": "La deuda externa es lo que el país debe al extranjero, un indicador distinto."}
+  ],
+  "remember": "PIB = el valor de todo lo que produce un país en un período."
+},
+{
+  "id": "FINANCE_E_012",
+  "title": "Retorno de inversión",
+  "basics": "Cuando inviertes dinero, quieres saber si valió la pena. El retorno de inversión (ROI, por sus siglas en inglés) compara lo que ganaste o perdiste con lo que invertiste. Se calcula así: ROI = (valor final − inversión) ÷ inversión × 100. Por ejemplo, si inviertes $100.000 y recuperas $120.000, el ROI es (120.000 − 100.000) ÷ 100.000 × 100 = 20%.",
+  "steps": [
+    "El ROI toma la ganancia o pérdida de una inversión.",
+    "La divide por lo que costó esa inversión.",
+    "Por eso mide la ganancia o pérdida generada por una inversión en relación con su costo, normalmente en porcentaje."
+  ],
+  "distractors": [
+    {"option": "El tiempo que tarda una empresa en declararse en quiebra", "why": "El ROI mide rentabilidad, no plazos ni quiebras."},
+    {"option": "El número de empleados de una empresa", "why": "El número de empleados no indica cuánto rinde una inversión."},
+    {"option": "La cantidad de impuestos pagados por una inversión", "why": "Los impuestos pueden afectar la ganancia, pero el ROI compara ganancia con costo."}
+  ],
+  "remember": "ROI = cuánto gané (o perdí) por cada peso invertido."
+},
+{
+  "id": "FINANCE_E_013",
+  "title": "Fondo de emergencia",
+  "basics": "Un fondo de emergencia es un ahorro reservado solo para imprevistos, como perder el empleo, una enfermedad o una reparación urgente del auto. Su objetivo es que puedas cubrir esos gastos sin endeudarte. Se suele recomendar juntar el equivalente a entre 3 y 6 meses de gastos básicos. Debe estar en un lugar seguro y de fácil acceso, como una cuenta de ahorro, no en inversiones riesgosas.",
+  "steps": [
+    "El fondo de emergencia existe para situaciones que no se pueden prever.",
+    "Ejemplos típicos son la pérdida del empleo o una emergencia médica.",
+    "Por eso su propósito principal es cubrir gastos imprevistos."
+  ],
+  "distractors": [
+    {"option": "Invertir en acciones de alto riesgo para obtener ganancias rápidas", "why": "El fondo de emergencia debe estar seguro y disponible, no expuesto a pérdidas."},
+    {"option": "Pagar impuestos anuales obligatorios", "why": "Los impuestos son gastos previsibles y se planifican en el presupuesto, no con el fondo de emergencia."},
+    {"option": "Reemplazar completamente el salario mensual de una persona", "why": "Solo sirve de respaldo temporal; no está pensado para reemplazar el sueldo de forma permanente."}
+  ],
+  "remember": "El fondo de emergencia es tu paracaídas: solo se usa cuando algo inesperado sale mal."
+},
+{
+  "id": "FINANCE_E_014",
+  "title": "Tipo de cambio",
+  "basics": "Cada país o región tiene su propia moneda: el peso chileno, el dólar estadounidense, el euro, etc. El tipo de cambio indica cuánto de una moneda necesitas para obtener una unidad de otra. Por ejemplo, si 1 dólar equivale a 900 pesos, para comprar 100 dólares necesitas 90.000 pesos. El tipo de cambio sube y baja según la oferta y la demanda de cada moneda.",
+  "steps": [
+    "El tipo de cambio compara dos monedas entre sí.",
+    "Dice, por ejemplo, cuántos pesos se necesitan para obtener un dólar.",
+    "Por eso indica cuánto vale una moneda en relación con otra."
+  ],
+  "distractors": [
+    {"option": "La cantidad de impuestos que se pagan al cambiar dinero", "why": "Al cambiar dinero puede haber comisiones, pero el tipo de cambio es el precio de una moneda en otra."},
+    {"option": "La tasa de inflación de un país", "why": "La inflación mide el alza de precios dentro de un país, no la relación entre monedas."},
+    {"option": "El valor de las acciones en bolsa", "why": "El precio de las acciones es otro mercado distinto al de las monedas."}
+  ],
+  "remember": "Tipo de cambio = el precio de una moneda expresado en otra."
+},
+{
+  "id": "FINANCE_E_015",
+  "title": "Patrimonio neto",
+  "basics": "Los activos son todo lo que tienes y que vale dinero: ahorros, una casa, un auto. Los pasivos son lo que debes: créditos, deudas de la tarjeta, préstamos. El patrimonio neto es lo que realmente te pertenece, y se calcula restando los pasivos a los activos. Por ejemplo, si tienes una casa de $40.000.000 y ahorros por $10.000.000, pero debes $30.000.000, tu patrimonio neto es de $20.000.000.",
+  "steps": [
+    "Primero se suman los activos: $40.000.000 + $10.000.000 = $50.000.000.",
+    "Luego se restan las deudas: $50.000.000 − $30.000.000 = $20.000.000.",
+    "Por eso el patrimonio neto se calcula restando el total de deudas al total de activos."
+  ],
+  "distractors": [
+    {"option": "Sumando únicamente sus ingresos mensuales", "why": "Los ingresos muestran cuánto ganas, no cuánto tienes ni cuánto debes."},
+    {"option": "Multiplicando su salario por doce meses", "why": "Eso da el ingreso anual, que no considera bienes ni deudas."},
+    {"option": "Sumando solo el dinero en efectivo que posee", "why": "Deja fuera otros bienes, como una casa, y no descuenta las deudas."}
+  ],
+  "remember": "Patrimonio neto = lo que tienes − lo que debes."
+},
+{
+  "id": "FINANCE_E_016",
+  "title": "Gastos fijos y variables",
+  "basics": "En un presupuesto, los gastos se dividen en fijos y variables. Los gastos fijos son los que se repiten cada mes por un monto casi igual, como el arriendo, el dividendo de la casa o el plan de celular. Los gastos variables cambian de un mes a otro según tu consumo, como salir a comer, el entretenimiento o la ropa. Conocer tus gastos fijos te dice cuánto necesitas sí o sí cada mes.",
+  "steps": [
+    "Un gasto fijo debe repetirse todos los meses por un monto similar.",
+    "El arriendo se paga cada mes y su monto se mantiene casi constante.",
+    "Por eso el arriendo o alquiler es el ejemplo típico de gasto fijo."
+  ],
+  "distractors": [
+    {"option": "El gasto en entretenimiento variable cada mes", "why": "Como su monto cambia mes a mes, es un gasto variable."},
+    {"option": "Compras ocasionales de ropa", "why": "Son esporádicas y de monto cambiante, así que son gastos variables."},
+    {"option": "Propinas esporádicas en restaurantes", "why": "No ocurren todos los meses ni por el mismo monto, por eso son variables."}
+  ],
+  "remember": "Fijo = mismo monto todos los meses (como el arriendo); variable = depende de cuánto consumas."
+},
+{
+  "id": "FINANCE_E_017",
+  "title": "Los seguros",
+  "basics": "Un seguro es un contrato en que pagas una cantidad periódica, llamada prima, a una compañía aseguradora. A cambio, si ocurre un evento cubierto (un choque, una enfermedad, un robo), la aseguradora paga los costos o parte de ellos. Funciona porque muchas personas pagan primas y solo algunas sufren el evento, así que el riesgo se reparte. Por ejemplo, pagas una prima mensual por tu auto y, si chocas, el seguro cubre la reparación.",
+  "steps": [
+    "Una persona paga una prima a la aseguradora.",
+    "Si ocurre un evento inesperado cubierto por el contrato, la aseguradora asume la pérdida.",
+    "Por eso la función del seguro es proteger financieramente ante pérdidas o eventos inesperados a cambio de una prima."
+  ],
+  "distractors": [
+    {"option": "Garantizar ganancias seguras en inversiones", "why": "Un seguro protege contra pérdidas por eventos, no garantiza ganancias de inversiones."},
+    {"option": "Eliminar la necesidad de ahorrar dinero", "why": "El seguro cubre riesgos específicos; seguir ahorrando es necesario para otras metas e imprevistos."},
+    {"option": "Aumentar automáticamente el salario del asegurado", "why": "Contratar un seguro no tiene ninguna relación con el sueldo."}
+  ],
+  "remember": "Seguro: pagas un poco seguro (la prima) para no perder mucho si pasa algo."
+},
+{
+  "id": "FINANCE_M_001",
+  "title": "Interés simple y compuesto",
+  "basics": "El interés es lo que te pagan por ahorrar o invertir tu dinero. Con interés simple, el interés se calcula siempre sobre el capital inicial, así que ganas lo mismo cada período. Con interés compuesto, los intereses ganados se suman al capital y, al período siguiente, también generan intereses: «interés sobre interés». Por ejemplo, $1.000 al 10% anual durante 3 años se convierten en $1.300 con interés simple, pero en $1.331 con interés compuesto.",
+  "steps": [
+    "Interés simple: 10% de $1.000 = $100 cada año; en 3 años, $1.000 + $300 = $1.300.",
+    "Interés compuesto: $1.000 → $1.100 → $1.210 → $1.331, porque cada año el 10% se calcula sobre el nuevo saldo.",
+    "La diferencia es que el simple se calcula solo sobre el capital inicial y el compuesto también sobre los intereses acumulados."
+  ],
+  "distractors": [
+    {"option": "El interés compuesto siempre es menor que el simple", "why": "Con la misma tasa y más de un período, el compuesto da más, porque los intereses también generan intereses."},
+    {"option": "No existe ninguna diferencia real entre ambos", "why": "Sí hay diferencia, y crece con el tiempo, como muestra el ejemplo de $1.300 frente a $1.331."},
+    {"option": "El interés simple solo aplica a préstamos hipotecarios", "why": "El interés simple puede usarse en muchos tipos de préstamos o inversiones, no solo en hipotecas."}
+  ],
+  "remember": "Compuesto = interés sobre interés, como una bola de nieve que crece al rodar."
+},
+{
+  "id": "FINANCE_M_002",
+  "title": "Interés compuesto",
+  "basics": "El interés es lo que te pagan por prestar o ahorrar tu dinero, y se expresa como un porcentaje. Con interés compuesto, al terminar cada período los intereses ganados se suman al capital, y el período siguiente el porcentaje se calcula sobre ese monto mayor. Así, los intereses también generan intereses. Para calcularlo año a año basta con multiplicar el saldo por (1 + tasa): con un 10%, se multiplica por 1,10 cada año.",
+  "steps": [
+    "Año 1: $1.000 × 1,10 = $1.100.",
+    "Año 2: el 10% se calcula sobre $1.100, no sobre $1.000: $1.100 × 1,10 = $1.210.",
+    "Al final del segundo año tendrás $1.210."
+  ],
+  "distractors": [
+    {"option": "$1.100", "why": "Es el monto al final del primer año, no del segundo."},
+    {"option": "$1.200", "why": "Es el resultado con interés simple ($100 por año), que no considera el interés sobre los intereses."},
+    {"option": "$1.000", "why": "Es solo el capital inicial, sin ningún interés."}
+  ],
+  "remember": "En el interés compuesto, multiplica por (1 + tasa) una vez por cada año."
+},
+{
+  "id": "FINANCE_M_003",
+  "title": "Tasa nominal y real",
+  "basics": "La tasa de interés nominal es la que te informa el banco, por ejemplo un 6% anual. Pero si en ese mismo año los precios suben un 4% por la inflación, tu dinero no te alcanza para comprar un 6% más de cosas. La tasa de interés real descuenta el efecto de la inflación y muestra cuánto creció de verdad tu poder de compra. De forma aproximada: tasa real ≈ tasa nominal − inflación, así que en el ejemplo sería cerca de un 2%.",
+  "steps": [
+    "La tasa nominal no considera la inflación.",
+    "La tasa real ajusta ese rendimiento restando el efecto de la inflación: 6% − 4% ≈ 2%.",
+    "Por eso la diferencia es que la tasa real resta el efecto de la inflación a la tasa nominal."
+  ],
+  "distractors": [
+    {"option": "No hay ninguna diferencia, son sinónimos", "why": "Solo coinciden cuando la inflación es cero; normalmente son distintas."},
+    {"option": "La tasa nominal siempre es menor que la real", "why": "Con inflación positiva la nominal es mayor que la real; solo con deflación ocurre lo contrario."},
+    {"option": "La tasa real solo aplica a préstamos en moneda extranjera", "why": "La tasa real se aplica a cualquier préstamo o inversión, en cualquier moneda."}
+  ],
+  "remember": "Real ≈ nominal − inflación: lo que de verdad ganas en poder de compra."
+},
+{
+  "id": "FINANCE_M_004",
+  "title": "Regla del 72",
+  "basics": "Con interés compuesto, una inversión crece cada vez más rápido, y es útil saber cuánto tarda en duplicarse. La regla del 72 es un atajo mental para estimarlo: se divide 72 por la tasa de interés anual (en porcentaje). El resultado es, aproximadamente, la cantidad de años necesarios para duplicar el dinero. Por ejemplo, al 6% anual, 72 ÷ 6 = 12 años.",
+  "steps": [
+    "La tasa de interés compuesto es del 8% anual.",
+    "Se aplica la regla: 72 ÷ 8 = 9.",
+    "Comprobación: 1,08 elevado a 9 da aproximadamente 2,0, es decir, el dinero se duplica en unos 9 años."
+  ],
+  "distractors": [
+    {"option": "Alrededor de 3 años", "why": "En 3 años al 8%, el dinero solo crece cerca de un 26% (1,08³ ≈ 1,26), muy lejos de duplicarse."},
+    {"option": "Alrededor de 20 años", "why": "En 20 años al 8%, el dinero se multiplica por más de 4 (1,08²⁰ ≈ 4,66)."},
+    {"option": "Alrededor de 36 años", "why": "Es lo que daría 72 ÷ 2, es decir, una tasa del 2%; al 8%, en 36 años el dinero se multiplica unas 16 veces."}
+  ],
+  "remember": "Años para duplicar ≈ 72 ÷ tasa anual."
+},
+{
+  "id": "FINANCE_M_005",
+  "title": "Diversificación del riesgo",
+  "basics": "El riesgo de una inversión es la posibilidad de que su valor baje. Una cartera es el conjunto de inversiones que tiene una persona. Si todos tus activos se mueven igual, cuando uno cae, todos caen. En cambio, si combinas activos que reaccionan de forma distinta ante los mismos sucesos, las caídas de unos se compensan en parte con el comportamiento de otros, y el valor total de la cartera varía menos.",
+  "steps": [
+    "Imagina una cartera repartida entre una aerolínea y una empresa de videollamadas.",
+    "Si hay una crisis que reduce los viajes, la aerolínea cae, pero la empresa de videollamadas puede mantenerse o subir.",
+    "Así, la pérdida de un activo queda compensada por otros que no se mueven igual, lo que reduce el riesgo total."
+  ],
+  "distractors": [
+    {"option": "Porque garantiza que todos los activos suban de valor al mismo tiempo", "why": "La diversificación no garantiza alzas; justamente funciona porque los activos no se mueven todos igual."},
+    {"option": "Porque elimina por completo cualquier posibilidad de pérdida", "why": "Reduce el riesgo, pero no lo elimina: si todo el mercado cae, la cartera también puede perder."},
+    {"option": "Porque concentra el dinero en el activo más rentable", "why": "Concentrar es lo opuesto a diversificar y aumenta el riesgo."}
+  ],
+  "remember": "Diversificar funciona porque no todo cae al mismo tiempo ni con la misma fuerza."
+},
+{
+  "id": "FINANCE_M_006",
+  "title": "Poder de compra",
+  "basics": "El poder de compra es la cantidad de bienes y servicios que puedes comprar con tu dinero. Lo que importa no es solo cuántos pesos ganas, sino cuántas cosas puedes comprar con ellos. Si los precios suben (inflación) y tu ingreso no cambia, cada peso compra menos. Por ejemplo, si con $100.000 llenabas el carro del supermercado y ahora eso mismo cuesta $105.000, con tus $100.000 ya no alcanzas a comprar todo.",
+  "steps": [
+    "Con una inflación del 5%, lo que antes costaba $100.000 ahora cuesta $105.000.",
+    "Si tu sueldo sigue igual, solo puedes comprar 100.000 ÷ 105.000 ≈ 95% de lo que comprabas antes.",
+    "Es decir, tu poder de compra real disminuye, porque los precios suben y tu ingreso no."
+  ],
+  "distractors": [
+    {"option": "Aumenta en un 5%", "why": "Confunde el alza de precios con un alza de tu capacidad de compra; es al revés."},
+    {"option": "Se mantiene exactamente igual", "why": "El sueldo en pesos se mantiene, pero con precios más altos compra menos cosas."},
+    {"option": "Se vuelve imposible de calcular", "why": "Se puede calcular fácilmente comparando el sueldo con los nuevos precios."}
+  ],
+  "remember": "Sueldo congelado + precios al alza = poder de compra a la baja."
+},
+{
+  "id": "FINANCE_M_007",
+  "title": "Acciones y bonos",
+  "basics": "Una acción es una pequeña parte de la propiedad de una empresa: si a la empresa le va bien puedes ganar mucho, pero si le va mal puedes perder. Un bono, en cambio, es un préstamo que tú le haces a una empresa o a un gobierno, que se compromete a pagarte intereses (cupones) y devolverte el dinero en una fecha fija. Por eso los bonos suelen tener pagos más predecibles y menor riesgo, mientras que las acciones tienen más riesgo pero también más potencial de ganancia a largo plazo. En resumen: con acciones eres dueño, con bonos eres prestamista.",
+  "steps": [
+    "Quien compra acciones se vuelve dueño de una parte de la empresa y comparte sus altibajos.",
+    "Quien compra bonos le presta dinero al emisor y recibe pagos pactados de antemano.",
+    "Por eso las acciones son propiedad con mayor riesgo y potencial de retorno, y los bonos son deuda con pagos más predecibles."
+  ],
+  "distractors": [
+    {"option": "Las acciones ofrecen un pago fijo garantizado y los bonos no", "why": "Es al revés: los bonos pagan intereses pactados y las acciones no garantizan ningún pago."},
+    {"option": "Los bonos siempre generan más ganancias que las acciones", "why": "Históricamente, a largo plazo las acciones suelen rendir más, aunque con más altibajos."},
+    {"option": "No existe diferencia de riesgo entre ambos instrumentos", "why": "Las acciones suelen ser más volátiles y riesgosas que los bonos."}
+  ],
+  "remember": "Acción = eres dueño (más riesgo); bono = eres prestamista (más predecible)."
+},
+{
+  "id": "FINANCE_M_008",
+  "title": "Liquidez",
+  "basics": "La liquidez es la facilidad con que algo se puede convertir en dinero en efectivo, rápido y sin perder valor. El efectivo es lo más líquido que existe, porque ya es dinero. Una cuenta de ahorro también es muy líquida, porque puedes sacar el dinero casi de inmediato. Una casa, en cambio, es poco líquida: venderla puede tomar meses y, si la vendes con apuro, quizás tengas que bajar mucho el precio.",
+  "steps": [
+    "La liquidez mide qué tan rápido y fácil se transforma un activo en efectivo.",
+    "Un activo muy líquido se vende rápido sin tener que rebajar su precio.",
+    "Por eso alta liquidez significa que puede convertirse rápidamente en efectivo sin perder mucho valor."
+  ],
+  "distractors": [
+    {"option": "Que genera altos intereses garantizados", "why": "La liquidez se refiere a la facilidad de venta, no a la rentabilidad; de hecho, los activos más líquidos suelen rendir poco."},
+    {"option": "Que solo puede venderse después de varios años", "why": "Eso describe a un activo poco líquido, lo contrario."},
+    {"option": "Que está libre de todo tipo de riesgo", "why": "Un activo puede ser líquido y riesgoso a la vez, como una acción muy transada."}
+  ],
+  "remember": "Líquido = se convierte en efectivo rápido y sin perder valor, como el agua que fluye."
+},
+{
+  "id": "FINANCE_M_009",
+  "title": "Amortización de préstamos",
+  "basics": "En un préstamo con cuotas fijas, como un crédito hipotecario, pagas el mismo monto cada mes. Cada cuota tiene dos partes: los intereses, que se calculan sobre lo que aún debes (el saldo), y la amortización, que es la parte que reduce la deuda (el capital). Al principio el saldo es grande, así que los intereses se llevan la mayor parte de la cuota. A medida que la deuda baja, los intereses son menores y una parte mayor de la cuota va a pagar capital.",
+  "steps": [
+    "Ejemplo: deuda de $100.000.000 al 0,5% mensual con cuota de $600.000; el primer mes los intereses son $500.000 y solo $100.000 van a capital.",
+    "Años después, si el saldo es $50.000.000, los intereses son $250.000 y van $350.000 a capital.",
+    "Por eso al inicio se paga más proporción de interés y con el tiempo aumenta la proporción de capital."
+  ],
+  "distractors": [
+    {"option": "La proporción de interés aumenta con cada cuota hasta el final del préstamo", "why": "Ocurre lo contrario: el interés baja porque se calcula sobre un saldo cada vez menor."},
+    {"option": "Siempre se paga la misma proporción de capital e interés en cada cuota", "why": "La cuota total es fija, pero la mezcla entre interés y capital cambia en cada pago."},
+    {"option": "El interés solo se paga en la última cuota", "why": "El interés se paga en todas las cuotas, y es mayor justamente en las primeras."}
+  ],
+  "remember": "Cuota fija: al principio pagas sobre todo intereses; al final, sobre todo capital."
+},
+{
+  "id": "FINANCE_M_010",
+  "title": "Costo de oportunidad",
+  "basics": "Cada vez que eliges algo, renuncias a otra cosa que podrías haber hecho con el mismo dinero o tiempo. El costo de oportunidad es el valor de la mejor alternativa a la que renuncias. No siempre aparece como un pago, pero es un costo real. Por ejemplo, si gastas $1.000.000 en un viaje en vez de invertirlo al 5% anual, además del viaje sacrificas los $50.000 que habrías ganado en un año.",
+  "steps": [
+    "Al elegir una opción, otras alternativas quedan descartadas.",
+    "De esas alternativas, la que importa es la mejor de las que dejaste pasar.",
+    "Por eso el costo de oportunidad es el valor de la mejor alternativa que se deja de aprovechar."
+  ],
+  "distractors": [
+    {"option": "El costo monetario directo de una transacción", "why": "Ese es el precio que pagas; el costo de oportunidad es lo que dejas de ganar al no elegir otra opción."},
+    {"option": "Un impuesto aplicado a las inversiones", "why": "No es un cobro de ningún tipo, sino un concepto para comparar alternativas."},
+    {"option": "La comisión que cobra un banco por un servicio", "why": "Una comisión es un costo directo y explícito, no un beneficio al que se renuncia."}
+  ],
+  "remember": "Costo de oportunidad = lo mejor que dejaste de hacer al elegir otra cosa."
+},
+{
+  "id": "FINANCE_M_011",
+  "title": "Puntaje de crédito",
+  "basics": "Antes de prestarte dinero, los bancos quieren saber qué tan probable es que lo devuelvas. Para eso usan un puntaje de crédito (o evaluación crediticia), un número que resume tu comportamiento como deudor. Los factores más importantes son si pagas tus deudas a tiempo (historial de pagos) y qué parte del crédito disponible estás usando. Por ejemplo, alguien que paga siempre puntual y usa poco de su cupo de tarjeta suele tener mejor puntaje que alguien con pagos atrasados.",
+  "steps": [
+    "El puntaje busca predecir si una persona pagará sus deudas.",
+    "Lo mejor para predecirlo es ver cómo ha pagado antes y cuánto crédito usa.",
+    "Por eso influyen el historial de pagos y el uso del crédito disponible."
+  ],
+  "distractors": [
+    {"option": "Su nivel de estudios universitarios", "why": "El puntaje se basa en el comportamiento de pago, no en los títulos académicos."},
+    {"option": "El color de su tarjeta de crédito", "why": "El color o diseño de la tarjeta no dice nada sobre si pagas tus deudas."},
+    {"option": "La cantidad de cuentas de redes sociales que posee", "why": "El puntaje de crédito se calcula con información financiera, no con redes sociales."}
+  ],
+  "remember": "Paga a tiempo y no uses todo tu cupo: así se construye un buen puntaje."
+},
+{
+  "id": "FINANCE_M_012",
+  "title": "Fondos indexados",
+  "basics": "Un índice bursátil es una lista de empresas que representa a un mercado, como el S&P 500, que agrupa a 500 grandes empresas de Estados Unidos. Un fondo indexado es un fondo de inversión que compra las mismas empresas del índice, en proporciones similares, para obtener el mismo resultado que ese índice. No intenta adivinar qué acciones subirán más; simplemente copia al mercado. Por eso suele tener costos bajos y es una forma sencilla de diversificar.",
+  "steps": [
+    "Un fondo indexado elige un índice de referencia, por ejemplo el S&P 500.",
+    "Compra las acciones que componen ese índice en proporciones similares.",
+    "Así replica el desempeño del índice en lugar de intentar superarlo."
+  ],
+  "distractors": [
+    {"option": "Busca superar al mercado seleccionando activamente acciones individuales", "why": "Eso describe a un fondo de gestión activa, no a uno indexado."},
+    {"option": "Garantiza un rendimiento fijo sin importar el mercado", "why": "Si el índice cae, el fondo indexado también cae; no hay rendimiento garantizado."},
+    {"option": "Solo invierte en bonos gubernamentales", "why": "Puede replicar índices de acciones o de bonos; no está limitado a bonos de gobierno."}
+  ],
+  "remember": "Fondo indexado = copiar al mercado en vez de intentar ganarle."
+},
+{
+  "id": "FINANCE_M_013",
+  "title": "Inflación e ingresos fijos",
+  "basics": "Un ingreso fijo es un monto que no cambia con el tiempo, como ciertas pensiones o rentas pactadas en pesos. La inflación hace que los precios suban año tras año. Si el ingreso no sube junto con los precios, cada mes alcanza para comprar menos cosas, aunque el número de pesos sea el mismo. Por ejemplo, una pensión de $500.000 con un 10% de inflación compra al año siguiente lo mismo que unos $454.545 de antes (500.000 ÷ 1,10).",
+  "steps": [
+    "La pensión fija sigue siendo la misma cantidad de pesos.",
+    "Los precios suben de forma alta y persistente por la inflación.",
+    "Por eso el poder de compra del ingreso fijo disminuye mientras los precios siguen subiendo."
+  ],
+  "distractors": [
+    {"option": "Porque la inflación reduce automáticamente el monto nominal de la pensión", "why": "El monto en pesos no baja; lo que baja es lo que se puede comprar con él."},
+    {"option": "Porque la inflación elimina los ingresos fijos por completo", "why": "La pensión se sigue pagando; lo que pierde es valor real."},
+    {"option": "Porque la inflación solo afecta a quienes tienen deudas", "why": "La inflación afecta a todos los que usan dinero, especialmente a quienes tienen ingresos que no se reajustan."}
+  ],
+  "remember": "La inflación no te quita pesos: te quita lo que puedes comprar con ellos."
+},
+{
+  "id": "FINANCE_M_014",
+  "title": "Valor temporal del dinero",
+  "basics": "Un peso hoy vale más que un peso en el futuro. La razón principal es que el dinero que tienes hoy puede invertirse y generar intereses, de modo que crece con el tiempo. Además, la inflación hace que el dinero futuro compre menos, y siempre existe el riesgo de no recibirlo. Este principio se llama valor del dinero en el tiempo y es la base de casi todos los cálculos financieros.",
+  "steps": [
+    "Si recibes $1.000 hoy, puedes invertirlos, por ejemplo, al 5% anual.",
+    "En 5 años tendrías $1.000 × 1,05⁵ ≈ $1.276.",
+    "Por eso $1.000 hoy valen más que $1.000 en cinco años: es el valor del dinero en el tiempo."
+  ],
+  "distractors": [
+    {"option": "El principio de la oferta y la demanda", "why": "La oferta y la demanda explica cómo se forman los precios, no por qué el dinero presente vale más."},
+    {"option": "El principio de la diversificación", "why": "La diversificación trata de reducir el riesgo repartiendo inversiones, no del valor del dinero en el tiempo."},
+    {"option": "La ley de rendimientos decrecientes", "why": "Esa ley explica que agregar más de un recurso rinde cada vez menos en la producción; no se refiere al tiempo."}
+  ],
+  "remember": "Más vale un peso hoy que un peso mañana, porque hoy ya puede empezar a crecer."
+},
+{
+  "id": "FINANCE_M_015",
+  "title": "Promedio de costo",
+  "basics": "Nadie puede saber con certeza cuándo un activo está barato o caro. La estrategia de promedio de costo en dólares consiste en invertir la misma cantidad de dinero cada cierto tiempo (por ejemplo, cada mes), sin importar el precio. Cuando el precio está bajo compras más unidades, y cuando está alto compras menos. Así evitas el riesgo de invertir todo justo en el peor momento, y tu costo promedio se suaviza.",
+  "steps": [
+    "Inviertes $100.000 cada mes sin mirar el precio.",
+    "Mes 1, precio $10.000: compras 10 unidades; mes 2, precio $5.000: compras 20 unidades.",
+    "Total: $200.000 por 30 unidades, un costo promedio de unos $6.667 por unidad.",
+    "Eso es invertir una cantidad fija a intervalos regulares, sin importar el precio en cada momento."
+  ],
+  "distractors": [
+    {"option": "Invertir todo el dinero disponible de una sola vez en el punto más bajo del mercado", "why": "Requeriría adivinar el punto más bajo, algo imposible de saber; la estrategia hace justamente lo contrario."},
+    {"option": "Vender todas las inversiones cuando el mercado cae", "why": "Esta estrategia trata de cómo comprar, no de vender; y vender en pánico suele ser un error."},
+    {"option": "Invertir solo cuando se predice con certeza el futuro del mercado", "why": "Nadie puede predecir el mercado con certeza; la estrategia existe precisamente para no depender de eso."}
+  ],
+  "remember": "Mismo monto, cada mes, sin importar el precio: compras más cuando está barato."
+},
+{
+  "id": "FINANCE_M_016",
+  "title": "Impuesto progresivo",
+  "basics": "El impuesto a la renta es el que se paga sobre lo que una persona gana. Un sistema progresivo cobra un porcentaje mayor a medida que aumenta el ingreso, normalmente por tramos. Por ejemplo, una parte del ingreso podría estar exenta, el siguiente tramo pagar un 4%, el siguiente un 8%, y así sucesivamente. La idea es que quienes ganan más aporten una proporción mayor de sus ingresos.",
+  "steps": [
+    "En un sistema progresivo, los ingresos se dividen en tramos con tasas distintas.",
+    "Los tramos más altos tienen tasas más altas.",
+    "Por eso la tasa de impuesto aumenta a medida que aumenta el nivel de ingreso."
+  ],
+  "distractors": [
+    {"option": "Todos los contribuyentes pagan exactamente el mismo porcentaje de impuestos", "why": "Eso describe un impuesto proporcional o plano, no uno progresivo."},
+    {"option": "Solo las empresas pagan impuestos, nunca las personas", "why": "El impuesto a la renta progresivo se aplica precisamente a las personas según su ingreso."},
+    {"option": "La tasa de impuesto disminuye a medida que aumenta el ingreso", "why": "Eso sería un impuesto regresivo, lo opuesto al progresivo."}
+  ],
+  "remember": "Progresivo = la tasa progresa (sube) junto con el ingreso."
+},
+{
+  "id": "FINANCE_M_017",
+  "title": "Tipos de riesgo",
+  "basics": "Al invertir hay dos grandes tipos de riesgo. El riesgo diversificable (o específico) es el que afecta a una sola empresa o sector, como un mal producto o un escándalo; se puede reducir repartiendo el dinero entre muchas inversiones. El riesgo de mercado (o sistemático) afecta a casi toda la economía a la vez, como una recesión mundial o un alza general de las tasas de interés. Como golpea a todos los activos al mismo tiempo, no se puede eliminar diversificando.",
+  "steps": [
+    "Si una empresa tiene problemas propios, tener muchas otras en la cartera reduce el impacto: ese es el riesgo diversificable.",
+    "Si llega una crisis económica general, casi todas las inversiones caen juntas: ese es el riesgo de mercado.",
+    "Por eso el diversificable se reduce combinando activos y el de mercado no puede eliminarse diversificando."
+  ],
+  "distractors": [
+    {"option": "Ambos tipos de riesgo pueden eliminarse por completo diversificando", "why": "El riesgo de mercado afecta a todos los activos a la vez, así que no se elimina diversificando."},
+    {"option": "El riesgo de mercado solo afecta a una empresa específica", "why": "Eso describe el riesgo diversificable; el de mercado afecta a toda la economía."},
+    {"option": "No existe ninguna diferencia entre ambos conceptos", "why": "Se diferencian justamente en si pueden reducirse o no mediante la diversificación."}
+  ],
+  "remember": "Riesgo de una empresa: se diluye diversificando; riesgo de toda la economía: no."
+},
+{
+  "id": "FINANCE_H_001",
+  "title": "Ecuación de Fisher",
+  "basics": "La tasa de interés nominal es la que te informan, por ejemplo, en un depósito. La inflación hace que tu dinero pierda poder de compra, así que no todo lo que ganas en pesos es ganancia real. La tasa real mide cuánto aumenta de verdad lo que puedes comprar. El economista Irving Fisher propuso una aproximación sencilla: tasa real ≈ tasa nominal − inflación.",
+  "steps": [
+    "La tasa nominal es 8% y la inflación es 3%.",
+    "Según la aproximación de Fisher: 8% − 3% = 5%.",
+    "La fórmula exacta da (1,08 ÷ 1,03) − 1 ≈ 4,85%, muy cerca de 5%, así que la respuesta es 5%."
+  ],
+  "distractors": [
+    {"option": "11%", "why": "Suma la inflación en vez de restarla: 8% + 3%."},
+    {"option": "8%", "why": "Es la tasa nominal, que ignora el efecto de la inflación."},
+    {"option": "3%", "why": "Es la tasa de inflación, no la tasa de interés real."}
+  ],
+  "remember": "Real ≈ nominal − inflación."
+},
+{
+  "id": "FINANCE_H_002",
+  "title": "Frecuencia de capitalización",
+  "basics": "Capitalizar significa sumar los intereses ganados al capital para que, desde ese momento, también generen intereses. La fórmula A = P(1 + r/n)^(nt) calcula el monto final A, donde P es el capital, r la tasa anual, n las veces que se capitaliza al año y t los años. Si se capitaliza más seguido (n mayor), los intereses empiezan a generar nuevos intereses antes. Por eso, con la misma tasa nominal anual, capitalizar mensualmente da un poco más que capitalizar una vez al año.",
+  "steps": [
+    "Ejemplo: $1.000 al 12% anual durante un año.",
+    "Capitalización anual (n = 1): 1.000 × 1,12 = $1.120.",
+    "Capitalización mensual (n = 12): 1.000 × (1 + 0,12/12)¹² = 1.000 × 1,01¹² ≈ $1.126,83.",
+    "El monto final es mayor, porque los intereses se calculan y suman con más frecuencia."
+  ],
+  "distractors": [
+    {"option": "El monto final será menor que con capitalización anual", "why": "Es al revés: capitalizar más seguido hace que los intereses generen intereses antes, lo que aumenta el monto."},
+    {"option": "El monto final será exactamente igual en ambos casos", "why": "Con la misma tasa nominal, el ejemplo muestra $1.126,83 frente a $1.120, así que no es igual."},
+    {"option": "La fórmula no permite capitalización mensual", "why": "La fórmula incluye n justamente para eso: con n = 12 se calcula la capitalización mensual."}
+  ],
+  "remember": "Más capitalizaciones al año = más interés sobre interés = monto final mayor."
+},
+{
+  "id": "FINANCE_H_003",
+  "title": "Curva de rendimientos",
+  "basics": "Los gobiernos emiten bonos a distintos plazos, desde meses hasta 30 años, y cada plazo paga una tasa de interés llamada rendimiento. La curva de rendimientos es un gráfico que muestra esas tasas según el plazo. Normalmente tiene pendiente positiva: los bonos a largo plazo pagan más, porque inmovilizar dinero por más tiempo tiene más riesgo. Cuando se invierte, los bonos de corto plazo pagan más que los de largo plazo, lo que suele reflejar que el mercado espera una economía más débil y tasas más bajas en el futuro.",
+  "steps": [
+    "Una curva invertida indica que los inversionistas aceptan tasas más bajas a largo plazo.",
+    "Eso suele ocurrir cuando esperan que la economía se desacelere y que las tasas futuras bajen.",
+    "Históricamente, muchas recesiones fueron precedidas por curvas invertidas, por eso se la considera un posible indicador adelantado de recesión."
+  ],
+  "distractors": [
+    {"option": "Es una señal típica de fuerte expansión económica futura", "why": "Una fuerte expansión se asocia más bien con una curva normal o empinada, no invertida."},
+    {"option": "Indica que la inflación ha desaparecido por completo", "why": "La curva puede reflejar expectativas de menor inflación, pero no indica que esta haya desaparecido."},
+    {"option": "No tiene ninguna relación con el ciclo económico", "why": "Justamente se la sigue porque históricamente ha tenido relación con el ciclo económico."}
+  ],
+  "remember": "Curva invertida: el corto plazo paga más que el largo; históricamente, alerta de recesión."
+},
+{
+  "id": "FINANCE_H_004",
+  "title": "Duración de un bono",
+  "basics": "Un bono es un préstamo que paga intereses fijos (cupones) y devuelve el capital al vencimiento. Cuando las tasas de interés del mercado suben, el precio de los bonos existentes baja, y viceversa. La duración es un número, expresado en años, que estima cuánto cambia aproximadamente el precio de un bono cuando cambian las tasas. Por ejemplo, un bono con duración 5 bajaría cerca de un 5% si las tasas suben 1 punto porcentual.",
+  "steps": [
+    "Los precios de los bonos se mueven en sentido contrario a las tasas de interés.",
+    "La duración resume cuán fuerte es ese movimiento: a mayor duración, mayor cambio de precio.",
+    "Por eso la duración mide la sensibilidad aproximada del precio de un bono ante cambios en las tasas."
+  ],
+  "distractors": [
+    {"option": "El tiempo exacto hasta que el bono paga su primer cupón", "why": "Aunque se expresa en años, la duración no indica cuándo llega el primer cupón."},
+    {"option": "El riesgo de que el emisor del bono no pague su deuda", "why": "Ese es el riesgo de crédito o de incumplimiento, un concepto distinto."},
+    {"option": "El número total de inversionistas que poseen el bono", "why": "La duración no tiene relación con cuántas personas tienen el bono."}
+  ],
+  "remember": "Duración alta = el precio del bono se mueve mucho cuando cambian las tasas."
+},
+{
+  "id": "FINANCE_H_005",
+  "title": "Beta en el CAPM",
+  "basics": "El CAPM es un modelo que estima cuánto rendimiento debería exigirse a una acción según su riesgo. Ese riesgo se mide con el coeficiente beta, que compara cómo se mueve la acción frente al mercado en general. Una beta de 1 indica que la acción se mueve, en promedio, igual que el mercado; mayor que 1, que amplifica sus movimientos; y menor que 1, que los suaviza. Por ejemplo, con beta 1,5, si el mercado sube un 10%, la acción tiende a subir cerca de un 15%.",
+  "steps": [
+    "Beta compara los movimientos de una acción con los del mercado.",
+    "Si la acción sube y baja más que el mercado, su beta es mayor que 1; si se mueve menos, es menor que 1.",
+    "Por eso beta representa la volatilidad (sensibilidad) de la acción en relación con el mercado."
+  ],
+  "distractors": [
+    {"option": "El dividendo anual que paga la acción", "why": "El dividendo es el reparto de utilidades, no una medida de riesgo frente al mercado."},
+    {"option": "El precio mínimo histórico de la acción", "why": "Beta no es un precio, sino una medida de sensibilidad."},
+    {"option": "La cantidad de acciones en circulación de la empresa", "why": "Eso describe el tamaño de la emisión, no cómo se mueve la acción frente al mercado."}
+  ],
+  "remember": "Beta > 1: más movida que el mercado; beta < 1: más tranquila."
+},
+{
+  "id": "FINANCE_H_006",
+  "title": "Riesgo moral",
+  "basics": "El riesgo moral aparece cuando alguien está protegido de las consecuencias de sus actos y, por eso, se vuelve menos cuidadoso. En los seguros es muy común: una persona con seguro total para su auto podría estacionar en lugares inseguros o manejar con menos cuidado, porque la aseguradora paga los daños. Esto hace que los siniestros sean más probables de lo que serían sin seguro. Para reducirlo, las aseguradoras usan deducibles o copagos, de modo que el asegurado también asuma parte del costo.",
+  "steps": [
+    "Antes de asegurarse, la persona asume todo el costo de un accidente y se cuida.",
+    "Una vez asegurada, parte de ese costo pasa a la aseguradora.",
+    "Si por eso cambia su comportamiento y asume más riesgos, ocurre el riesgo moral."
+  ],
+  "distractors": [
+    {"option": "La tendencia de las personas a comprar más seguros de los que necesitan", "why": "Eso sería sobreaseguro; el riesgo moral es un cambio de conducta después de asegurarse."},
+    {"option": "La imposibilidad de calcular primas de seguro", "why": "Las primas sí se calculan; el riesgo moral es uno de los factores que las encarece."},
+    {"option": "El fraude directo cometido por las compañías aseguradoras", "why": "El riesgo moral se refiere al comportamiento del asegurado, no a fraudes de la aseguradora."}
+  ],
+  "remember": "Riesgo moral: «como estoy asegurado, me cuido menos»."
+},
+{
+  "id": "FINANCE_H_007",
+  "title": "Valor Presente Neto",
+  "basics": "Por el valor del dinero en el tiempo, un peso que recibirás en el futuro vale menos que un peso hoy. Para comparar, los flujos futuros se «traen» a valor de hoy dividiéndolos por (1 + tasa de descuento) elevado al número de años. El Valor Presente Neto (VPN) suma esos valores presentes y les resta la inversión inicial. Si el VPN es positivo, el proyecto devuelve más de lo que cuesta, considerando el tiempo y el rendimiento exigido.",
+  "steps": [
+    "Ejemplo: inviertes $100 hoy y recibirás $132 en un año, con una tasa de descuento del 10%.",
+    "Valor presente del flujo: 132 ÷ 1,10 = $120.",
+    "VPN = 120 − 100 = +$20: lo que se recibe vale más que la inversión inicial, así que el proyecto crea valor."
+  ],
+  "distractors": [
+    {"option": "Que el proyecto generará pérdidas seguras", "why": "Un VPN positivo indica lo contrario: se espera que el proyecto genere valor."},
+    {"option": "Que el proyecto no tiene ningún riesgo", "why": "El VPN se basa en flujos esperados; un VPN positivo no elimina la incertidumbre."},
+    {"option": "Que la tasa de descuento utilizada es incorrecta", "why": "El signo del VPN no dice nada sobre si la tasa elegida es correcta."}
+  ],
+  "remember": "VPN positivo = lo que entra, traído a hoy, supera lo que invertiste."
+},
+{
+  "id": "FINANCE_H_008",
+  "title": "Hiperinflación",
+  "basics": "La hiperinflación es una inflación extremadamente alta y descontrolada, en que los precios pueden subir más de un 50% al mes. Suele comenzar cuando un gobierno gasta mucho más de lo que recauda (déficit fiscal) y, en lugar de pedir prestado o subir impuestos, imprime dinero para cubrir la diferencia. Al haber muchísimo más dinero persiguiendo la misma cantidad de bienes, cada billete vale menos y los precios se disparan. Ejemplos históricos son Alemania en 1923, Zimbabue a fines de los 2000 y Venezuela en la década de 2010.",
+  "steps": [
+    "El gobierno tiene un déficit fiscal y decide financiarlo emitiendo dinero.",
+    "La cantidad de dinero crece mucho más rápido que la producción de bienes.",
+    "La moneda pierde valor aceleradamente, por eso la causa típica es la impresión masiva y descontrolada de dinero."
+  ],
+  "distractors": [
+    {"option": "Una política monetaria extremadamente restrictiva con tasas de interés muy altas", "why": "Una política restrictiva se usa para frenar la inflación, no para causarla."},
+    {"option": "Un superávit comercial sostenido durante décadas", "why": "Exportar más de lo que se importa no genera por sí mismo una hiperinflación."},
+    {"option": "La reducción generalizada del gasto público", "why": "Reducir el gasto disminuye el déficit, lo que más bien ayuda a controlar la inflación."}
+  ],
+  "remember": "Imprimir dinero sin control para pagar el déficit es la receta clásica de la hiperinflación."
+},
+{
+  "id": "FINANCE_H_009",
+  "title": "Apalancamiento financiero",
+  "basics": "Apalancarse es invertir usando dinero prestado además del propio, para controlar una inversión más grande. Las ganancias o pérdidas se producen sobre el total invertido, pero la deuda hay que devolverla igual. Por eso, medido sobre tu capital propio, el resultado se amplifica en ambas direcciones. Es como una palanca: un pequeño movimiento del activo se convierte en un gran movimiento de tu dinero.",
+  "steps": [
+    "Pones $1.000 propios y pides $1.000 prestados: inviertes $2.000.",
+    "Si el activo sube 10%: $2.200 − $1.000 de deuda = $1.200, una ganancia de 20% sobre tu capital.",
+    "Si baja 10%: $1.800 − $1.000 = $800, una pérdida de 20% sobre tu capital (sin contar intereses).",
+    "La exposición total supera tu capital propio, por eso se amplifican tanto ganancias como pérdidas."
+  ],
+  "distractors": [
+    {"option": "Porque elimina por completo el riesgo de la inversión", "why": "El apalancamiento aumenta el riesgo, no lo elimina."},
+    {"option": "Porque los préstamos nunca generan intereses", "why": "Los préstamos sí cobran intereses, lo que reduce aún más el resultado del apalancamiento."},
+    {"option": "Porque el apalancamiento solo se aplica a inversiones sin riesgo", "why": "Se puede usar en inversiones riesgosas, y es justamente ahí donde las pérdidas se amplifican."}
+  ],
+  "remember": "Con deuda, una subida de 10% puede ser +20% para ti, y una caída de 10%, −20%."
+},
+{
+  "id": "FINANCE_H_010",
+  "title": "Mercado eficiente",
+  "basics": "La hipótesis del mercado eficiente dice que los precios de los activos ya reflejan la información disponible, por lo que es muy difícil ganarle al mercado de forma constante. Tiene tres versiones. La forma débil dice que los precios reflejan toda la información de precios pasados. La forma semifuerte agrega toda la información pública (noticias, informes de resultados), y la forma fuerte incluye incluso la información privada o confidencial.",
+  "steps": [
+    "La pregunta se refiere a la forma semifuerte.",
+    "Esta forma sostiene que los precios ya incorporan toda la información pública disponible.",
+    "Si eso es cierto, analizar noticias o estados financieros no permite superar al mercado de forma consistente."
+  ],
+  "distractors": [
+    {"option": "Que los precios de los activos nunca cambian", "why": "Los precios cambian constantemente al llegar información nueva; eso es compatible con la hipótesis."},
+    {"option": "Que solo los inversionistas institucionales pueden obtener ganancias", "why": "La hipótesis no dice quién gana; dice que es difícil superar al mercado de forma consistente."},
+    {"option": "Que la información privada siempre está reflejada en los precios", "why": "Eso corresponde a la forma fuerte, no a la semifuerte."}
+  ],
+  "remember": "Débil: precios pasados; semifuerte: toda la información pública; fuerte: también la privada."
+},
+{
+  "id": "FINANCE_H_011",
+  "title": "Bonos y tasas",
+  "basics": "Un bono de tasa fija paga siempre el mismo cupón, por ejemplo $50 al año por un bono de $1.000 (un 5%). Si después las tasas de interés del mercado suben al 6%, los bonos nuevos pagarán $60 al año por el mismo monto. Nadie querrá pagar $1.000 por el bono antiguo que paga solo $50, así que su precio en el mercado debe bajar hasta que su rendimiento sea competitivo. Por eso, precios de bonos y tasas de interés se mueven en sentidos opuestos.",
+  "steps": [
+    "El bono antiguo paga un cupón fijo de 5% y los nuevos pagan 6%.",
+    "Para un comprador, el bono antiguo es menos atractivo a su precio original.",
+    "Su precio cae por debajo de $1.000 hasta que, con el precio rebajado, su rendimiento se iguala al de los bonos nuevos."
+  ],
+  "distractors": [
+    {"option": "Porque el emisor del bono deja de pagar los cupones", "why": "El emisor sigue pagando los mismos cupones; lo que cambia es que hay alternativas mejores."},
+    {"option": "Porque la inflación siempre sube al mismo tiempo que las tasas", "why": "No siempre ocurre así, y la caída del precio se explica por la competencia de los bonos nuevos."},
+    {"option": "Porque los bonos con tasa fija aumentan automáticamente su cupón", "why": "Un bono de tasa fija mantiene su cupón; justamente por eso pierde atractivo."}
+  ],
+  "remember": "Tasas arriba, precios de bonos abajo, como un balancín."
+},
+{
+  "id": "FINANCE_H_012",
+  "title": "Utilidad marginal decreciente",
+  "basics": "La utilidad es la satisfacción o el beneficio que una persona obtiene de algo. La utilidad marginal es la satisfacción extra que da una unidad adicional. Que sea decreciente significa que cada unidad adicional satisface un poco menos que la anterior: el primer vaso de agua con sed se disfruta muchísimo, el quinto casi nada. Con el dinero pasa lo mismo: $100.000 extra cambian mucho la vida de alguien sin recursos, pero apenas se notan para un millonario.",
+  "steps": [
+    "La persona recibe la misma cantidad adicional de dinero en distintos niveles de riqueza.",
+    "Cuando tiene poco, ese dinero cubre necesidades importantes y aporta mucha satisfacción.",
+    "Cuando ya es rica, aporta cada vez menos satisfacción adicional: eso explica la utilidad marginal decreciente."
+  ],
+  "distractors": [
+    {"option": "Cada unidad adicional de dinero genera cada vez más satisfacción a medida que una persona es más rica", "why": "Describe una utilidad marginal creciente, lo contrario del concepto."},
+    {"option": "El dinero siempre pierde valor con el tiempo debido a la inflación", "why": "Eso trata de la inflación, no de la satisfacción que da cada unidad adicional de dinero."},
+    {"option": "Las personas pobres valoran menos el dinero que las personas ricas", "why": "Es al revés: para quien tiene poco, cada peso adicional vale más."}
+  ],
+  "remember": "El primer vaso de agua vale más que el décimo; el primer millón, más que el centésimo."
+},
+{
+  "id": "FINANCE_H_013",
+  "title": "Riesgo de secuencia",
+  "basics": "Durante la jubilación, muchas personas viven de retirar dinero periódicamente de sus ahorros invertidos. El riesgo de secuencia de retornos dice que no solo importa cuánto rinden las inversiones en promedio, sino en qué orden llegan los buenos y malos años. Si las pérdidas ocurren justo al principio, se retira dinero de una cartera que ya cayó, lo que obliga a vender más a precios bajos. Ese capital ya no está para recuperarse cuando el mercado vuelva a subir, y los ahorros se agotan antes.",
+  "steps": [
+    "Una persona se jubila con $100.000.000 y retira $5.000.000 al año.",
+    "Si el primer año la cartera cae 30%, queda en $70.000.000, y tras el retiro, en $65.000.000.",
+    "Aunque luego vengan años buenos, la base es mucho menor, así que los rendimientos negativos al inicio afectan desproporcionadamente la duración de los ahorros."
+  ],
+  "distractors": [
+    {"option": "El riesgo de que la inflación promedio sea mayor a lo esperado durante toda la vida", "why": "Eso es el riesgo de inflación, que no depende del orden de los rendimientos."},
+    {"option": "El riesgo de elegir mal el banco donde se guardan los ahorros", "why": "Eso sería un riesgo de contraparte o de institución, no de secuencia de retornos."},
+    {"option": "El riesgo de que las tasas de interés bajen a cero", "why": "Es un riesgo de tasas de interés, distinto al orden en que llegan las ganancias y pérdidas."}
+  ],
+  "remember": "Al jubilarse, las caídas tempranas duelen más que las tardías."
+},
+{
+  "id": "FINANCE_H_014",
+  "title": "PIB nominal y real",
+  "basics": "El PIB mide el valor de todo lo que produce un país en un período. Pero el PIB puede subir por dos razones: porque se produce más o simplemente porque los precios subieron. El PIB nominal usa los precios de cada año (precios corrientes), así que incluye el efecto de la inflación. El PIB real usa precios de un año base fijo (precios constantes), y así muestra solo el cambio en la cantidad producida.",
+  "steps": [
+    "Un país produce 100 panes a $1.000 en 2023: PIB = $100.000.",
+    "En 2024 produce los mismos 100 panes, pero a $1.100: el PIB nominal sube a $110.000 (+10%).",
+    "A precios de 2023, el PIB real sigue en $100.000: no hubo crecimiento real.",
+    "Por eso el nominal usa precios corrientes y el real se ajusta para eliminar la inflación."
+  ],
+  "distractors": [
+    {"option": "El PIB nominal se mide en una moneda extranjera y el real en moneda local", "why": "Ambos pueden medirse en la misma moneda; la diferencia está en los precios usados."},
+    {"option": "No existe ninguna diferencia entre ambos conceptos", "why": "Solo coinciden en el año base; en los demás, la inflación los hace distintos."},
+    {"option": "El PIB real siempre es mayor que el PIB nominal", "why": "Con precios en alza, después del año base el PIB real suele ser menor que el nominal."}
+  ],
+  "remember": "PIB nominal: precios de hoy; PIB real: precios fijos, sin el «inflado» de la inflación."
+},
+{
+  "id": "FINANCE_H_015",
+  "title": "Correlación y carteras",
+  "basics": "La correlación mide si dos inversiones tienden a subir y bajar juntas. Una correlación alta significa que se mueven igual; baja, que se mueven con independencia; y negativa, que cuando una sube la otra tiende a bajar. Piensa en un vendedor de paraguas y uno de protector solar: con lluvia gana el primero, con sol el segundo. Si tienes una parte de cada negocio, tus ingresos totales varían mucho menos que si tuvieras solo uno.",
+  "steps": [
+    "Cada activo por separado es riesgoso, porque su valor sube y baja.",
+    "Si su correlación es baja o negativa, cuando uno tiene un mal período el otro tiende a comportarse distinto.",
+    "Esas variaciones se compensan en parte, suavizando la variabilidad conjunta de la cartera."
+  ],
+  "distractors": [
+    {"option": "Porque sus rendimientos tienden a moverse de forma similar al mismo tiempo, amplificando las ganancias", "why": "Eso describe una correlación alta, que no reduce el riesgo, sino que lo mantiene o lo aumenta."},
+    {"option": "Porque la correlación nunca afecta el riesgo de una cartera", "why": "La correlación es justamente uno de los factores clave del riesgo de una cartera."},
+    {"option": "Porque elimina por completo cualquier posibilidad de pérdida en la cartera", "why": "Reduce la variabilidad, pero no garantiza que nunca haya pérdidas."}
+  ],
+  "remember": "Paraguas y protector solar: juntos, compensan los días de lluvia y de sol."
+},
+{
+  "id": "FINANCE_H_016",
+  "title": "Política monetaria",
+  "basics": "Los bancos centrales, como el Banco Central de Chile, tienen como tarea principal mantener la inflación bajo control. Su herramienta más importante es la tasa de interés de referencia (en Chile, la Tasa de Política Monetaria), que influye en las tasas que cobran los bancos. Cuando esa tasa sube, los créditos se encarecen y ahorrar se vuelve más atractivo, así que las personas y empresas gastan e invierten menos. Con menos demanda, las empresas tienen menos espacio para subir precios y la inflación tiende a bajar.",
+  "steps": [
+    "El banco central sube la tasa de referencia.",
+    "Los créditos se vuelven más caros, por lo que baja el consumo y la inversión.",
+    "Al caer la demanda agregada, se reducen las presiones sobre los precios y la inflación tiende a moderarse."
+  ],
+  "distractors": [
+    {"option": "Porque tasas más altas incentivan directamente a las empresas a reducir sus precios de forma obligatoria", "why": "Las tasas no obligan a nadie a bajar precios; actúan de forma indirecta, reduciendo la demanda."},
+    {"option": "Porque las tasas de interés no tienen relación con la inflación", "why": "Están muy relacionadas: son la principal herramienta de los bancos centrales para controlar la inflación."},
+    {"option": "Porque subir las tasas aumenta automáticamente la oferta de bienes en la economía", "why": "Las tasas altas actúan sobre la demanda, no aumentan automáticamente la producción; incluso pueden frenar la inversión."}
+  ],
+  "remember": "Tasas arriba → crédito caro → menos gasto → menos inflación."
+}
+]

@@ -1,0 +1,802 @@
+[
+{
+  "id": "BIOLOGY_E_001",
+  "title": "La célula",
+  "basics": "Todos los seres vivos, desde una bacteria hasta un elefante, están formados por células. Una célula es la unidad más pequeña que puede considerarse viva: se alimenta, crece, responde a su entorno y se reproduce por sí misma. Algunos organismos son una sola célula, como las bacterias, y otros, como nosotros, tienen billones de ellas. Si las comparamos con una casa, las células serían los ladrillos con que está construido el cuerpo.",
+  "steps": [
+    "La pregunta busca la unidad básica de la vida, es decir, lo más pequeño que está vivo.",
+    "Un átomo no está vivo, y los tejidos y órganos están hechos de muchas células.",
+    "La unidad más pequeña que cumple todas las funciones vitales es la célula."
+  ],
+  "distractors": [
+    {"option": "El átomo", "why": "El átomo es la unidad básica de la materia, pero por sí solo no está vivo ni se alimenta ni se reproduce."},
+    {"option": "El tejido", "why": "Un tejido es un grupo de muchas células parecidas que trabajan juntas, así que es un nivel superior a la célula."},
+    {"option": "El órgano", "why": "Un órgano está formado por varios tejidos, por lo que es un nivel todavía más complejo."}
+  ],
+  "remember": "Átomo → célula (primera con vida) → tejido → órgano."
+},
+{
+  "id": "BIOLOGY_E_002",
+  "title": "El corazón",
+  "basics": "El corazón es un músculo del tamaño de un puño que funciona como una bomba. Al contraerse empuja la sangre por los vasos sanguíneos, llevando oxígeno y nutrientes a todo el cuerpo. En reposo late entre 60 y 100 veces por minuto en un adulto, sin que tengamos que pensarlo. Cuando corremos, late más rápido porque los músculos necesitan más oxígeno.",
+  "steps": [
+    "La pregunta busca el órgano que impulsa la sangre por todo el cuerpo.",
+    "Ese trabajo de bomba lo hace el corazón al contraerse en cada latido.",
+    "Por lo tanto, la respuesta es el corazón."
+  ],
+  "distractors": [
+    {"option": "El hígado", "why": "El hígado procesa nutrientes y elimina toxinas de la sangre, pero no la bombea."},
+    {"option": "El riñón", "why": "El riñón filtra la sangre para formar la orina, pero no la impulsa."},
+    {"option": "El pulmón", "why": "El pulmón permite que la sangre reciba oxígeno y libere dióxido de carbono, pero no la bombea."}
+  ],
+  "remember": "Corazón = bomba; pulmones = aire; riñones = filtro."
+},
+{
+  "id": "BIOLOGY_E_003",
+  "title": "Los pulmones",
+  "basics": "Los pulmones son los órganos donde ocurre el intercambio de gases: el aire que respiramos entrega oxígeno a la sangre y la sangre suelta dióxido de carbono para expulsarlo. Están dentro del tórax, protegidos por las costillas. El ser humano tiene dos pulmones, uno a cada lado del corazón. El izquierdo es un poco más pequeño, porque deja espacio para el corazón.",
+  "steps": [
+    "La pregunta pide cuántos pulmones tiene normalmente una persona.",
+    "Tenemos un pulmón derecho y uno izquierdo dentro de la caja torácica.",
+    "Por lo tanto, la respuesta es dos."
+  ],
+  "distractors": [
+    {"option": "Uno", "why": "Una persona puede vivir con un solo pulmón tras una cirugía, pero lo normal es tener dos."},
+    {"option": "Tres", "why": "No tenemos tres pulmones; quizás se confunde con los tres lóbulos del pulmón derecho."},
+    {"option": "Cuatro", "why": "El ser humano no tiene cuatro pulmones; cuatro son las cavidades del corazón."}
+  ],
+  "remember": "Dos pulmones, uno a cada lado del corazón."
+},
+{
+  "id": "BIOLOGY_E_004",
+  "title": "El oxígeno",
+  "basics": "Nuestras células necesitan energía para funcionar, y la obtienen quemando de forma controlada el azúcar de los alimentos. Para esa combustión, llamada respiración celular, se necesita oxígeno, un gas que forma cerca del 21 % del aire. Al respirar, los pulmones toman el oxígeno, la sangre lo lleva a cada célula y allí se usa para liberar energía. Como desecho se produce dióxido de carbono, que expulsamos al exhalar.",
+  "steps": [
+    "La pregunta pide el gas que respiramos para que las células obtengan energía.",
+    "La respiración celular usa oxígeno para liberar la energía de la glucosa.",
+    "Por lo tanto, la respuesta es oxígeno."
+  ],
+  "distractors": [
+    {"option": "Dióxido de carbono", "why": "El dióxido de carbono es el desecho de la respiración celular, que expulsamos al exhalar."},
+    {"option": "Nitrógeno", "why": "El nitrógeno es el gas más abundante del aire (cerca del 78 %), pero lo inhalamos y exhalamos sin usarlo."},
+    {"option": "Hidrógeno", "why": "El hidrógeno casi no está en el aire como gas y no lo respiramos para obtener energía."}
+  ],
+  "remember": "Inhalamos oxígeno para obtener energía; exhalamos dióxido de carbono."
+},
+{
+  "id": "BIOLOGY_E_005",
+  "title": "La fotosíntesis",
+  "basics": "Las plantas no comen como los animales: fabrican su propio alimento. Lo hacen mediante la fotosíntesis, un proceso en que usan la energía de la luz solar para transformar agua y dióxido de carbono en glucosa, un azúcar que les sirve de alimento. Ocurre en las hojas, dentro de los cloroplastos, gracias a un pigmento verde llamado clorofila. Como producto, las plantas liberan oxígeno, el mismo que nosotros respiramos.",
+  "steps": [
+    "La pregunta busca el proceso con que las plantas producen su alimento usando la luz solar.",
+    "Ese proceso, que convierte luz, agua y dióxido de carbono en glucosa, es la fotosíntesis.",
+    "La respuesta correcta es fotosíntesis."
+  ],
+  "distractors": [
+    {"option": "Respiración", "why": "La respiración libera la energía de la glucosa ya fabricada; no produce alimento a partir de la luz."},
+    {"option": "Digestión", "why": "La digestión es el proceso con que los animales descomponen los alimentos que comen."},
+    {"option": "Fermentación", "why": "La fermentación obtiene energía de azúcares sin oxígeno, como hacen las levaduras al hacer pan, sin usar luz."}
+  ],
+  "remember": "Foto = luz, síntesis = fabricar: fabricar alimento con luz."
+},
+{
+  "id": "BIOLOGY_E_006",
+  "title": "La piel",
+  "basics": "Un órgano es una parte del cuerpo formada por distintos tejidos que cumple funciones específicas. La piel es un órgano, aunque a veces no lo pensemos así: cubre todo el cuerpo y nos protege de microbios, golpes y rayos del sol, además de ayudar a regular la temperatura con el sudor. En un adulto mide cerca de 2 metros cuadrados y pesa varios kilos. Por eso se la considera el órgano más grande del cuerpo humano.",
+  "steps": [
+    "La pregunta pide el órgano más grande del cuerpo humano.",
+    "La piel es un órgano y cubre toda la superficie del cuerpo, unos 2 metros cuadrados.",
+    "Ningún órgano interno la supera en tamaño, así que la respuesta es la piel."
+  ],
+  "distractors": [
+    {"option": "El hígado", "why": "El hígado es el órgano interno más grande, pero la piel lo supera en tamaño."},
+    {"option": "El cerebro", "why": "El cerebro pesa alrededor de 1,4 kg, bastante menos que la piel."},
+    {"option": "El intestino", "why": "El intestino es muy largo, pero en tamaño total la piel es mayor."}
+  ],
+  "remember": "La piel es el órgano más grande; el hígado, el interno más grande."
+},
+{
+  "id": "BIOLOGY_E_007",
+  "title": "Los mamíferos",
+  "basics": "Los animales se agrupan según sus características comunes. Los mamíferos son animales que alimentan a sus crías con leche producida por glándulas mamarias, respiran aire con pulmones y mantienen constante su temperatura corporal. La mayoría vive en tierra, como el perro o el ser humano, pero algunos viven en el agua. La ballena parece un pez, pero respira aire por un orificio en la cabeza y amamanta a sus crías, por lo que es un mamífero.",
+  "steps": [
+    "La pregunta pide qué tipo de animal es la ballena.",
+    "La ballena respira aire con pulmones y amamanta a sus crías.",
+    "Esas son características de los mamíferos, así que la respuesta es mamífero."
+  ],
+  "distractors": [
+    {"option": "Pez", "why": "Los peces respiran bajo el agua con branquias y no amamantan; la ballena solo se les parece en la forma."},
+    {"option": "Reptil", "why": "Los reptiles, como las serpientes, tienen escamas y no producen leche para sus crías."},
+    {"option": "Anfibio", "why": "Los anfibios, como las ranas, pasan por una etapa larvaria en el agua y no amamantan."}
+  ],
+  "remember": "Si amamanta y respira con pulmones, es mamífero, aunque nade."
+},
+{
+  "id": "BIOLOGY_E_008",
+  "title": "El esqueleto humano",
+  "basics": "El esqueleto es el conjunto de huesos que sostiene el cuerpo, protege órganos como el cerebro y el corazón, y permite movernos junto con los músculos. Los bebés nacen con unos 270 a 300 huesos, muchos de ellos todavía blandos o separados. Al crecer, varios se fusionan; por ejemplo, los huesos del cráneo se unen. Por eso un adulto tiene aproximadamente 206 huesos.",
+  "steps": [
+    "La pregunta pide cuántos huesos tiene aproximadamente un adulto.",
+    "Los bebés tienen más huesos, pero muchos se fusionan durante el crecimiento.",
+    "Al final queda un esqueleto adulto de unos 206 huesos, que es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "150", "why": "150 es una cifra demasiado baja para el esqueleto adulto."},
+    {"option": "300", "why": "Alrededor de 300 es la cantidad aproximada de un recién nacido, antes de que varios huesos se fusionen."},
+    {"option": "120", "why": "120 es muy poco; solo las manos y los pies ya suman más de 100 huesos."}
+  ],
+  "remember": "Bebé ≈ 300 huesos; adulto = 206."
+},
+{
+  "id": "BIOLOGY_E_009",
+  "title": "Partes de la planta",
+  "basics": "Una planta tiene partes con funciones distintas, como un equipo de trabajo. La raíz crece bajo tierra, sujeta la planta y absorbe agua y sales minerales del suelo mediante pelos muy finos llamados pelos radicales. El tallo transporta esa agua hacia arriba, las hojas fabrican alimento con la fotosíntesis y las flores sirven para la reproducción. Por eso regamos la tierra donde están las raíces y no las hojas.",
+  "steps": [
+    "La pregunta pide qué parte de la planta absorbe el agua del suelo.",
+    "La parte que está bajo tierra en contacto con el agua es la raíz.",
+    "Por lo tanto, la respuesta es la raíz."
+  ],
+  "distractors": [
+    {"option": "La hoja", "why": "La hoja realiza la fotosíntesis y pierde agua por transpiración, pero no la absorbe del suelo."},
+    {"option": "El tallo", "why": "El tallo transporta hacia arriba el agua que ya absorbió la raíz."},
+    {"option": "La flor", "why": "La flor es el órgano reproductor de la planta y produce las semillas."}
+  ],
+  "remember": "Raíz absorbe, tallo transporta, hoja fabrica, flor reproduce."
+},
+{
+  "id": "BIOLOGY_E_010",
+  "title": "Los riñones",
+  "basics": "Al funcionar, nuestras células producen desechos que pasan a la sangre, y si se acumulan pueden hacer daño. Los riñones son dos órganos con forma de poroto ubicados en la parte baja de la espalda que filtran la sangre para retirar esos desechos y el exceso de agua y sales. Con todo eso forman la orina, que baja hasta la vejiga y luego se elimina. Cada día filtran unos 180 litros de sangre y producen alrededor de un litro y medio de orina.",
+  "steps": [
+    "La pregunta busca los órganos que filtran la sangre y producen la orina.",
+    "Ese trabajo de filtro lo realizan los riñones.",
+    "Por lo tanto, la respuesta es los riñones."
+  ],
+  "distractors": [
+    {"option": "El hígado", "why": "El hígado transforma toxinas y produce bilis para la digestión, pero no forma la orina."},
+    {"option": "El estómago", "why": "El estómago digiere los alimentos con ácido y enzimas; no filtra la sangre."},
+    {"option": "El páncreas", "why": "El páncreas produce enzimas digestivas y hormonas como la insulina, no la orina."}
+  ],
+  "remember": "Riñones = filtro de la sangre = orina."
+},
+{
+  "id": "BIOLOGY_E_011",
+  "title": "El ADN",
+  "basics": "Cada ser vivo lleva dentro de sus células unas instrucciones que indican cómo construirlo y hacerlo funcionar, como un libro de recetas. Esas instrucciones están escritas en una molécula llamada ADN, sigla de ácido desoxirribonucleico. El ADN tiene forma de doble hélice, como una escalera torcida, y sus fragmentos con instrucciones concretas se llaman genes. Los padres pasan una copia de su ADN a sus hijos, por eso nos parecemos a ellos.",
+  "steps": [
+    "La pregunta pide la molécula que contiene la información genética.",
+    "La información hereditaria está guardada en el ADN, organizada en genes.",
+    "La respuesta correcta es ADN."
+  ],
+  "distractors": [
+    {"option": "ATP", "why": "El ATP es la molécula que las células usan como moneda de energía, no guarda información genética."},
+    {"option": "Glucosa", "why": "La glucosa es un azúcar que sirve de combustible para obtener energía."},
+    {"option": "Colágeno", "why": "El colágeno es una proteína que da resistencia a la piel, los tendones y los huesos."}
+  ],
+  "remember": "ADN = recetario de la vida; ATP = batería de la célula."
+},
+{
+  "id": "BIOLOGY_E_012",
+  "title": "Las abejas",
+  "basics": "Las abejas son insectos que viven en colonias organizadas dentro de colmenas, con una reina, obreras y zánganos. Las obreras visitan flores para recoger néctar, un líquido dulce, y en la colmena lo transforman en miel al agregarle enzimas y evaporar parte del agua. La miel les sirve de reserva de alimento para épocas sin flores. Además, al pasar de flor en flor transportan polen, ayudando a las plantas a reproducirse.",
+  "steps": [
+    "La pregunta pide qué insecto es conocido por producir miel.",
+    "Las abejas transforman el néctar de las flores en miel dentro de la colmena.",
+    "Por lo tanto, la respuesta es la abeja."
+  ],
+  "distractors": [
+    {"option": "La hormiga", "why": "Las hormigas también viven en colonias, pero no son conocidas por producir miel."},
+    {"option": "La mariposa", "why": "La mariposa se alimenta del néctar de las flores, pero no lo convierte en miel."},
+    {"option": "El escarabajo", "why": "Los escarabajos son insectos con alas duras que no fabrican miel."}
+  ],
+  "remember": "Néctar + abeja = miel."
+},
+{
+  "id": "BIOLOGY_E_013",
+  "title": "Los glóbulos rojos",
+  "basics": "La sangre no es solo un líquido rojo: contiene distintos tipos de células con tareas diferentes. Los glóbulos rojos, también llamados eritrocitos, son los más abundantes y tienen hemoglobina, una proteína con hierro que se une al oxígeno. Así recogen oxígeno en los pulmones y lo reparten a todo el cuerpo, y la hemoglobina es lo que da el color rojo a la sangre. Los glóbulos blancos, en cambio, defienden al cuerpo de infecciones.",
+  "steps": [
+    "La pregunta pide la función principal de los glóbulos rojos.",
+    "Los glóbulos rojos contienen hemoglobina, que se une al oxígeno.",
+    "Por eso su función principal es transportar oxígeno."
+  ],
+  "distractors": [
+    {"option": "Combatir infecciones", "why": "Combatir infecciones es tarea de los glóbulos blancos, parte del sistema inmune."},
+    {"option": "Digerir alimentos", "why": "La digestión la realizan el estómago, el intestino y sus enzimas, no las células de la sangre."},
+    {"option": "Producir hormonas", "why": "Las hormonas las producen glándulas como la tiroides o el páncreas."}
+  ],
+  "remember": "Glóbulos rojos llevan oxígeno; glóbulos blancos defienden."
+},
+{
+  "id": "BIOLOGY_E_014",
+  "title": "La metamorfosis",
+  "basics": "Algunos animales cambian tanto al crecer que de jóvenes no se parecen en nada a los adultos. Ese cambio profundo de forma se llama metamorfosis. La mariposa pasa por cuatro etapas: huevo, larva (la oruga), pupa (la crisálida) y adulto con alas. Las ranas también hacen metamorfosis: nacen como renacuajos que viven en el agua y luego desarrollan patas y pulmones.",
+  "steps": [
+    "La pregunta busca el proceso que transforma una oruga en mariposa.",
+    "La oruga se encierra en una crisálida y sale convertida en adulto, cambiando por completo su forma.",
+    "Ese cambio por etapas se llama metamorfosis, que es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "Fotosíntesis", "why": "La fotosíntesis es el proceso con que las plantas fabrican alimento usando la luz."},
+    {"option": "Fermentación", "why": "La fermentación es una forma de obtener energía sin oxígeno, como hacen las levaduras."},
+    {"option": "Mitosis", "why": "La mitosis es la división de una célula en dos, no la transformación de un animal completo."}
+  ],
+  "remember": "Huevo → oruga → crisálida → mariposa: metamorfosis."
+},
+{
+  "id": "BIOLOGY_E_015",
+  "title": "Los reptiles",
+  "basics": "Los reptiles son animales vertebrados con la piel cubierta de escamas secas, que respiran con pulmones y en su mayoría ponen huevos con cáscara. Son de sangre fría, es decir, su temperatura depende del ambiente, por eso suelen tomar sol para calentarse. Ejemplos de reptiles son las serpientes, las lagartijas, las tortugas y los cocodrilos. No amamantan a sus crías ni tienen plumas o pelo.",
+  "steps": [
+    "La pregunta pide cuál de los animales es un reptil.",
+    "La serpiente tiene escamas, es de sangre fría y no amamanta a sus crías.",
+    "Esas son características de los reptiles, así que la respuesta es la serpiente."
+  ],
+  "distractors": [
+    {"option": "El delfín", "why": "El delfín es un mamífero marino: respira aire y amamanta a sus crías."},
+    {"option": "La rana", "why": "La rana es un anfibio, con piel húmeda y sin escamas, que nace como renacuajo en el agua."},
+    {"option": "El águila", "why": "El águila es un ave, con plumas y pico."}
+  ],
+  "remember": "Escamas secas y sangre fría = reptil."
+},
+{
+  "id": "BIOLOGY_E_016",
+  "title": "El cerebro",
+  "basics": "El sistema nervioso es la red que controla y coordina todo lo que hace el cuerpo, y su centro principal es el cerebro, protegido dentro del cráneo. El cerebro recibe información de los sentidos, la interpreta y envía órdenes a los músculos a través de los nervios. También es donde se producen el pensamiento, la memoria, el lenguaje y las emociones. Aunque solemos decir que amamos con el corazón, en realidad las emociones nacen en el cerebro.",
+  "steps": [
+    "La pregunta busca la parte del cuerpo que controla el pensamiento y las emociones.",
+    "Esas funciones se producen en el cerebro, centro del sistema nervioso.",
+    "Por lo tanto, la respuesta es el cerebro."
+  ],
+  "distractors": [
+    {"option": "El corazón", "why": "El corazón bombea sangre; la idea de que siente es solo una expresión popular."},
+    {"option": "El hígado", "why": "El hígado procesa nutrientes y toxinas, no controla el pensamiento."},
+    {"option": "Los pulmones", "why": "Los pulmones se encargan de la respiración, no de las emociones."}
+  ],
+  "remember": "Pensar y sentir ocurren en el cerebro."
+},
+{
+  "id": "BIOLOGY_E_017",
+  "title": "El reino Fungi",
+  "basics": "Los biólogos clasifican a los seres vivos en grandes grupos llamados reinos. Los hongos, como los champiñones, el moho del pan y las levaduras, forman su propio reino, llamado Fungi. No son plantas porque no hacen fotosíntesis: se alimentan absorbiendo nutrientes de materia orgánica, muchas veces en descomposición. Tampoco son animales, porque sus células tienen pared celular de quitina y no se desplazan.",
+  "steps": [
+    "La pregunta pide el reino biológico de los hongos.",
+    "Los hongos no son ni plantas ni animales y tienen un reino propio.",
+    "Ese reino se llama Fungi, que es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "Reino Animal", "why": "Los animales ingieren su alimento y sus células no tienen pared celular, a diferencia de los hongos."},
+    {"option": "Reino Plantae", "why": "Las plantas hacen fotosíntesis, y los hongos no pueden hacerla."},
+    {"option": "Reino Monera", "why": "Monera era el antiguo reino de las bacterias, organismos sin núcleo, muy distintos de los hongos."}
+  ],
+  "remember": "Hongos = reino Fungi: ni plantas ni animales."
+},
+{
+  "id": "BIOLOGY_M_001",
+  "title": "Las mitocondrias",
+  "basics": "Dentro de la célula hay pequeñas estructuras llamadas orgánulos, cada una con una función, como los órganos dentro del cuerpo. Las mitocondrias son los orgánulos que producen energía: toman glucosa y oxígeno y, mediante la respiración celular, fabrican ATP, la molécula que la célula usa como combustible. Por eso se las llama las «centrales energéticas» de la célula. Las células de los músculos tienen muchísimas mitocondrias porque gastan mucha energía.",
+  "steps": [
+    "La pregunta pide la función principal de las mitocondrias.",
+    "En las mitocondrias ocurre la respiración celular, que fabrica ATP.",
+    "Por lo tanto, su función es producir energía (ATP)."
+  ],
+  "distractors": [
+    {"option": "Almacenar agua", "why": "Almacenar agua y otras sustancias es función de las vacuolas, muy grandes en las células vegetales."},
+    {"option": "Sintetizar proteínas", "why": "Las proteínas se fabrican en los ribosomas."},
+    {"option": "Controlar la división celular", "why": "La división celular la dirige el núcleo, que contiene el ADN con las instrucciones."}
+  ],
+  "remember": "Mitocondria = central de energía = ATP."
+},
+{
+  "id": "BIOLOGY_M_002",
+  "title": "Selección natural",
+  "basics": "La evolución es el cambio de las especies a lo largo de muchas generaciones. Charles Darwin, naturalista inglés, observó durante su viaje en el barco Beagle, por ejemplo en las islas Galápagos, que los individuos de una especie varían entre sí. Propuso que los que tienen rasgos más útiles para su ambiente sobreviven y se reproducen más, transmitiendo esos rasgos: a eso llamó selección natural. Publicó su teoría en 1859 en el libro El origen de las especies.",
+  "steps": [
+    "La pregunta pide quién propuso la teoría de la evolución por selección natural.",
+    "Esa teoría la publicó Charles Darwin en 1859 en El origen de las especies.",
+    "La respuesta correcta es Charles Darwin."
+  ],
+  "distractors": [
+    {"option": "Gregor Mendel", "why": "Mendel descubrió las leyes de la herencia con guisantes y es el padre de la genética."},
+    {"option": "Louis Pasteur", "why": "Pasteur estudió los microbios, creó la pasteurización y desarrolló vacunas como la de la rabia."},
+    {"option": "Carl Linneo", "why": "Linneo creó el sistema para clasificar y nombrar a los seres vivos con dos palabras en latín."}
+  ],
+  "remember": "Darwin + Galápagos = selección natural (1859)."
+},
+{
+  "id": "BIOLOGY_M_003",
+  "title": "Los cromosomas",
+  "basics": "Dentro del núcleo de la célula, el ADN está empaquetado en estructuras llamadas cromosomas, como si fueran tomos de una enciclopedia. Las células del cuerpo humano tienen 46 cromosomas, organizados en 23 pares: un cromosoma de cada par viene de la madre y el otro del padre. De esos pares, 22 son iguales en hombres y mujeres y uno es el par de cromosomas sexuales (XX o XY). Las células sexuales, óvulos y espermatozoides, tienen solo la mitad: 23.",
+  "steps": [
+    "La pregunta pide cuántos cromosomas tiene normalmente una célula humana.",
+    "Las células del cuerpo tienen 23 pares de cromosomas.",
+    "23 pares por 2 dan 46, que es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "23", "why": "23 es el número de pares, y también los cromosomas de un óvulo o un espermatozoide, no de una célula común."},
+    {"option": "44", "why": "44 son solo los cromosomas no sexuales (22 pares); faltan los dos cromosomas sexuales."},
+    {"option": "48", "why": "48 cromosomas tienen otras especies, como el chimpancé, pero no el ser humano."}
+  ],
+  "remember": "46 cromosomas = 23 de mamá + 23 de papá."
+},
+{
+  "id": "BIOLOGY_M_004",
+  "title": "Procariotas y eucariotas",
+  "basics": "Las células se dividen en dos grandes tipos según cómo guardan su ADN. Las células eucariotas tienen un núcleo verdadero, rodeado por una membrana, que protege el ADN; así son las células de animales, plantas y hongos. Las células procariotas no tienen ese núcleo: su ADN flota en el citoplasma, en una zona llamada nucleoide. Las bacterias son el ejemplo típico de procariotas, y la palabra viene del griego «pro» (antes) y «karyon» (núcleo).",
+  "steps": [
+    "La pregunta busca el tipo de célula que no tiene núcleo rodeado de membrana.",
+    "Las células eucariotas, incluidas las animales y vegetales, sí tienen núcleo.",
+    "Las que carecen de él son las procariotas, como las bacterias."
+  ],
+  "distractors": [
+    {"option": "La célula eucariota", "why": "La célula eucariota se define justamente por tener un núcleo rodeado de membrana."},
+    {"option": "La célula animal", "why": "La célula animal es eucariota, así que tiene núcleo con membrana."},
+    {"option": "La célula vegetal", "why": "La célula vegetal también es eucariota y tiene un núcleo bien definido."}
+  ],
+  "remember": "Procariota = sin núcleo (bacterias); eucariota = núcleo verdadero."
+},
+{
+  "id": "BIOLOGY_M_005",
+  "title": "La mitosis",
+  "basics": "Las células se reproducen dividiéndose en dos. La mitosis es la división en que una célula copia su ADN y luego se separa en dos células hijas idénticas a ella, con el mismo número de cromosomas. Gracias a la mitosis crecemos y reparamos tejidos: por ejemplo, cuando te haces una herida, las células de la piel se dividen por mitosis para cerrarla. Existe otra división, la meiosis, que produce células sexuales con la mitad de cromosomas.",
+  "steps": [
+    "La pregunta busca la división celular que produce células idénticas para crecer y reparar tejidos.",
+    "La mitosis genera dos células hijas idénticas a la original.",
+    "Por lo tanto, la respuesta es mitosis."
+  ],
+  "distractors": [
+    {"option": "Meiosis", "why": "La meiosis produce células sexuales distintas entre sí y con la mitad de cromosomas, no copias idénticas."},
+    {"option": "Fecundación", "why": "La fecundación es la unión de un óvulo y un espermatozoide, no una división celular."},
+    {"option": "Fermentación", "why": "La fermentación es una forma de obtener energía sin oxígeno, no un tipo de división."}
+  ],
+  "remember": "Mitosis = copias idénticas; meiosis = células sexuales con la mitad."
+},
+{
+  "id": "BIOLOGY_M_006",
+  "title": "El páncreas e insulina",
+  "basics": "Las hormonas son mensajeros químicos que viajan por la sangre y dan órdenes a distintas partes del cuerpo. La insulina es una hormona que ayuda a que el azúcar de la sangre, la glucosa, entre en las células, bajando así su nivel en la sangre. La produce el páncreas, un órgano ubicado detrás del estómago, en grupos de células llamados islotes de Langerhans. Cuando el páncreas no produce suficiente insulina o el cuerpo no responde bien a ella, aparece la diabetes.",
+  "steps": [
+    "La pregunta pide qué órgano produce la insulina.",
+    "La insulina se fabrica en los islotes de Langerhans del páncreas.",
+    "Por lo tanto, la respuesta es el páncreas."
+  ],
+  "distractors": [
+    {"option": "El hígado", "why": "El hígado responde a la insulina guardando glucosa como glucógeno, pero no la produce."},
+    {"option": "El riñón", "why": "El riñón filtra la sangre y forma la orina, no produce insulina."},
+    {"option": "El bazo", "why": "El bazo filtra la sangre, elimina glóbulos rojos viejos y participa en la defensa inmune."}
+  ],
+  "remember": "Páncreas → insulina → baja el azúcar en sangre."
+},
+{
+  "id": "BIOLOGY_M_007",
+  "title": "Mendel y la herencia",
+  "basics": "La genética es la ciencia que estudia cómo se heredan los rasgos de padres a hijos. Su fundador fue Gregor Mendel, un monje del siglo XIX que cruzó miles de plantas de guisantes (arvejas) y anotó cómo se transmitían rasgos como el color o la forma de la semilla. Descubrió que los rasgos se heredan en unidades que hoy llamamos genes, y que algunas versiones dominan sobre otras. Publicó sus resultados en 1866, pero recién fueron valorados a comienzos del siglo XX.",
+  "steps": [
+    "La pregunta pide el padre de la genética, conocido por sus experimentos con guisantes.",
+    "Gregor Mendel cruzó plantas de guisantes y descubrió las leyes de la herencia.",
+    "La respuesta correcta es Gregor Mendel."
+  ],
+  "distractors": [
+    {"option": "Charles Darwin", "why": "Darwin propuso la evolución por selección natural, pero no descubrió las leyes de la herencia."},
+    {"option": "James Watson", "why": "Watson describió en 1953, junto a Crick, la estructura de doble hélice del ADN."},
+    {"option": "Rosalind Franklin", "why": "Franklin obtuvo imágenes de rayos X clave para conocer la estructura del ADN, en el siglo XX."}
+  ],
+  "remember": "Mendel + guisantes = padre de la genética."
+},
+{
+  "id": "BIOLOGY_M_008",
+  "title": "Respiración celular",
+  "basics": "La palabra respiración tiene dos sentidos: respirar con los pulmones y la respiración celular, que ocurre dentro de cada célula. La respiración celular es el proceso en que la célula descompone glucosa usando oxígeno para liberar la energía guardada en ella, almacenándola en moléculas de ATP. Ocurre principalmente en las mitocondrias. Como desechos produce dióxido de carbono y agua, y por eso exhalamos dióxido de carbono.",
+  "steps": [
+    "La pregunta busca el proceso que descompone glucosa con oxígeno para obtener energía.",
+    "Ese proceso ocurre en las mitocondrias y produce ATP, dióxido de carbono y agua.",
+    "Se llama respiración celular, que es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "Fotosíntesis", "why": "La fotosíntesis hace lo contrario: fabrica glucosa a partir de luz, agua y dióxido de carbono."},
+    {"option": "Fermentación", "why": "La fermentación también obtiene energía de la glucosa, pero sin oxígeno y produciendo mucho menos ATP."},
+    {"option": "Glucogénesis", "why": "La glucogénesis se refiere a formar glucógeno para almacenar glucosa, no a descomponerla para obtener energía."}
+  ],
+  "remember": "Glucosa + oxígeno → energía (ATP) + CO2 + agua."
+},
+{
+  "id": "BIOLOGY_M_009",
+  "title": "El mutualismo",
+  "basics": "En la naturaleza, las especies se relacionan entre sí de distintas formas, y los biólogos clasifican esas relaciones según quién gana o pierde. El mutualismo es la relación en que ambas especies salen beneficiadas. Un ejemplo es el de las abejas y las flores: la abeja obtiene néctar para alimentarse y, a cambio, transporta el polen que la flor necesita para reproducirse. Otro ejemplo son las bacterias de nuestro intestino, que reciben alimento y nos ayudan a digerir.",
+  "steps": [
+    "La pregunta busca la relación en que dos especies se benefician mutuamente.",
+    "Cuando ambas ganan, la relación se llama mutualismo.",
+    "La respuesta correcta es mutualismo."
+  ],
+  "distractors": [
+    {"option": "Parasitismo", "why": "En el parasitismo una especie se beneficia y la otra sale perjudicada, como una pulga en un perro."},
+    {"option": "Comensalismo", "why": "En el comensalismo una especie se beneficia y la otra no gana ni pierde."},
+    {"option": "Depredación", "why": "En la depredación un animal caza y se come a otro, como el león a la cebra."}
+  ],
+  "remember": "Mutualismo = mutuo beneficio: los dos ganan."
+},
+{
+  "id": "BIOLOGY_M_010",
+  "title": "Membrana plasmática",
+  "basics": "Toda célula está rodeada por una envoltura muy delgada llamada membrana plasmática, que separa su interior del exterior. Está formada principalmente por una doble capa de lípidos con proteínas incrustadas. Funciona como la puerta con guardia de una fiesta: deja pasar lo que la célula necesita, como nutrientes, y saca los desechos, pero bloquea otras sustancias. Por eso se dice que tiene permeabilidad selectiva.",
+  "steps": [
+    "La pregunta busca la estructura que controla qué entra y sale de la célula.",
+    "La membrana plasmática rodea la célula y regula el paso de sustancias de forma selectiva.",
+    "La respuesta correcta es la membrana plasmática."
+  ],
+  "distractors": [
+    {"option": "El núcleo", "why": "El núcleo guarda el ADN y dirige la actividad celular, pero no controla el paso de sustancias en el borde de la célula."},
+    {"option": "El citoplasma", "why": "El citoplasma es el medio gelatinoso del interior de la célula donde están los orgánulos."},
+    {"option": "El ribosoma", "why": "El ribosoma es la estructura que fabrica proteínas."}
+  ],
+  "remember": "Membrana plasmática = portero de la célula."
+},
+{
+  "id": "BIOLOGY_M_011",
+  "title": "Heterótrofos y autótrofos",
+  "basics": "Todos los seres vivos necesitan alimento, pero lo consiguen de dos maneras. Los autótrofos («que se alimentan por sí mismos») fabrican su propio alimento, como las plantas con la fotosíntesis. Los heterótrofos («que se alimentan de otros») no pueden fabricarlo y deben obtenerlo comiendo otros seres vivos o sus restos. Los animales, los hongos y nosotros somos heterótrofos: por ejemplo, comemos plantas o animales.",
+  "steps": [
+    "La pregunta pide el significado de heterótrofo.",
+    "«Hetero» significa otro y «trofo» alimentación: se alimenta de otros.",
+    "Por lo tanto, un heterótrofo obtiene su alimento de otros organismos."
+  ],
+  "distractors": [
+    {"option": "Que produce su propio alimento", "why": "Eso describe a un organismo autótrofo, como una planta."},
+    {"option": "Que no necesita oxígeno", "why": "Eso describe a un organismo anaerobio, que es una característica distinta."},
+    {"option": "Que se reproduce solo asexualmente", "why": "La forma de reproducirse no tiene relación con cómo se obtiene el alimento."}
+  ],
+  "remember": "Auto = por sí mismo; hetero = de otros."
+},
+{
+  "id": "BIOLOGY_M_012",
+  "title": "Los ribosomas",
+  "basics": "Las proteínas son moléculas que hacen gran parte del trabajo en el cuerpo: forman músculos, actúan como enzimas, transportan sustancias y mucho más. Las instrucciones para fabricarlas están en el ADN, que se copia en un mensaje llamado ARN mensajero. Los ribosomas son pequeñas estructuras de la célula que leen ese mensaje y van uniendo aminoácidos en el orden indicado, como una máquina que arma un collar cuenta por cuenta. El resultado es una proteína.",
+  "steps": [
+    "La pregunta busca la estructura responsable de fabricar proteínas.",
+    "Los ribosomas leen el ARN mensajero y unen aminoácidos para formar proteínas.",
+    "La respuesta correcta es los ribosomas."
+  ],
+  "distractors": [
+    {"option": "Las mitocondrias", "why": "Las mitocondrias producen energía en forma de ATP."},
+    {"option": "El aparato de Golgi", "why": "El aparato de Golgi modifica, empaqueta y distribuye proteínas ya fabricadas."},
+    {"option": "Los lisosomas", "why": "Los lisosomas digieren sustancias y desechos dentro de la célula."}
+  ],
+  "remember": "Ribosoma = fábrica de proteínas."
+},
+{
+  "id": "BIOLOGY_M_013",
+  "title": "Tipos de gemelos",
+  "basics": "Un embarazo de dos bebés puede producirse de dos maneras. Si dos óvulos distintos son fecundados por dos espermatozoides distintos, nacen gemelos dicigóticos o mellizos, que se parecen como cualquier par de hermanos. Si un solo óvulo fecundado, llamado cigoto, se divide en dos embriones, nacen gemelos monocigóticos o idénticos. Como vienen del mismo cigoto, tienen prácticamente el mismo ADN y son siempre del mismo sexo.",
+  "steps": [
+    "La pregunta describe un solo óvulo fecundado que se divide en dos embriones.",
+    "«Mono» significa uno y «cigoto» es el óvulo fecundado: un solo cigoto.",
+    "Por lo tanto, se trata de gemelos monocigóticos (idénticos)."
+  ],
+  "distractors": [
+    {"option": "Gemelos dicigóticos", "why": "Los dicigóticos vienen de dos óvulos fecundados por separado, no de uno que se divide."},
+    {"option": "Mellizos fraternos", "why": "Los mellizos fraternos son lo mismo que los dicigóticos: dos óvulos distintos."},
+    {"option": "Gemelos heterocigóticos", "why": "No es un tipo de gemelos; heterocigoto significa tener dos versiones distintas de un gen."}
+  ],
+  "remember": "Mono = un cigoto = idénticos; di = dos cigotos = mellizos."
+},
+{
+  "id": "BIOLOGY_M_014",
+  "title": "Niveles ecológicos",
+  "basics": "La ecología estudia a los seres vivos y su ambiente, organizándolos en niveles de menor a mayor. Un individuo es un solo ser vivo, como un pudú. Una población es el conjunto de individuos de la misma especie que viven en un área, por ejemplo todos los pudúes de un bosque. Una comunidad reúne a todas las poblaciones de distintas especies de ese lugar, y el ecosistema suma además el ambiente físico, como el suelo, el agua y el clima.",
+  "steps": [
+    "La pregunta busca el nivel que agrupa organismos de una misma especie en un área.",
+    "Cuando se trata de una sola especie en un lugar, el nivel es la población.",
+    "La respuesta correcta es población."
+  ],
+  "distractors": [
+    {"option": "Comunidad", "why": "Una comunidad incluye varias especies distintas que conviven en un lugar, no una sola."},
+    {"option": "Ecosistema", "why": "Un ecosistema es la comunidad más el ambiente físico, como el suelo y el clima."},
+    {"option": "Bioma", "why": "Un bioma es una gran región del planeta con clima y vegetación parecidos, como el desierto o la tundra."}
+  ],
+  "remember": "Población = una especie; comunidad = muchas especies; ecosistema = comunidad + ambiente."
+},
+{
+  "id": "BIOLOGY_M_015",
+  "title": "Las enzimas",
+  "basics": "En las células ocurren miles de reacciones químicas, y muchas serían demasiado lentas para mantenernos vivos si ocurrieran solas. Las enzimas son moléculas, casi siempre proteínas, que actúan como catalizadores: aceleran las reacciones sin gastarse en ellas. Cada enzima trabaja sobre una sustancia específica, como una llave que encaja en su cerradura. Por ejemplo, la amilasa de la saliva empieza a descomponer el almidón del pan mientras masticas.",
+  "steps": [
+    "La pregunta pide la función principal de las enzimas en el metabolismo.",
+    "Las enzimas son catalizadores biológicos: hacen que las reacciones ocurran mucho más rápido.",
+    "Por lo tanto, su función es acelerar las reacciones químicas."
+  ],
+  "distractors": [
+    {"option": "Almacenar energía", "why": "La energía se almacena en moléculas como el ATP, el glucógeno o las grasas, no en las enzimas."},
+    {"option": "Transportar oxígeno", "why": "El oxígeno lo transporta la hemoglobina de los glóbulos rojos, que no actúa como enzima."},
+    {"option": "Formar el ADN directamente", "why": "Algunas enzimas ayudan a copiar el ADN, pero como catalizadoras, no formando parte de él; esa no es su función general."}
+  ],
+  "remember": "Enzima = acelerador de reacciones que no se gasta."
+},
+{
+  "id": "BIOLOGY_M_016",
+  "title": "Resistencia a antibióticos",
+  "basics": "Los antibióticos son medicamentos que matan bacterias o frenan su crecimiento. En una población de bacterias, algunas pueden tener por azar mutaciones que las hacen resistentes a un antibiótico. Cuando se usa ese antibiótico, mueren las sensibles y sobreviven las resistentes, que se multiplican y dejan descendencia resistente. Ese proceso es selección natural en acción, y por eso es importante tomar los antibióticos solo cuando son necesarios y completar el tratamiento.",
+  "steps": [
+    "La pregunta busca el proceso evolutivo que explica la resistencia de bacterias a antibióticos.",
+    "El antibiótico elimina a las bacterias sensibles y las resistentes sobreviven y se reproducen.",
+    "Que sobrevivan y se multipliquen las mejor adaptadas es la selección natural."
+  ],
+  "distractors": [
+    {"option": "La fotosíntesis", "why": "La fotosíntesis es la fabricación de alimento con luz, sin relación con la resistencia bacteriana."},
+    {"option": "La mitosis", "why": "La mitosis es una división celular de células eucariotas y no explica por qué aumentan las resistentes."},
+    {"option": "La ósmosis", "why": "La ósmosis es el paso de agua a través de una membrana, no un proceso evolutivo."}
+  ],
+  "remember": "El antibiótico selecciona a las resistentes: selección natural."
+},
+{
+  "id": "BIOLOGY_M_017",
+  "title": "Los tendones",
+  "basics": "Para movernos, los músculos tiran de los huesos, y para eso necesitan estar unidos a ellos. Los tendones son cordones de tejido fibroso, muy resistentes, que conectan los músculos con los huesos. Cuando un músculo se contrae, tira del tendón y este mueve el hueso. Un ejemplo famoso es el tendón de Aquiles, que une el músculo de la pantorrilla con el talón.",
+  "steps": [
+    "La pregunta pide el tejido que conecta los músculos con los huesos.",
+    "Esa unión la hacen los tendones, que transmiten la fuerza del músculo al hueso.",
+    "La respuesta correcta es el tendón."
+  ],
+  "distractors": [
+    {"option": "El ligamento", "why": "El ligamento une un hueso con otro hueso en las articulaciones, como en la rodilla."},
+    {"option": "El cartílago", "why": "El cartílago es un tejido liso y flexible que cubre los extremos de los huesos y forma la nariz y las orejas."},
+    {"option": "La fascia", "why": "La fascia es una capa de tejido que envuelve los músculos y órganos, pero no los une a los huesos."}
+  ],
+  "remember": "Tendón: músculo con hueso; ligamento: hueso con hueso."
+},
+{
+  "id": "BIOLOGY_H_001",
+  "title": "Replicación del ADN",
+  "basics": "Antes de que una célula se divida, debe copiar todo su ADN, proceso llamado replicación. El ADN es una doble hélice cuyas dos cadenas están unidas por puentes de hidrógeno, como una cremallera cerrada. La helicasa es la enzima que abre esa cremallera, rompiendo los puentes de hidrógeno y separando las dos cadenas. Luego, otras enzimas usan cada cadena separada como molde para construir una cadena nueva.",
+  "steps": [
+    "La pregunta busca la enzima que desenrolla la doble hélice durante la replicación.",
+    "Separar las dos cadenas requiere romper los puentes de hidrógeno que las unen.",
+    "Esa tarea la hace la helicasa, que es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "ADN polimerasa", "why": "La ADN polimerasa agrega nucleótidos para construir la nueva cadena, pero no separa la doble hélice."},
+    {"option": "Ligasa", "why": "La ligasa une fragmentos de ADN entre sí, como los fragmentos de Okazaki."},
+    {"option": "Primasa", "why": "La primasa fabrica un pequeño cebador de ARN para que la ADN polimerasa pueda comenzar."}
+  ],
+  "remember": "Helicasa abre la cremallera; polimerasa construye; ligasa pega."
+},
+{
+  "id": "BIOLOGY_H_002",
+  "title": "La traducción",
+  "basics": "Para fabricar una proteína, la célula sigue dos pasos. Primero, en la transcripción, copia un gen del ADN en una molécula de ARN mensajero. Luego, en la traducción, los ribosomas leen el ARN mensajero de tres en tres letras (cada trío se llama codón) y unen el aminoácido que corresponde a cada codón. Se llama traducción porque convierte el «idioma» de los nucleótidos en el «idioma» de los aminoácidos, que forman la proteína.",
+  "steps": [
+    "La pregunta busca el proceso que convierte el ARN mensajero en una cadena de aminoácidos.",
+    "La copia de ADN a ARN es la transcripción; el paso siguiente ocurre en los ribosomas.",
+    "Leer el ARN y armar la cadena de aminoácidos es la traducción."
+  ],
+  "distractors": [
+    {"option": "Transcripción", "why": "La transcripción copia el ADN en ARN mensajero, el paso anterior a fabricar la proteína."},
+    {"option": "Replicación", "why": "La replicación es la copia completa del ADN antes de la división celular."},
+    {"option": "Transducción", "why": "La transducción es la transmisión de señales en la célula o el paso de genes entre bacterias mediante virus."}
+  ],
+  "remember": "ADN → (transcripción) → ARN → (traducción) → proteína."
+},
+{
+  "id": "BIOLOGY_H_003",
+  "title": "Mutación frameshift",
+  "basics": "El ARN mensajero se lee en grupos de tres bases llamados codones, como si leyéramos una frase de palabras de tres letras: «EL SOL ERA MAS ROJO». Si se agrega o se quita una letra, todas las palabras siguientes se desordenan: «ELS OLE RAM ASR OJO». Eso es una mutación por desplazamiento del marco de lectura, o frameshift, causada por insertar o eliminar bases en un número que no es múltiplo de tres. Suele producir proteínas completamente alteradas.",
+  "steps": [
+    "La pregunta describe una mutación que inserta o elimina bases en número no múltiplo de tres.",
+    "Como la lectura avanza de tres en tres, eso corre todos los codones siguientes.",
+    "Ese corrimiento se llama desplazamiento del marco de lectura (frameshift)."
+  ],
+  "distractors": [
+    {"option": "Mutación puntual silenciosa", "why": "Una mutación silenciosa cambia una sola base sin alterar el aminoácido, así que no desplaza la lectura."},
+    {"option": "Mutación sin sentido", "why": "Una mutación sin sentido cambia una base y crea un codón de término prematuro, sin desplazar el marco."},
+    {"option": "Translocación cromosómica", "why": "Una translocación mueve un trozo grande de un cromosoma a otro, una alteración a escala cromosómica."}
+  ],
+  "remember": "Sumar o quitar letras (no de a tres) corre toda la frase: frameshift."
+},
+{
+  "id": "BIOLOGY_H_004",
+  "title": "La pared celular",
+  "basics": "Las células animales y vegetales comparten muchas estructuras, como el núcleo, las mitocondrias y el retículo endoplasmático. Pero las células vegetales tienen además una pared celular, una capa rígida hecha principalmente de celulosa que rodea la membrana plasmática. La pared da forma y firmeza a la planta, por eso un tallo puede mantenerse erguido. Las células animales no tienen pared, lo que les permite cambiar de forma (los hongos y las bacterias sí tienen pared, pero de otros materiales).",
+  "steps": [
+    "La pregunta pide una estructura presente en células vegetales y ausente en las animales.",
+    "Mitocondrias, núcleo y retículo endoplasmático están en ambos tipos de células.",
+    "Solo la pared celular de celulosa es exclusiva de la célula vegetal frente a la animal."
+  ],
+  "distractors": [
+    {"option": "La mitocondria", "why": "Las mitocondrias están en las células animales y vegetales, porque ambas necesitan producir energía."},
+    {"option": "El núcleo", "why": "Ambas son células eucariotas, así que las dos tienen núcleo."},
+    {"option": "El retículo endoplasmático", "why": "El retículo endoplasmático está presente tanto en células animales como vegetales."}
+  ],
+  "remember": "Vegetal = pared de celulosa (más cloroplastos); animal = sin pared."
+},
+{
+  "id": "BIOLOGY_H_005",
+  "title": "La doble hélice",
+  "basics": "Durante años se supo que el ADN guardaba la información genética, pero no se conocía su forma. En 1953, James Watson y Francis Crick propusieron el modelo de doble hélice: dos cadenas enrolladas una sobre otra, como una escalera de caracol, unidas por pares de bases. Para lograrlo usaron imágenes de difracción de rayos X obtenidas por Rosalind Franklin, cuyo aporte fue clave. Watson, Crick y Maurice Wilkins recibieron el Premio Nobel en 1962.",
+  "steps": [
+    "La pregunta pide quiénes describieron el modelo de doble hélice del ADN en 1953.",
+    "Ese modelo fue publicado por James Watson y Francis Crick.",
+    "La respuesta correcta es Watson y Crick."
+  ],
+  "distractors": [
+    {"option": "Mendel y Darwin", "why": "Mendel y Darwin trabajaron en el siglo XIX, en herencia y evolución, mucho antes de conocerse el ADN."},
+    {"option": "Pasteur y Koch", "why": "Pasteur y Koch fueron pioneros de la microbiología y de la teoría de que los gérmenes causan enfermedades."},
+    {"option": "Franklin y Sanger", "why": "Franklin aportó las imágenes de rayos X y Sanger desarrolló métodos de secuenciación, pero ninguno propuso el modelo."}
+  ],
+  "remember": "1953: Watson y Crick, con los rayos X de Franklin."
+},
+{
+  "id": "BIOLOGY_H_006",
+  "title": "Resiliencia ecológica",
+  "basics": "Los ecosistemas sufren perturbaciones, como incendios, inundaciones, sequías o la tala de árboles. La resiliencia ecológica es la capacidad de un ecosistema para absorber ese daño y recuperarse, volviendo a funcionar como antes. Por ejemplo, un bosque resiliente puede regenerarse años después de un incendio, porque sus semillas y especies vuelven a crecer. En general, los ecosistemas con mucha biodiversidad suelen ser más resilientes.",
+  "steps": [
+    "La pregunta pide el término para la capacidad de un ecosistema de recuperarse tras una perturbación.",
+    "Recuperarse después de un daño es lo que define la resiliencia.",
+    "Aplicada a ecosistemas, se llama resiliencia ecológica."
+  ],
+  "distractors": [
+    {"option": "Biodiversidad", "why": "La biodiversidad es la variedad de seres vivos de un lugar; ayuda a la resiliencia, pero no es lo mismo."},
+    {"option": "Sucesión primaria", "why": "La sucesión primaria es la colonización de un lugar sin vida previa, como roca volcánica nueva."},
+    {"option": "Homeostasis", "why": "La homeostasis es la capacidad de un organismo de mantener estable su medio interno, como la temperatura corporal."}
+  ],
+  "remember": "Resiliencia = caer y volver a levantarse, aplicada al ecosistema."
+},
+{
+  "id": "BIOLOGY_H_007",
+  "title": "Evolución convergente",
+  "basics": "A veces, especies que no son parientes cercanos terminan pareciéndose porque viven en ambientes parecidos que les exigen lo mismo. Ese fenómeno se llama evolución convergente: la selección natural favorece soluciones similares por caminos independientes. Por ejemplo, tiburones (peces) y delfines (mamíferos) tienen forma hidrodinámica y aletas porque ambos nadan rápido en el mar. Del mismo modo, las alas aparecieron por separado en aves, murciélagos e insectos.",
+  "steps": [
+    "La pregunta describe especies no emparentadas que desarrollan rasgos similares por ambientes parecidos.",
+    "Cuando linajes distintos llegan a soluciones parecidas, sus caminos convergen.",
+    "Ese fenómeno se llama evolución convergente."
+  ],
+  "distractors": [
+    {"option": "Evolución divergente", "why": "La divergente es lo contrario: especies con un ancestro común se vuelven distintas, como los pinzones de Darwin."},
+    {"option": "Coevolución", "why": "La coevolución ocurre cuando dos especies que interactúan evolucionan influyéndose mutuamente, como flores y polinizadores."},
+    {"option": "Deriva genética", "why": "La deriva genética son cambios al azar en los genes de una población, no adaptaciones similares a un ambiente."}
+  ],
+  "remember": "Convergente = caminos distintos que llegan a lo mismo (delfín y tiburón)."
+},
+{
+  "id": "BIOLOGY_H_008",
+  "title": "Los lisosomas",
+  "basics": "Las células también necesitan digerir: descomponer moléculas grandes, reciclar partes viejas y destruir bacterias que capturan. Para eso tienen lisosomas, pequeñas bolsas rodeadas de membrana llenas de enzimas hidrolíticas, que rompen moléculas usando agua. Su interior es ácido, el ambiente ideal para esas enzimas. Se podría decir que son el «estómago» y el centro de reciclaje de la célula.",
+  "steps": [
+    "La pregunta busca el orgánulo de la digestión intracelular con enzimas hidrolíticas.",
+    "Los lisosomas contienen enzimas digestivas que degradan macromoléculas y desechos.",
+    "La respuesta correcta es el lisosoma."
+  ],
+  "distractors": [
+    {"option": "El peroxisoma", "why": "El peroxisoma degrada ácidos grasos y elimina el peróxido de hidrógeno, pero no es el orgánulo digestivo principal."},
+    {"option": "El aparato de Golgi", "why": "El aparato de Golgi modifica y empaqueta proteínas, y de hecho forma los lisosomas, pero no digiere."},
+    {"option": "La vacuola", "why": "La vacuola almacena agua y sustancias; en plantas puede degradar algunas, pero el orgánulo digestivo típico es el lisosoma."}
+  ],
+  "remember": "Lisosoma = lisis (romper) = estómago de la célula."
+},
+{
+  "id": "BIOLOGY_H_009",
+  "title": "La deriva genética",
+  "basics": "Los alelos son las distintas versiones de un gen, por ejemplo la versión para ojos claros o para ojos oscuros. La deriva genética es el cambio al azar en la frecuencia de esos alelos de una generación a otra, sin que importe si son útiles o no. Es como sacar bolitas de colores de una bolsa: con pocas bolitas, por pura suerte un color puede desaparecer. Por eso la deriva tiene mucho más efecto en poblaciones pequeñas, donde el azar pesa más.",
+  "steps": [
+    "La pregunta describe cambios aleatorios en las frecuencias alélicas, sobre todo en poblaciones pequeñas.",
+    "Que sean aleatorios descarta la selección natural, que favorece a los más adaptados.",
+    "El proceso guiado por el azar es la deriva genética."
+  ],
+  "distractors": [
+    {"option": "Selección natural", "why": "La selección natural no es al azar: favorece a los individuos mejor adaptados a su ambiente."},
+    {"option": "Flujo génico", "why": "El flujo génico es el intercambio de genes entre poblaciones por migración de individuos."},
+    {"option": "Mutación dirigida", "why": "No es un proceso evolutivo reconocido: las mutaciones ocurren al azar, no dirigidas hacia una meta."}
+  ],
+  "remember": "Deriva = azar; pesa más cuanto más pequeña es la población."
+},
+{
+  "id": "BIOLOGY_H_010",
+  "title": "Herencia ligada al X",
+  "basics": "En los seres humanos, el sexo biológico depende de los cromosomas sexuales: las mujeres suelen tener dos cromosomas X (XX) y los hombres un X y un Y (XY). Algunos genes están en el cromosoma X, y si una versión recesiva de esos genes causa un rasgo, una mujer necesita dos copias para mostrarlo, porque la otra X puede compensarla. Un hombre, al tener un solo X, lo expresa con una sola copia. Por eso rasgos como el daltonismo o la hemofilia son más comunes en varones.",
+  "steps": [
+    "La pregunta habla de un rasgo cuyo gen está en el cromosoma X y que es más frecuente en varones.",
+    "Los varones tienen un solo X, así que una sola copia recesiva basta para expresar el rasgo.",
+    "Ese patrón se llama herencia ligada al cromosoma X."
+  ],
+  "distractors": [
+    {"option": "Herencia autosómica dominante", "why": "La herencia autosómica depende de cromosomas no sexuales y afecta por igual a hombres y mujeres."},
+    {"option": "Herencia mitocondrial", "why": "La herencia mitocondrial pasa de la madre a todos sus hijos, sin depender del cromosoma X."},
+    {"option": "Herencia poligénica", "why": "La herencia poligénica depende de muchos genes a la vez, como la estatura o el color de piel."}
+  ],
+  "remember": "Un solo X en varones: daltonismo y hemofilia son más comunes en ellos."
+},
+{
+  "id": "BIOLOGY_H_011",
+  "title": "Retículo endoplasmático",
+  "basics": "El retículo endoplasmático es una red de membranas en forma de sacos y tubos dentro de la célula. Tiene dos partes: el retículo rugoso, que se ve rugoso al microscopio porque tiene ribosomas pegados en su superficie, y el retículo liso, que no los tiene. En el rugoso, los ribosomas fabrican proteínas que entran al retículo para plegarse y modificarse antes de ir al aparato de Golgi. El liso, en cambio, fabrica lípidos y almacena calcio, entre otras funciones.",
+  "steps": [
+    "La pregunta pide la función principal del retículo endoplasmático rugoso.",
+    "El retículo rugoso tiene ribosomas adheridos, que son los fabricantes de proteínas.",
+    "Por eso su función es sintetizar y modificar proteínas."
+  ],
+  "distractors": [
+    {"option": "Producir lípidos exclusivamente", "why": "Producir lípidos es función principal del retículo liso, no del rugoso."},
+    {"option": "Almacenar calcio exclusivamente", "why": "El almacenamiento de calcio corresponde sobre todo al retículo liso, y no es una función exclusiva."},
+    {"option": "Degradar desechos celulares", "why": "Degradar desechos es tarea de los lisosomas."}
+  ],
+  "remember": "Rugoso = con ribosomas = proteínas; liso = lípidos."
+},
+{
+  "id": "BIOLOGY_H_012",
+  "title": "Entrecruzamiento",
+  "basics": "La meiosis es la división celular que produce óvulos y espermatozoides con la mitad de cromosomas. En su primera etapa, la profase I, cada cromosoma se aparea con su homólogo, el cromosoma equivalente que vino del otro progenitor. Mientras están unidos, intercambian trozos entre sí: esto se llama entrecruzamiento o crossing over. Gracias a eso cada célula sexual lleva una mezcla nueva de genes, y por eso los hermanos no son idénticos.",
+  "steps": [
+    "La pregunta busca el proceso de la meiosis que recombina genes entre cromosomas homólogos.",
+    "En la profase I los homólogos se aparean e intercambian segmentos.",
+    "Ese intercambio es el entrecruzamiento (crossing over)."
+  ],
+  "distractors": [
+    {"option": "Citocinesis", "why": "La citocinesis es la división del citoplasma al final de la división celular, sin intercambio de genes."},
+    {"option": "Duplicación del ADN", "why": "La duplicación del ADN ocurre antes de la meiosis y hace copias idénticas, sin recombinar."},
+    {"option": "Condensación cromosómica", "why": "La condensación compacta los cromosomas para que se puedan separar, pero no intercambia segmentos."}
+  ],
+  "remember": "Crossing over = homólogos intercambian trozos en la profase I."
+},
+{
+  "id": "BIOLOGY_H_013",
+  "title": "Acervo génico",
+  "basics": "Cada gen puede existir en distintas versiones llamadas alelos, y cada individuo lleva solo algunas de ellas. Si juntáramos todos los alelos de todos los individuos de una población, obtendríamos su acervo génico o pool genético. Es como un gran mazo de cartas del que cada generación saca su mano. Un acervo génico grande y variado ayuda a que la población pueda adaptarse a los cambios del ambiente.",
+  "steps": [
+    "La pregunta busca el concepto que reúne todas las variaciones genéticas de una población.",
+    "El conjunto de todos los alelos presentes en una población es su acervo génico.",
+    "La respuesta correcta es acervo génico (pool genético)."
+  ],
+  "distractors": [
+    {"option": "Fenotipo", "why": "El fenotipo son las características observables de un individuo, como el color de ojos."},
+    {"option": "Cariotipo", "why": "El cariotipo es la imagen ordenada de los cromosomas de una célula, usada para ver su número y forma."},
+    {"option": "Genoma individual", "why": "El genoma individual es todo el ADN de un solo organismo, no de la población entera."}
+  ],
+  "remember": "Acervo génico = el mazo completo de alelos de una población."
+},
+{
+  "id": "BIOLOGY_H_014",
+  "title": "Insulina y glucosa",
+  "basics": "Después de comer, la glucosa de los alimentos pasa a la sangre y su nivel sube. El cuerpo necesita mantener ese nivel estable, y para eso usa hormonas. La insulina, producida por el páncreas, abre la entrada de la glucosa a las células y estimula que el hígado la guarde, con lo que baja la glucosa en sangre. Las hormonas opuestas, como el glucagón, la adrenalina y el cortisol, la hacen subir.",
+  "steps": [
+    "La pregunta busca la hormona que reduce la glucosa en sangre tras comer.",
+    "Después de comer, el páncreas libera insulina, que hace entrar la glucosa a las células.",
+    "Por lo tanto, la respuesta es la insulina."
+  ],
+  "distractors": [
+    {"option": "Glucagón", "why": "El glucagón hace lo contrario: sube la glucosa liberándola del hígado cuando hay ayuno."},
+    {"option": "Adrenalina", "why": "La adrenalina prepara al cuerpo para el estrés y aumenta la glucosa disponible."},
+    {"option": "Cortisol", "why": "El cortisol, hormona del estrés, también tiende a elevar la glucosa en sangre."}
+  ],
+  "remember": "Insulina baja el azúcar; glucagón lo sube."
+},
+{
+  "id": "BIOLOGY_H_015",
+  "title": "El comensalismo",
+  "basics": "La simbiosis es una relación estrecha y duradera entre dos especies distintas. En el comensalismo, una especie se beneficia y la otra no gana ni pierde nada. Un ejemplo clásico son las rémoras, peces que se pegan a los tiburones para moverse sin esfuerzo y comer los restos de sus presas, sin afectar al tiburón. Otro ejemplo son las aves que anidan en un árbol sin dañarlo.",
+  "steps": [
+    "La pregunta describe una relación en que uno se beneficia y el otro no es afectado.",
+    "Ese patrón, con ganancia para uno y efecto neutro para el otro, es el comensalismo.",
+    "La respuesta correcta es comensalismo."
+  ],
+  "distractors": [
+    {"option": "Mutualismo", "why": "En el mutualismo ambas especies se benefician, no solo una."},
+    {"option": "Parasitismo", "why": "En el parasitismo una especie se beneficia a costa de perjudicar a la otra."},
+    {"option": "Depredación", "why": "En la depredación un organismo caza y mata a otro para comérselo."}
+  ],
+  "remember": "Comensalismo: uno gana, al otro le da igual."
+},
+{
+  "id": "BIOLOGY_H_016",
+  "title": "Teoría endosimbiótica",
+  "basics": "La palabra endosimbiosis significa vivir juntos, uno dentro del otro. La teoría endosimbiótica, defendida por la bióloga Lynn Margulis en 1967, propone que hace mucho tiempo una célula grande englobó a ciertas bacterias sin digerirlas, y que ambas empezaron a vivir en cooperación. Con el tiempo, esas bacterias se convirtieron en las mitocondrias y, en las plantas, en los cloroplastos. Una prueba es que estos orgánulos tienen su propio ADN circular, como las bacterias, y una doble membrana.",
+  "steps": [
+    "La pregunta busca la teoría según la cual mitocondrias y cloroplastos vienen de bacterias incorporadas.",
+    "Que una célula viva dentro de otra se llama endosimbiosis.",
+    "Por eso la respuesta es la teoría endosimbiótica."
+  ],
+  "distractors": [
+    {"option": "Teoría de la generación espontánea", "why": "Era la antigua idea de que la vida surge de la materia inerte, refutada por Pasteur en el siglo XIX."},
+    {"option": "Teoría celular", "why": "La teoría celular afirma que todos los seres vivos están formados por células y que toda célula viene de otra."},
+    {"option": "Teoría sintética de la evolución", "why": "La teoría sintética une la selección natural de Darwin con la genética de Mendel, sin tratar el origen de los orgánulos."}
+  ],
+  "remember": "Mitocondrias y cloroplastos fueron bacterias: endosimbiosis."
+}
+]

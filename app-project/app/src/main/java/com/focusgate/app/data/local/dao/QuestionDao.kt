@@ -13,6 +13,12 @@ interface QuestionDao {
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     suspend fun insertAll(questions: List<QuestionEntity>)
 
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertAll(questions: List<QuestionEntity>)
+
+    @Query("SELECT id, lastShownAtMillis FROM questions")
+    suspend fun shownTimes(): List<ShownTime>
+
     @Query("SELECT COUNT(*) FROM questions")
     suspend fun count(): Int
 
@@ -33,3 +39,5 @@ interface QuestionDao {
     @Query("SELECT DISTINCT category FROM questions")
     suspend fun allCategories(): List<String>
 }
+
+data class ShownTime(val id: String, val lastShownAtMillis: Long)

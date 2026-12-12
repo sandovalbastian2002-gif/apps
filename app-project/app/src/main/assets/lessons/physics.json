@@ -1,0 +1,802 @@
+[
+{
+  "id": "PHYSICS_E_001",
+  "title": "Unidad de fuerza",
+  "basics": "Una fuerza es un empujón o un tirón que puede mover algo, frenarlo o deformarlo, como cuando empujas un carro de supermercado. Para medir cualquier cosa se necesita una unidad, igual que los metros para la distancia. En el Sistema Internacional (SI), el conjunto de unidades que usa la ciencia en todo el mundo, la fuerza se mide en newtons (N), en honor a Isaac Newton. Un newton es la fuerza que le da a una masa de 1 kg una aceleración de 1 m/s², y equivale más o menos al peso de una manzana pequeña.",
+  "steps": [
+    "La pregunta pide la unidad de fuerza en el SI.",
+    "Según F = m × a, la unidad es kg × m/s², y a esa combinación se le llama newton.",
+    "Por lo tanto, la respuesta es Newton."
+  ],
+  "distractors": [
+    {"option": "Joule", "why": "El joule mide energía o trabajo (fuerza por distancia), no fuerza."},
+    {"option": "Vatio", "why": "El vatio mide potencia, es decir, energía por segundo."},
+    {"option": "Pascal", "why": "El pascal mide presión, que es fuerza repartida sobre un área (N/m²)."}
+  ],
+  "remember": "Fuerza → Newton, porque Newton escribió las leyes de la fuerza."
+},
+{
+  "id": "PHYSICS_E_002",
+  "title": "Gravedad",
+  "basics": "La gravedad es una fuerza de atracción que existe entre todos los objetos que tienen masa. Cuanto más masa tiene un objeto, más fuerte atrae; la Tierra es enorme, por eso nos atrae con mucha fuerza hacia su centro. Es la razón por la que una pelota lanzada hacia arriba siempre vuelve a caer y por la que no flotamos en el aire. La misma fuerza mantiene a la Luna girando alrededor de la Tierra.",
+  "steps": [
+    "La pregunta busca la fuerza que nos mantiene sobre la superficie terrestre.",
+    "La masa enorme de la Tierra nos atrae hacia su centro; esa atracción es nuestro peso.",
+    "Esa fuerza de atracción entre masas es la gravedad."
+  ],
+  "distractors": [
+    {"option": "El magnetismo", "why": "El magnetismo atrae materiales como el hierro, pero no actúa sobre nuestro cuerpo para mantenernos en el suelo."},
+    {"option": "La fricción", "why": "La fricción evita que resbalemos al caminar, pero no nos atrae hacia la Tierra."},
+    {"option": "La inercia", "why": "La inercia no es una fuerza, sino la tendencia de los cuerpos a mantener su estado de movimiento."}
+  ],
+  "remember": "Todo lo que sube baja: la gravedad tira de todo hacia el centro de la Tierra."
+},
+{
+  "id": "PHYSICS_E_003",
+  "title": "Unidad de energía",
+  "basics": "La energía es la capacidad de producir cambios: mover algo, calentarlo, iluminarlo. Está en la comida que comemos, en la batería del celular y en un objeto en movimiento. En el Sistema Internacional, la energía y el trabajo se miden en joules (J), en honor a James Prescott Joule. Un joule es la energía que gastas al levantar una manzana pequeña (de unos 100 g) un metro hacia arriba.",
+  "steps": [
+    "La pregunta pide la unidad de energía en el SI.",
+    "Un joule equivale a aplicar una fuerza de 1 newton a lo largo de 1 metro: 1 J = 1 N × 1 m.",
+    "Por lo tanto, la respuesta es Joule."
+  ],
+  "distractors": [
+    {"option": "Newton", "why": "El newton mide fuerza, no energía."},
+    {"option": "Amperio", "why": "El amperio mide la intensidad de la corriente eléctrica."},
+    {"option": "Voltio", "why": "El voltio mide la diferencia de potencial eléctrico (el 'empuje' de la electricidad), no la energía."}
+  ],
+  "remember": "Energía → Joule: 1 J = 1 newton empujando 1 metro."
+},
+{
+  "id": "PHYSICS_E_004",
+  "title": "Medición de temperatura",
+  "basics": "La temperatura indica qué tan caliente o frío está algo; en el fondo, refleja qué tan rápido se mueven las partículas que lo forman. Como nuestra piel puede engañarnos, usamos instrumentos para medirla con exactitud. El termómetro es ese instrumento: los clásicos usan un líquido que se dilata (se expande) al calentarse y sube por un tubito; los digitales usan sensores electrónicos. Se suele medir en grados Celsius (°C) o en kelvin (K).",
+  "steps": [
+    "La pregunta pide el instrumento que mide la temperatura.",
+    "Cuando tienes fiebre, usas un aparato que marca, por ejemplo, 38 °C.",
+    "Ese aparato es el termómetro."
+  ],
+  "distractors": [
+    {"option": "El barómetro", "why": "El barómetro mide la presión atmosférica, útil para predecir el tiempo."},
+    {"option": "El voltímetro", "why": "El voltímetro mide el voltaje entre dos puntos de un circuito eléctrico."},
+    {"option": "El amperímetro", "why": "El amperímetro mide la corriente eléctrica que circula por un circuito."}
+  ],
+  "remember": "Termo = calor: el TERMÓmetro mide la temperatura."
+},
+{
+  "id": "PHYSICS_E_005",
+  "title": "Energía cinética",
+  "basics": "La energía es la capacidad de producir cambios, y aparece en distintas formas. La energía cinética es la que tiene un objeto por el solo hecho de estar en movimiento: un auto andando, una pelota volando o el viento. Mientras más masa tiene el objeto y, sobre todo, más rápido va, más energía cinética posee. Su fórmula es Ec = ½ × m × v², donde m es la masa y v la velocidad.",
+  "steps": [
+    "La pregunta pide la energía de un objeto en movimiento.",
+    "Una pelota de 0,5 kg que va a 4 m/s tiene Ec = ½ × 0,5 × 4² = 4 J.",
+    "Si la pelota se detiene, v = 0 y esa energía desaparece; por eso es la energía del movimiento: Energía cinética."
+  ],
+  "distractors": [
+    {"option": "Energía potencial", "why": "La energía potencial depende de la posición o la altura, no del movimiento."},
+    {"option": "Energía térmica", "why": "La energía térmica corresponde al movimiento desordenado de las partículas internas, no al movimiento del objeto completo."},
+    {"option": "Energía química", "why": "La energía química está guardada en los enlaces entre átomos, como en los alimentos o el combustible."}
+  ],
+  "remember": "Cinética viene del griego 'kinesis', movimiento: si se mueve, tiene energía cinética."
+},
+{
+  "id": "PHYSICS_E_006",
+  "title": "Velocidad de la luz",
+  "basics": "La luz es una forma de energía que viaja muy rápido, incluso a través del vacío del espacio, donde no hay aire. Su velocidad en el vacío es de 299.792 kilómetros por segundo, que se redondea a 300.000 km/s. Es tan rápida que podría dar unas 7,5 vueltas a la Tierra en un solo segundo. Según la física actual, nada que tenga masa puede alcanzar esa velocidad.",
+  "steps": [
+    "El valor exacto es 299.792,458 km/s.",
+    "Redondeado, queda aproximadamente 300.000 km/s.",
+    "Por ejemplo, la luz del Sol recorre unos 150 millones de km y tarda unos 8 minutos en llegar: 150.000.000 / 300.000 = 500 s ≈ 8,3 min."
+  ],
+  "distractors": [
+    {"option": "150.000 km/s", "why": "Es la mitad del valor real."},
+    {"option": "1.000.000 km/s", "why": "Es más de tres veces el valor real."},
+    {"option": "30.000 km/s", "why": "Es diez veces menos que el valor real; se le agregó un cero de menos."}
+  ],
+  "remember": "Luz ≈ 300.000 km/s: unas 7,5 vueltas a la Tierra por segundo."
+},
+{
+  "id": "PHYSICS_E_007",
+  "title": "Isaac Newton",
+  "basics": "Isaac Newton fue un científico inglés del siglo XVII que cambió la forma de entender el movimiento. En 1687 publicó sus tres leyes del movimiento, que explican cómo las fuerzas cambian el movimiento de los objetos. En la misma obra presentó la ley de gravitación universal: todos los cuerpos con masa se atraen. Así mostró que la misma fuerza hace caer una manzana y mantiene a la Luna en órbita.",
+  "steps": [
+    "La pregunta pide quién formuló las leyes del movimiento y la gravitación universal.",
+    "Ambas aparecen en el libro Principia Mathematica, publicado por Newton en 1687.",
+    "Por lo tanto, la respuesta es Isaac Newton."
+  ],
+  "distractors": [
+    {"option": "Albert Einstein", "why": "Einstein formuló la teoría de la relatividad en el siglo XX, que amplió las ideas de Newton."},
+    {"option": "Galileo Galilei", "why": "Galileo estudió la caída de los cuerpos y fue un precursor, pero no formuló las tres leyes ni la gravitación universal."},
+    {"option": "Nikola Tesla", "why": "Tesla fue un inventor e ingeniero famoso por sus trabajos sobre la corriente alterna."}
+  ],
+  "remember": "Newton: tres leyes del movimiento + gravitación universal, ambas en 1687."
+},
+{
+  "id": "PHYSICS_E_008",
+  "title": "Energía eléctrica",
+  "basics": "La energía eléctrica es la que se transporta gracias al movimiento de cargas eléctricas, principalmente electrones, a través de materiales conductores como el cobre. Un cable funciona como una tubería por donde 'fluye' la electricidad, igual que el agua por una manguera. Esa energía puede provenir de muchas fuentes, como centrales hidroeléctricas, paneles solares o turbinas eólicas. Pero lo que viaja por el cable siempre es energía eléctrica.",
+  "steps": [
+    "La pregunta pide la forma de energía que viaja por un cable.",
+    "Por el cable se mueven electrones empujados por un voltaje, formando una corriente eléctrica.",
+    "Esa energía es la Energía eléctrica, sin importar cómo se generó."
+  ],
+  "distractors": [
+    {"option": "Energía nuclear", "why": "La energía nuclear está en el núcleo de los átomos; una central nuclear la convierte en eléctrica antes de enviarla por cables."},
+    {"option": "Energía eólica", "why": "La eólica es la energía del viento; las turbinas la transforman en eléctrica, que es la que viaja por los cables."},
+    {"option": "Energía solar", "why": "La solar es la energía de la luz del Sol; los paneles la convierten en eléctrica para transportarla."}
+  ],
+  "remember": "Venga de donde venga, por el cable siempre viaja energía eléctrica."
+},
+{
+  "id": "PHYSICS_E_009",
+  "title": "Estados de la materia",
+  "basics": "La materia es todo lo que ocupa espacio y tiene masa, y suele presentarse en estados como sólido, líquido o gas. En un sólido, las partículas están muy unidas y solo vibran en su lugar, por eso tiene forma y volumen fijos, como un cubo de hielo. En un líquido, las partículas pueden deslizarse: tiene volumen fijo pero toma la forma del recipiente. En un gas, las partículas se mueven libremente y ocupan todo el espacio disponible.",
+  "steps": [
+    "La pregunta pide el estado con forma Y volumen definidos.",
+    "Una piedra mantiene su forma y su tamaño aunque la cambies de recipiente.",
+    "Eso solo ocurre en el estado Sólido."
+  ],
+  "distractors": [
+    {"option": "Líquido", "why": "El líquido tiene volumen definido, pero adopta la forma del recipiente."},
+    {"option": "Gas", "why": "El gas no tiene forma ni volumen definidos: se expande hasta llenar el recipiente."},
+    {"option": "Plasma", "why": "El plasma es un gas ionizado, como el de las estrellas, y tampoco tiene forma ni volumen propios."}
+  ],
+  "remember": "Sólido = forma fija y volumen fijo; líquido = solo volumen fijo; gas = nada fijo."
+},
+{
+  "id": "PHYSICS_E_010",
+  "title": "Medición de corriente",
+  "basics": "La corriente eléctrica es la cantidad de carga eléctrica que pasa por un cable en cada segundo, como la cantidad de agua que pasa por una manguera. Se mide en amperios (A). El instrumento para medirla se llama amperímetro, y se conecta en serie, es decir, en el mismo camino por donde pasa la corriente. Así, toda la corriente atraviesa el instrumento y este puede medirla.",
+  "steps": [
+    "La pregunta pide el instrumento que mide la corriente eléctrica.",
+    "La corriente se mide en amperios, y el instrumento toma su nombre de esa unidad.",
+    "Por lo tanto, la respuesta es El amperímetro."
+  ],
+  "distractors": [
+    {"option": "El voltímetro", "why": "El voltímetro mide voltaje (diferencia de potencial), no corriente."},
+    {"option": "El termómetro", "why": "El termómetro mide temperatura."},
+    {"option": "El barómetro", "why": "El barómetro mide la presión atmosférica."}
+  ],
+  "remember": "Amperios → AMPERÍmetro; voltios → VOLTÍmetro."
+},
+{
+  "id": "PHYSICS_E_011",
+  "title": "Fricción",
+  "basics": "Cuando dos superficies se tocan y una intenta deslizarse sobre la otra, aparece una fuerza que se opone a ese movimiento: la fricción o rozamiento. Se debe a que ninguna superficie es perfectamente lisa; a escala microscópica tienen asperezas que se 'enganchan'. Por eso un libro empujado sobre la mesa termina deteniéndose. La fricción también es útil: sin ella no podríamos caminar ni frenar un auto.",
+  "steps": [
+    "La pregunta pide la fuerza que se opone al movimiento entre superficies en contacto.",
+    "Si deslizas una caja por el suelo, sientes una resistencia en sentido contrario al movimiento.",
+    "Esa resistencia es La fricción."
+  ],
+  "distractors": [
+    {"option": "La gravedad", "why": "La gravedad atrae los objetos hacia la Tierra; no depende del contacto entre superficies."},
+    {"option": "El magnetismo", "why": "El magnetismo actúa entre imanes y materiales magnéticos, incluso a distancia, sin necesidad de rozamiento."},
+    {"option": "La tensión", "why": "La tensión es la fuerza que transmite una cuerda o un cable tenso."}
+  ],
+  "remember": "Fricción = roce: siempre va contra el deslizamiento."
+},
+{
+  "id": "PHYSICS_E_012",
+  "title": "Energía potencial",
+  "basics": "La energía potencial es energía 'guardada' que un objeto tiene por su posición. Un libro en lo alto de un estante tiene energía potencial gravitatoria: si cae, esa energía se convierte en movimiento. Cuanto más pesado es el objeto y más alto está, más energía potencial almacena. Su fórmula es Ep = m × g × h, donde m es la masa, g la gravedad (unos 9,8 m/s²) y h la altura.",
+  "steps": [
+    "La pregunta pide la energía que depende de la posición o la altura.",
+    "Un objeto de 2 kg a 5 m de altura tiene Ep = 2 × 9,8 × 5 = 98 J.",
+    "Si lo subimos a 10 m, su energía se duplica; depende de la altura, así que es Energía potencial."
+  ],
+  "distractors": [
+    {"option": "Energía cinética", "why": "La energía cinética depende de la velocidad, no de la altura."},
+    {"option": "Energía térmica", "why": "La energía térmica depende del movimiento de las partículas internas, relacionado con la temperatura."},
+    {"option": "Energía sonora", "why": "La energía sonora es la que transportan las vibraciones del sonido."}
+  ],
+  "remember": "Potencial = energía en potencia: guardada por estar arriba, lista para liberarse."
+},
+{
+  "id": "PHYSICS_E_013",
+  "title": "Unidad de corriente",
+  "basics": "La corriente eléctrica es el flujo de carga eléctrica por un conductor, como el agua que corre por una tubería. Para medir cuánta carga pasa cada segundo se usa el amperio (A), en honor al físico francés André-Marie Ampère. Un amperio corresponde a un culombio de carga pasando por un punto en un segundo. Es una de las siete unidades básicas del Sistema Internacional.",
+  "steps": [
+    "La pregunta pide la unidad de corriente eléctrica.",
+    "Si por un cable pasan 2 culombios de carga en 1 segundo, la corriente es 2 C / 1 s = 2 A.",
+    "Por lo tanto, la unidad es el Amperio."
+  ],
+  "distractors": [
+    {"option": "Voltio", "why": "El voltio mide la diferencia de potencial, el 'empuje' que mueve la corriente."},
+    {"option": "Vatio", "why": "El vatio mide potencia, la energía consumida o entregada por segundo."},
+    {"option": "Ohmio", "why": "El ohmio mide la resistencia, cuánto se opone un material al paso de la corriente."}
+  ],
+  "remember": "Corriente = amperios (A): cuánta carga pasa por segundo."
+},
+{
+  "id": "PHYSICS_E_014",
+  "title": "Transformación de energía",
+  "basics": "La energía no desaparece, sino que se transforma de una forma a otra. Muchos aparatos existen precisamente para hacer esas transformaciones: un ventilador convierte electricidad en movimiento y un parlante la convierte en sonido. La bombilla o foco recibe energía eléctrica y la convierte en luz, y también en algo de calor. Las ampolletas incandescentes antiguas producían mucho calor; las LED modernas desperdician mucho menos.",
+  "steps": [
+    "La pregunta busca el aparato que convierte energía eléctrica en luz.",
+    "Al conectar una bombilla, la corriente la atraviesa y esta emite luz.",
+    "Por lo tanto, la respuesta es La bombilla (foco)."
+  ],
+  "distractors": [
+    {"option": "El motor", "why": "El motor convierte energía eléctrica en movimiento (energía mecánica)."},
+    {"option": "La batería", "why": "La batería convierte energía química en eléctrica; no produce luz por sí misma."},
+    {"option": "El generador", "why": "El generador hace lo contrario de un motor: convierte movimiento en energía eléctrica."}
+  ],
+  "remember": "Bombilla: entra electricidad, sale luz (y un poco de calor)."
+},
+{
+  "id": "PHYSICS_E_015",
+  "title": "Conservación de la energía",
+  "basics": "La ley de conservación de la energía dice que la energía no se crea ni se destruye, solo se transforma de una forma a otra. En un sistema aislado, es decir, uno que no intercambia energía con su entorno, la energía total siempre se mantiene igual. Es como el dinero que pasas de un bolsillo a otro: cambia de lugar, pero el total no cambia. Cuando parece que la energía 'se pierde', en realidad se convirtió en calor o sonido.",
+  "steps": [
+    "Una pelota que cae transforma energía potencial en cinética.",
+    "Al chocar con el suelo, parte de esa energía se convierte en calor y sonido, pero la suma total no cambia.",
+    "Esta idea es la ley de conservación de la energía."
+  ],
+  "distractors": [
+    {"option": "La ley de la gravedad", "why": "La ley de gravitación describe la atracción entre masas, no la conservación de la energía."},
+    {"option": "La ley de Ohm", "why": "La ley de Ohm relaciona voltaje, corriente y resistencia en un circuito (V = I × R)."},
+    {"option": "La tercera ley de Newton", "why": "La tercera ley habla de pares de fuerzas de acción y reacción."}
+  ],
+  "remember": "La energía nunca se pierde: solo cambia de disfraz."
+},
+{
+  "id": "PHYSICS_E_016",
+  "title": "Palancas",
+  "basics": "Una palanca es una máquina simple: una barra rígida que gira alrededor de un punto fijo para mover cargas con menos esfuerzo. Un balancín (subibaja) de una plaza es una palanca. Tiene tres elementos: la fuerza que aplicas (potencia), el peso que quieres mover (resistencia) y el punto de apoyo sobre el que gira, que se llama fulcro. Mientras más lejos del fulcro aplicas la fuerza, menos esfuerzo necesitas.",
+  "steps": [
+    "En un balancín, la barra gira sobre el soporte central.",
+    "Ese punto fijo de apoyo, alrededor del cual gira la palanca, se llama fulcro.",
+    "Por lo tanto, la respuesta es Fulcro."
+  ],
+  "distractors": [
+    {"option": "Eje motor", "why": "Un eje motor es la pieza que transmite el giro de un motor, no el apoyo de una palanca."},
+    {"option": "Pivote de carga", "why": "No es el nombre técnico; en una palanca la carga se llama resistencia y el apoyo se llama fulcro."},
+    {"option": "Soporte lateral", "why": "No es un término de las palancas; el apoyo no tiene por qué estar a un lado."}
+  ],
+  "remember": "Palanca = potencia, resistencia y fulcro (el punto de apoyo)."
+},
+{
+  "id": "PHYSICS_E_017",
+  "title": "Corriente alterna",
+  "basics": "La corriente eléctrica es el movimiento de cargas por un cable. En la corriente continua (CC), las cargas avanzan siempre en la misma dirección, como el agua de un río; es la que entregan las pilas. En la corriente alterna (CA), la dirección cambia de un lado a otro muchas veces por segundo, como un serrucho que va y viene. La electricidad de los enchufes de las casas es alterna: en Chile cambia de sentido 50 veces por segundo (50 Hz).",
+  "steps": [
+    "La pregunta busca la corriente que cambia periódicamente de dirección.",
+    "En el enchufe de una casa, la corriente invierte su sentido de forma regular, decenas de veces por segundo.",
+    "Esa es la Corriente alterna."
+  ],
+  "distractors": [
+    {"option": "Corriente continua", "why": "La corriente continua siempre fluye en la misma dirección, como la de una pila."},
+    {"option": "Corriente estática", "why": "La electricidad estática es carga acumulada que no fluye de forma continua; no es un tipo de corriente que alterne."},
+    {"option": "Corriente directa", "why": "Es otro nombre de la corriente continua (DC, del inglés direct current), que no cambia de dirección."}
+  ],
+  "remember": "Alterna = alterna su dirección; continua = sigue siempre igual."
+},
+{
+  "id": "PHYSICS_M_001",
+  "title": "Segunda ley de Newton",
+  "basics": "La segunda ley de Newton explica qué pasa cuando una fuerza actúa sobre un objeto: lo acelera, es decir, cambia su velocidad. Cuanto mayor es la fuerza, mayor es la aceleración; y cuanto más masa tiene el objeto, más le cuesta acelerar. Por eso empujar un carro de supermercado vacío es más fácil que empujar uno lleno. Matemáticamente se escribe F = m × a: fuerza (N) igual a masa (kg) por aceleración (m/s²).",
+  "steps": [
+    "Si empujas una caja de 10 kg y quieres que acelere a 2 m/s², necesitas F = 10 kg × 2 m/s² = 20 N.",
+    "Si duplicas la masa a 20 kg, para la misma aceleración necesitas el doble de fuerza: 40 N.",
+    "Fuerza y masa son proporcionales cuando la aceleración es la misma, así que la fórmula es F = m × a."
+  ],
+  "distractors": [
+    {"option": "F = m / a", "why": "Daría que más aceleración requiere menos fuerza, lo cual contradice la experiencia."},
+    {"option": "F = m + a", "why": "No se pueden sumar kilogramos con m/s²; son magnitudes distintas."},
+    {"option": "F = m² × a", "why": "La masa no va al cuadrado: duplicar la masa duplica la fuerza necesaria, no la cuadruplica."}
+  ],
+  "remember": "F = m × a: más masa o más aceleración, más fuerza."
+},
+{
+  "id": "PHYSICS_M_002",
+  "title": "Ley de Ohm",
+  "basics": "En un circuito eléctrico hay tres magnitudes clave: el voltaje (V), que es el 'empuje' que mueve las cargas; la corriente (I), que es cuántas cargas pasan por segundo; y la resistencia (R), que es cuánto se opone el material a ese paso. La ley de Ohm las relaciona con la fórmula V = I × R, o lo que es lo mismo, I = V / R. Piensa en una manguera: más presión (voltaje) da más agua (corriente), y una manguera más angosta (más resistencia) da menos agua.",
+  "steps": [
+    "Con 12 V y una resistencia de 4 Ω, la corriente es I = 12 / 4 = 3 A.",
+    "Si duplicamos el voltaje a 24 V, I = 24 / 4 = 6 A: la corriente es directamente proporcional al voltaje.",
+    "Si duplicamos la resistencia a 8 Ω, I = 12 / 8 = 1,5 A: es inversamente proporcional a la resistencia. Eso es la ley de Ohm."
+  ],
+  "distractors": [
+    {"option": "La ley de Coulomb", "why": "La ley de Coulomb describe la fuerza entre cargas eléctricas, no la corriente en un circuito."},
+    {"option": "La ley de Faraday", "why": "La ley de Faraday describe cómo un campo magnético variable induce un voltaje."},
+    {"option": "La ley de Joule", "why": "La ley de Joule describe el calor que produce una corriente al pasar por una resistencia."}
+  ],
+  "remember": "Ohm: V = I × R; más voltaje, más corriente; más resistencia, menos corriente."
+},
+{
+  "id": "PHYSICS_M_003",
+  "title": "Potencia eléctrica",
+  "basics": "La potencia indica qué tan rápido se usa o se entrega la energía, es decir, cuánta energía por segundo. En el Sistema Internacional se mide en vatios o watts (W): 1 W equivale a 1 joule por segundo. En electricidad, la potencia se calcula como P = V × I, voltaje por corriente. Por eso una ampolleta de 100 W consume más energía cada segundo que una de 10 W.",
+  "steps": [
+    "Un hervidor conectado a 220 V por el que pasan 10 A tiene una potencia P = 220 × 10 = 2.200 W.",
+    "Esto significa que consume 2.200 joules cada segundo.",
+    "La unidad de esa potencia es el Vatio (Watt)."
+  ],
+  "distractors": [
+    {"option": "Amperio", "why": "El amperio mide la corriente, no la potencia."},
+    {"option": "Voltio", "why": "El voltio mide la diferencia de potencial o voltaje."},
+    {"option": "Ohmio", "why": "El ohmio mide la resistencia eléctrica."}
+  ],
+  "remember": "Potencia en vatios: P = V × I, joules por segundo."
+},
+{
+  "id": "PHYSICS_M_004",
+  "title": "Principio de Arquímedes",
+  "basics": "Cuando un objeto se sumerge en un líquido, el líquido lo empuja hacia arriba con una fuerza llamada empuje. El principio de Arquímedes dice que ese empuje es igual al peso del líquido que el objeto desplaza (el líquido que 'corre' para hacerle espacio). Si el empuje logra igualar el peso del objeto antes de que este se hunda por completo, el objeto flota. Por eso lo importante no es solo el material, sino la forma y el volumen de agua que se puede desplazar.",
+  "steps": [
+    "El acero es más denso que el agua, por eso un bloque macizo de acero se hunde.",
+    "Pero un barco es hueco: su casco desplaza un volumen de agua enorme, lleno de aire en su interior.",
+    "El peso de esa agua desplazada iguala el peso del barco, así que flota: lo explica el principio de Arquímedes."
+  ],
+  "distractors": [
+    {"option": "El principio de Pascal", "why": "Pascal explica cómo se transmite la presión en un fluido encerrado, como en una gata hidráulica, no la flotación."},
+    {"option": "La ley de Bernoulli", "why": "Bernoulli relaciona presión y velocidad en fluidos en movimiento; explica, por ejemplo, la sustentación de las alas."},
+    {"option": "El principio de inercia", "why": "La inercia es la tendencia de un cuerpo a mantener su movimiento; no tiene relación con flotar."}
+  ],
+  "remember": "Arquímedes: flota si el agua que desplaza pesa tanto como él."
+},
+{
+  "id": "PHYSICS_M_005",
+  "title": "Fisión nuclear",
+  "basics": "Los átomos tienen un centro llamado núcleo, formado por protones y neutrones unidos por fuerzas muy intensas. La fisión nuclear ocurre cuando un núcleo pesado, como el uranio-235, absorbe un neutrón y se parte en dos núcleos más pequeños. En ese proceso, una pequeña parte de la masa se convierte en una enorme cantidad de energía, según E = mc². Esa energía, guardada en el núcleo, se llama energía nuclear, y es la que aprovechan las centrales nucleares.",
+  "steps": [
+    "Un núcleo de uranio-235 recibe un neutrón y se divide en dos núcleos más livianos y varios neutrones.",
+    "La suma de las masas de los productos es un poco menor que la masa inicial; esa diferencia se libera como energía.",
+    "Esa energía proviene del núcleo atómico, por eso se llama Energía nuclear (que luego se manifiesta como calor y radiación)."
+  ],
+  "distractors": [
+    {"option": "Energía química", "why": "La energía química viene de los enlaces entre átomos (electrones), como al quemar leña, y es millones de veces menor por átomo."},
+    {"option": "Energía mecánica", "why": "La energía mecánica es la de movimiento y posición de objetos; la fisión libera energía del núcleo."},
+    {"option": "Energía térmica solamente", "why": "La energía nuclear liberada termina en buena parte como calor, pero también como radiación, así que no es 'solamente' térmica."}
+  ],
+  "remember": "Fisión = partir el núcleo, y lo que se libera es energía nuclear."
+},
+{
+  "id": "PHYSICS_M_006",
+  "title": "Fuerza electrostática",
+  "basics": "Las partículas pueden tener carga eléctrica positiva o negativa. Las cargas del mismo signo se repelen y las de signo contrario se atraen, como los polos de los imanes. Esta fuerza entre cargas se llama fuerza electrostática, y la describe la ley de Coulomb: es más intensa cuanto mayores son las cargas y se debilita rápidamente con la distancia (con el cuadrado de la distancia). Por eso un globo frotado en el pelo puede pegarse a la pared.",
+  "steps": [
+    "La pregunta pide el nombre de la fuerza de atracción o repulsión entre cargas eléctricas.",
+    "La ley de Coulomb dice F = k × q₁ × q₂ / r²: si duplicas la distancia, la fuerza queda en un cuarto.",
+    "Esa fuerza es la Fuerza electrostática (ley de Coulomb)."
+  ],
+  "distractors": [
+    {"option": "Fuerza gravitacional", "why": "La fuerza gravitacional actúa entre masas y siempre atrae; nunca repele."},
+    {"option": "Fuerza nuclear fuerte", "why": "La fuerza nuclear fuerte mantiene unidos los protones y neutrones dentro del núcleo, a distancias diminutas."},
+    {"option": "Fuerza de fricción", "why": "La fricción se opone al deslizamiento entre superficies; no depende de las cargas."}
+  ],
+  "remember": "Cargas iguales se repelen, distintas se atraen: eso es Coulomb."
+},
+{
+  "id": "PHYSICS_M_007",
+  "title": "Primera ley de Newton",
+  "basics": "La primera ley de Newton, o ley de inercia, dice que un objeto mantiene su estado de movimiento si nada lo obliga a cambiar. Si está quieto, sigue quieto; si se mueve en línea recta a velocidad constante, sigue así, a menos que una fuerza neta actúe sobre él. Por eso, cuando un bus frena de golpe, tu cuerpo se va hacia adelante: tiende a seguir moviéndose. En la vida diaria los objetos se detienen por la fricción, que es una fuerza.",
+  "steps": [
+    "Un disco de hockey sobre hielo casi sin fricción sigue deslizándose en línea recta por mucho tiempo.",
+    "Solo cambia su movimiento si algo lo empuja o lo frena, es decir, si actúa una fuerza.",
+    "Esto es: un cuerpo permanece en reposo o en movimiento rectilíneo uniforme a menos que una fuerza actúe sobre él."
+  ],
+  "distractors": [
+    {"option": "Para toda acción hay una reacción igual y opuesta", "why": "Ese es el enunciado de la tercera ley de Newton."},
+    {"option": "La fuerza es igual a masa por aceleración", "why": "Esa es la segunda ley de Newton (F = m × a)."},
+    {"option": "La energía se conserva siempre", "why": "Esa es la ley de conservación de la energía, que no forma parte de las leyes de Newton."}
+  ],
+  "remember": "Inercia = 'flojera' de los cuerpos: siguen como están hasta que una fuerza los cambia."
+},
+{
+  "id": "PHYSICS_M_008",
+  "title": "Baterías",
+  "basics": "Una batería es un dispositivo que guarda energía en forma química y la entrega como energía eléctrica cuando la conectas a un circuito. Dentro tiene dos electrodos y una sustancia llamada electrolito; entre ellos ocurren reacciones químicas de óxido-reducción (redox) que liberan electrones. Esos electrones salen por un polo, recorren el circuito y vuelven por el otro. Las baterías recargables, como la del celular, pueden revertir esas reacciones al cargarse.",
+  "steps": [
+    "La pregunta busca el dispositivo que almacena energía mediante reacciones químicas internas.",
+    "En una pila alcalina, la reacción entre zinc y dióxido de manganeso libera electrones que alimentan el circuito.",
+    "Ese dispositivo es La batería."
+  ],
+  "distractors": [
+    {"option": "El resistor", "why": "El resistor no almacena energía; se opone al paso de la corriente y la transforma en calor."},
+    {"option": "El capacitor", "why": "El capacitor sí almacena energía, pero en un campo eléctrico entre dos placas, no mediante reacciones químicas."},
+    {"option": "El transformador", "why": "El transformador cambia el nivel de voltaje de la corriente alterna; no almacena energía."}
+  ],
+  "remember": "Batería = química que se convierte en electricidad."
+},
+{
+  "id": "PHYSICS_M_009",
+  "title": "Presión y pascales",
+  "basics": "La presión indica cuánta fuerza se aplica sobre cada unidad de área: P = F / A. Por eso un cuchillo afilado corta mejor: la misma fuerza se concentra en un área muy pequeña y la presión es mayor. En el Sistema Internacional, la presión se mide en pascales (Pa), en honor a Blaise Pascal. Un pascal es 1 newton aplicado sobre 1 metro cuadrado, una presión muy pequeña: la atmósfera ejerce unos 101.325 Pa.",
+  "steps": [
+    "Una caja que pesa 200 N apoyada sobre 2 m² ejerce P = 200 N / 2 m² = 100 N/m².",
+    "La unidad N/m² recibe el nombre de pascal, así que la presión es de 100 Pa.",
+    "Por lo tanto, en pascales se mide La presión."
+  ],
+  "distractors": [
+    {"option": "La fuerza", "why": "La fuerza se mide en newtons; el pascal es fuerza dividida por área."},
+    {"option": "La energía", "why": "La energía se mide en joules."},
+    {"option": "La potencia", "why": "La potencia se mide en vatios."}
+  ],
+  "remember": "Pascal = presión = newtons por metro cuadrado."
+},
+{
+  "id": "PHYSICS_M_010",
+  "title": "Resistencia y temperatura",
+  "basics": "La resistencia eléctrica mide cuánto le cuesta a la corriente atravesar un material. En un metal, los electrones viajan entre los átomos, que forman una red ordenada. Cuando el metal se calienta, esos átomos vibran con más fuerza y se convierten en obstáculos más frecuentes para los electrones, como intentar cruzar un salón lleno de gente que baila cada vez más agitada. Por eso, en los metales la resistencia generalmente aumenta con la temperatura.",
+  "steps": [
+    "Al aumentar la temperatura de un cable de cobre, sus átomos vibran más.",
+    "Los electrones chocan con más frecuencia contra esos átomos y les cuesta más avanzar.",
+    "Por eso la resistencia Generalmente aumenta; en el cobre, alrededor de 0,4 % por cada grado."
+  ],
+  "distractors": [
+    {"option": "Disminuye siempre", "why": "Esto ocurre en semiconductores como el silicio, no en los metales conductores."},
+    {"option": "Permanece constante", "why": "Solo es aproximadamente constante en aleaciones especiales; en general, los metales sí cambian con la temperatura."},
+    {"option": "Se vuelve negativa", "why": "La resistencia de un material común nunca se vuelve negativa; como mucho, llega a cero en un superconductor muy frío."}
+  ],
+  "remember": "Metal caliente = átomos agitados = más resistencia."
+},
+{
+  "id": "PHYSICS_M_011",
+  "title": "Ondas sonoras",
+  "basics": "Una onda es una perturbación que transporta energía de un lugar a otro sin transportar materia, como la 'ola' que hace el público en un estadio. Las ondas mecánicas necesitan un medio material (aire, agua, sólidos) para viajar; las electromagnéticas, como la luz, pueden viajar por el vacío. Una onda es longitudinal si las partículas vibran en la misma dirección en que avanza la onda, y transversal si vibran de forma perpendicular. El sonido es una onda mecánica longitudinal: el aire se comprime y se expande hacia adelante y hacia atrás.",
+  "steps": [
+    "Al hablar, tus cuerdas vocales empujan el aire, creando zonas comprimidas y zonas expandidas.",
+    "Las moléculas de aire vibran hacia adelante y atrás, en la misma dirección en que viaja el sonido: es longitudinal.",
+    "Como necesita aire u otro medio (en el vacío no hay sonido), es mecánica: el sonido es una Onda mecánica longitudinal."
+  ],
+  "distractors": [
+    {"option": "Onda electromagnética", "why": "Las ondas electromagnéticas, como la luz, viajan en el vacío; el sonido no puede hacerlo."},
+    {"option": "Onda transversal únicamente", "why": "En el aire el sonido es longitudinal; solo en algunos sólidos pueden aparecer también ondas transversales."},
+    {"option": "Onda estática", "why": "Una onda transporta energía moviéndose; 'onda estática' no describe al sonido."}
+  ],
+  "remember": "Sonido = empujones de aire hacia adelante y atrás: mecánico y longitudinal."
+},
+{
+  "id": "PHYSICS_M_012",
+  "title": "Tercera ley de Newton",
+  "basics": "La tercera ley de Newton dice que las fuerzas siempre aparecen en pares. Si un objeto A empuja a un objeto B, entonces B empuja a A con una fuerza de igual tamaño y en sentido contrario. A estas dos fuerzas se les llama acción y reacción, y actúan sobre cuerpos distintos. Por eso, cuando empujas una pared con patines puestos, eres tú quien sale hacia atrás.",
+  "steps": [
+    "Un cohete expulsa gases hacia abajo con gran fuerza: esa es la acción.",
+    "Los gases empujan al cohete hacia arriba con una fuerza igual y opuesta: esa es la reacción.",
+    "Esto es: a toda acción corresponde una reacción igual y de sentido opuesto."
+  ],
+  "distractors": [
+    {"option": "Los cuerpos en reposo permanecen en reposo", "why": "Eso corresponde a la primera ley de Newton, la ley de inercia."},
+    {"option": "La fuerza es proporcional a la masa únicamente", "why": "Es una versión incompleta de la segunda ley (F = m × a), que también depende de la aceleración."},
+    {"option": "La energía cinética depende del cuadrado de la velocidad", "why": "Eso es cierto (Ec = ½mv²), pero es la fórmula de la energía cinética, no la tercera ley."}
+  ],
+  "remember": "Tercera ley: si empujas, te empujan de vuelta con la misma fuerza."
+},
+{
+  "id": "PHYSICS_M_013",
+  "title": "Energía térmica",
+  "basics": "Toda la materia está formada por partículas diminutas (átomos y moléculas) que nunca están completamente quietas: vibran, giran o se desplazan. La energía asociada a ese movimiento desordenado de las partículas se llama energía térmica. La temperatura es una medida de qué tan rápido se mueven, en promedio, esas partículas: más temperatura significa partículas más agitadas. Cuando dos objetos a distinta temperatura se tocan, la energía fluye del caliente al frío como calor.",
+  "steps": [
+    "Al calentar agua en una olla, sus moléculas se mueven cada vez más rápido.",
+    "Ese aumento del movimiento de las partículas se refleja en una temperatura más alta.",
+    "La energía de ese movimiento interno es la Energía térmica."
+  ],
+  "distractors": [
+    {"option": "Energía potencial", "why": "La energía potencial depende de la posición de un objeto, como su altura, no de la agitación de sus partículas."},
+    {"option": "Energía nuclear", "why": "La energía nuclear está almacenada en el núcleo de los átomos."},
+    {"option": "Energía elástica", "why": "La energía elástica se guarda al deformar un objeto, como un resorte estirado."}
+  ],
+  "remember": "Térmica = partículas en agitación; más agitación, más temperatura."
+},
+{
+  "id": "PHYSICS_M_014",
+  "title": "Medición de voltaje",
+  "basics": "El voltaje, o diferencia de potencial, es la 'presión' eléctrica que empuja las cargas entre dos puntos de un circuito, como la diferencia de altura que hace correr el agua. Se mide en voltios (V). El instrumento para medirlo es el voltímetro, que se conecta en paralelo: sus dos puntas se colocan en los dos puntos que se quieren comparar. Una pila común tiene 1,5 V y un enchufe en Chile entrega unos 220 V.",
+  "steps": [
+    "La pregunta pide el instrumento que mide la diferencia de potencial entre dos puntos.",
+    "Si pones las puntas en los extremos de una pila, el instrumento marca aproximadamente 1,5 V.",
+    "Ese instrumento, que mide voltios, es El voltímetro."
+  ],
+  "distractors": [
+    {"option": "El amperímetro", "why": "El amperímetro mide la corriente y se conecta en serie, no la diferencia de potencial."},
+    {"option": "El ohmímetro", "why": "El ohmímetro mide la resistencia en ohmios."},
+    {"option": "El galvanómetro simple", "why": "El galvanómetro detecta corrientes muy pequeñas; puede convertirse en voltímetro agregándole una resistencia, pero solo no mide voltaje."}
+  ],
+  "remember": "Voltios → VOLTÍmetro, conectado en paralelo."
+},
+{
+  "id": "PHYSICS_M_015",
+  "title": "Espejos convexos",
+  "basics": "Un espejo refleja la luz, y su forma determina cómo se ve la imagen. Un espejo plano refleja todo del mismo tamaño. Un espejo cóncavo está curvado hacia adentro, como el interior de una cuchara, y puede agrandar las imágenes. Un espejo convexo está curvado hacia afuera, como el dorso de una cuchara: hace que las imágenes se vean más pequeñas, pero muestra una zona mucho más amplia.",
+  "steps": [
+    "En un retrovisor interesa ver la mayor parte posible de la calle detrás del auto.",
+    "El espejo convexo dispersa los rayos reflejados y 'encoge' la imagen, de modo que cabe un campo de visión mayor.",
+    "Por eso se usa el Espejo convexo, aunque los objetos se vean más lejanos de lo que están."
+  ],
+  "distractors": [
+    {"option": "Espejo cóncavo", "why": "El cóncavo concentra la luz y agranda las imágenes cercanas, como en los espejos de maquillaje; reduce el campo de visión."},
+    {"option": "Espejo plano", "why": "El espejo plano muestra los objetos a tamaño real, pero con un campo de visión limitado."},
+    {"option": "Espejo parabólico", "why": "Es un tipo de espejo cóncavo que concentra la luz en un punto, usado en telescopios y focos."}
+  ],
+  "remember": "Convexo = dorso de la cuchara: imagen más chica, pero ves más."
+},
+{
+  "id": "PHYSICS_M_016",
+  "title": "Momento lineal",
+  "basics": "El momento lineal, también llamado cantidad de movimiento, mide qué tan difícil es detener un objeto que se mueve. Se calcula multiplicando la masa por la velocidad: p = m × v. Un camión lento puede tener tanto momento como una bala rapidísima, porque uno tiene mucha masa y la otra mucha velocidad. En un sistema aislado, el momento total se conserva, lo que permite analizar choques.",
+  "steps": [
+    "Una pelota de 0,5 kg que va a 10 m/s tiene p = 0,5 kg × 10 m/s = 5 kg·m/s.",
+    "Es un producto de masa por velocidad, con unidades kg·m/s.",
+    "Esa magnitud se llama Momento lineal (cantidad de movimiento)."
+  ],
+  "distractors": [
+    {"option": "Energía cinética", "why": "La energía cinética es ½ × m × v²: usa la velocidad al cuadrado y se mide en joules."},
+    {"option": "Impulso angular", "why": "Ese término se refiere a rotaciones; el producto m × v corresponde al movimiento en línea recta."},
+    {"option": "Aceleración", "why": "La aceleración es el cambio de velocidad por segundo y no incluye la masa."}
+  ],
+  "remember": "p = m × v: masa por velocidad es el momento lineal."
+},
+{
+  "id": "PHYSICS_M_017",
+  "title": "Principio de Pascal",
+  "basics": "Un fluido incompresible es un líquido que no se puede apretar para que ocupe menos espacio, como el agua o el aceite. El principio de Pascal dice que si aplicas presión en un punto de un fluido encerrado, esa presión se transmite por igual a todo el fluido y en todas direcciones. Gracias a esto funcionan las gatas hidráulicas: una fuerza pequeña sobre un pistón chico genera una fuerza grande sobre un pistón grande. Lo mismo ocurre en los frenos de un auto.",
+  "steps": [
+    "En una prensa hidráulica, empujas con 100 N un pistón de 0,01 m²: la presión es 100 / 0,01 = 10.000 Pa.",
+    "Esa misma presión llega al pistón grande de 0,5 m², que recibe F = 10.000 × 0,5 = 5.000 N.",
+    "La presión se transmitió por igual a todo el fluido: eso es el principio de Pascal."
+  ],
+  "distractors": [
+    {"option": "El principio de Arquímedes", "why": "Arquímedes explica el empuje y la flotación de los cuerpos sumergidos."},
+    {"option": "La ley de Bernoulli", "why": "Bernoulli trata de fluidos en movimiento: donde el fluido va más rápido, la presión es menor."},
+    {"option": "La ley de Boyle", "why": "La ley de Boyle trata de gases, que sí se comprimen: a temperatura constante, más presión implica menos volumen."}
+  ],
+  "remember": "Pascal: aprietas en un punto y la presión llega igual a todas partes."
+},
+{
+  "id": "PHYSICS_H_001",
+  "title": "Principio de Bernoulli",
+  "basics": "El principio de Bernoulli describe cómo se comporta un fluido ideal (sin roce y que no se comprime) cuando se mueve. Dice que, a lo largo del flujo, la suma de la presión, la energía cinética por volumen (relacionada con la velocidad) y la energía potencial por volumen (relacionada con la altura) se mantiene constante. Es una forma de la conservación de la energía aplicada a fluidos. Una consecuencia famosa: donde el fluido va más rápido, la presión es menor, como cuando tapas parcialmente una manguera y el agua sale con más fuerza.",
+  "steps": [
+    "La ecuación es P + ½ρv² + ρgh = constante, donde ½ρv² es la energía cinética por volumen y ρgh la potencial por volumen.",
+    "Si un tubo se angosta, el agua acelera; como ½ρv² aumenta, la presión P debe disminuir para mantener la suma constante.",
+    "Este principio, que conserva la suma de energías del fluido en un flujo ideal, es el principio de Bernoulli."
+  ],
+  "distractors": [
+    {"option": "El principio de Pascal", "why": "Pascal trata de cómo se transmite la presión en un fluido en reposo y encerrado, no de fluidos en movimiento."},
+    {"option": "El principio de Arquímedes", "why": "Arquímedes describe el empuje que recibe un cuerpo sumergido, no la energía de un flujo."},
+    {"option": "La ley de continuidad", "why": "La continuidad dice que el caudal se conserva (A × v = constante); habla de masa, no de energía."}
+  ],
+  "remember": "Bernoulli: fluido más rápido, presión más baja; la energía total se conserva."
+},
+{
+  "id": "PHYSICS_H_002",
+  "title": "Equivalencia masa-energía",
+  "basics": "En 1905, Albert Einstein propuso con su teoría de la relatividad especial que la masa y la energía son dos caras de lo mismo. Su famosa ecuación E = mc² dice que la energía (E) contenida en una masa (m) es igual a esa masa multiplicada por la velocidad de la luz (c) al cuadrado. Como c es enorme, 300.000.000 m/s, una masa diminuta equivale a una cantidad gigantesca de energía. Esto explica la energía de las estrellas y de los reactores nucleares.",
+  "steps": [
+    "Tomemos 1 gramo de masa: m = 0,001 kg.",
+    "c² = (3 × 10⁸ m/s)² = 9 × 10¹⁶ m²/s².",
+    "E = 0,001 × 9 × 10¹⁶ = 9 × 10¹³ J, similar a la energía de una gran bomba atómica. La ecuación es E = mc²."
+  ],
+  "distractors": [
+    {"option": "E = mc", "why": "Le falta el cuadrado; además, sus unidades (kg·m/s) son de momento lineal, no de energía."},
+    {"option": "E = ½mv²", "why": "Es la energía cinética clásica de un objeto en movimiento, no la equivalencia masa-energía."},
+    {"option": "E = mgh", "why": "Es la energía potencial gravitatoria de un objeto a cierta altura."}
+  ],
+  "remember": "E = mc²: un poquito de masa es muchísima energía, porque c² es gigante."
+},
+{
+  "id": "PHYSICS_H_003",
+  "title": "Colisiones elásticas",
+  "basics": "Una colisión es un choque entre dos o más cuerpos. En todo choque de un sistema aislado se conserva el momento lineal total (masa por velocidad). Lo que distingue a una colisión perfectamente elástica es que, además, se conserva la energía cinética total: no se pierde nada en calor, sonido ni deformación. Es como dos bolas de billar ideales que rebotan sin perder 'energía de movimiento'. En una colisión inelástica, parte de la energía cinética se transforma en otras formas.",
+  "steps": [
+    "Una bola de billar de masa m a 2 m/s choca de frente con otra igual en reposo.",
+    "En un choque elástico, la primera se detiene y la segunda sale a 2 m/s: el momento (m × 2) se conserva.",
+    "La energía cinética antes, ½m·2² = 2m, es igual a la de después, ½m·2² = 2m: también se conserva la energía cinética."
+  ],
+  "distractors": [
+    {"option": "El calor generado", "why": "En un choque perfectamente elástico idealmente no se genera calor; el calor aparece cuando se pierde energía cinética, en choques inelásticos."},
+    {"option": "La masa en reposo solamente", "why": "La masa se conserva en cualquier choque común; lo que caracteriza al choque elástico es la energía cinética."},
+    {"option": "La energía potencial", "why": "La energía potencial depende de la posición; en un choque se analiza la energía cinética antes y después."}
+  ],
+  "remember": "Elástico = rebota sin pérdidas: se conservan el momento Y la energía cinética."
+},
+{
+  "id": "PHYSICS_H_004",
+  "title": "Refracción de la luz",
+  "basics": "La luz viaja a distintas velocidades según el material: más rápido en el aire, más lento en el agua o el vidrio. La densidad óptica, medida por el índice de refracción, indica cuánto frena un material a la luz. Cuando la luz pasa de un medio a otro de forma inclinada, cambia de velocidad y eso hace que se desvíe: a ese fenómeno se le llama refracción. Es como un auto que pasa del asfalto al barro con una rueda primero: esa rueda se frena antes y el auto gira.",
+  "steps": [
+    "Un lápiz metido en un vaso con agua parece quebrado en la superficie.",
+    "La luz que viene del lápiz pasa del agua (n ≈ 1,33) al aire (n ≈ 1,00), cambia de velocidad y se desvía.",
+    "Ese cambio de dirección al pasar de un medio a otro es La refracción."
+  ],
+  "distractors": [
+    {"option": "La reflexión", "why": "En la reflexión la luz rebota en una superficie y vuelve al mismo medio, como en un espejo."},
+    {"option": "La difracción", "why": "La difracción es cuando una onda se abre al pasar por una rendija o rodear un obstáculo."},
+    {"option": "La polarización", "why": "La polarización se refiere a la orientación de la vibración de la luz, no a su desvío entre medios."}
+  ],
+  "remember": "Refracción = la luz se 'quiebra' al cambiar de medio, como el lápiz en el vaso."
+},
+{
+  "id": "PHYSICS_H_005",
+  "title": "Capacitancia",
+  "basics": "Un capacitor (o condensador) es un componente eléctrico que guarda carga eléctrica en dos placas separadas por un aislante, como un pequeño depósito de electricidad que se llena y se vacía muy rápido. La capacitancia mide cuánta carga puede guardar por cada voltio aplicado: C = Q / V. En el Sistema Internacional se mide en faradios (F), en honor a Michael Faraday. Un faradio es enorme, por eso en la práctica se usan microfaradios (µF) o nanofaradios (nF).",
+  "steps": [
+    "Un capacitor que guarda 0,002 C de carga cuando se le aplican 10 V tiene C = 0,002 / 10 = 0,0002 F.",
+    "Es decir, 200 µF, una unidad derivada del faradio.",
+    "Por lo tanto, la capacitancia se mide en Faradio."
+  ],
+  "distractors": [
+    {"option": "Henrio", "why": "El henrio mide la inductancia, propia de las bobinas."},
+    {"option": "Ohmio", "why": "El ohmio mide la resistencia eléctrica."},
+    {"option": "Tesla", "why": "El tesla mide la intensidad del campo magnético."}
+  ],
+  "remember": "Capacitor → Faradio; bobina → Henrio."
+},
+{
+  "id": "PHYSICS_H_006",
+  "title": "Ley de Boyle",
+  "basics": "Un gas encerrado ejerce presión porque sus partículas chocan contra las paredes del recipiente. Si reduces el volumen del recipiente sin cambiar la temperatura, las partículas tienen menos espacio y chocan más seguido, por lo que la presión aumenta. La ley de Boyle dice que, a temperatura constante, presión y volumen son inversamente proporcionales: P × V = constante. Lo notas al apretar una jeringa tapada: cuesta cada vez más.",
+  "steps": [
+    "Un gas ocupa 4 L a una presión de 1 atm.",
+    "Si lo comprimes a 2 L a la misma temperatura: P₂ = (1 atm × 4 L) / 2 L = 2 atm.",
+    "La mitad de volumen da el doble de presión: relación inversa, que es la ley de Boyle."
+  ],
+  "distractors": [
+    {"option": "La ley de Charles", "why": "La ley de Charles relaciona volumen y temperatura a presión constante: más temperatura, más volumen."},
+    {"option": "La ley de Gay-Lussac", "why": "La ley de Gay-Lussac relaciona presión y temperatura a volumen constante."},
+    {"option": "La ley de Avogadro", "why": "La ley de Avogadro relaciona el volumen con la cantidad de gas (moles)."}
+  ],
+  "remember": "Boyle: aprietas el gas (menos volumen) y sube la presión; P × V se mantiene."
+},
+{
+  "id": "PHYSICS_H_007",
+  "title": "Principio de incertidumbre",
+  "basics": "En el mundo de las partículas diminutas, como los electrones, las reglas son distintas a las del mundo cotidiano. El principio de incertidumbre de Heisenberg, formulado en 1927, dice que no se puede conocer con precisión absoluta, al mismo tiempo, la posición y el momento (masa por velocidad) de una partícula. Mientras más exactamente se conoce una, más incierta es la otra. No se debe a instrumentos imperfectos: es una propiedad fundamental de la naturaleza.",
+  "steps": [
+    "El principio se expresa como Δx × Δp ≥ ħ/2, donde Δx es la incertidumbre en la posición y Δp en el momento.",
+    "Si Δx se hace muy pequeño (sabes muy bien dónde está), Δp debe crecer para que el producto no baje de ħ/2.",
+    "Por eso no se pueden conocer ambos con precisión absoluta: es el principio de incertidumbre de Heisenberg."
+  ],
+  "distractors": [
+    {"option": "El principio de exclusión de Pauli", "why": "Pauli establece que dos electrones de un átomo no pueden tener el mismo estado cuántico."},
+    {"option": "El principio de complementariedad", "why": "Bohr lo propuso para decir que onda y partícula son descripciones complementarias, no sobre la precisión de posición y momento."},
+    {"option": "El teorema de Bell", "why": "El teorema de Bell trata del entrelazamiento cuántico y de las correlaciones entre partículas distantes."}
+  ],
+  "remember": "Heisenberg: cuanto mejor sabes dónde está, peor sabes cómo se mueve."
+},
+{
+  "id": "PHYSICS_H_008",
+  "title": "Fuerza centrífuga",
+  "basics": "Un sistema de referencia es el 'punto de vista' desde donde se observa el movimiento. Cuando ese punto de vista gira, como en un carrusel, aparecen fuerzas que no son producidas por ningún objeto: se llaman fuerzas ficticias. La fuerza centrífuga es la que, desde dentro del sistema que gira, parece empujarte hacia afuera, alejándote del eje de rotación. En realidad, es tu inercia tratando de seguir en línea recta mientras el sistema te obliga a girar.",
+  "steps": [
+    "En un auto que dobla rápido una curva, sientes que algo te empuja hacia el lado de afuera.",
+    "Visto desde la calle, nadie te empuja: tu cuerpo tiende a seguir derecho y el auto lo obliga a girar con la fuerza centrípeta, dirigida hacia adentro.",
+    "Esa fuerza aparente hacia afuera, que solo existe desde el sistema que gira, es La fuerza centrífuga."
+  ],
+  "distractors": [
+    {"option": "La fuerza centrípeta", "why": "La centrípeta es una fuerza real que apunta hacia el centro del giro, no hacia afuera."},
+    {"option": "La fuerza de Coriolis", "why": "Coriolis también es ficticia, pero desvía lateralmente a los objetos que se mueven dentro del sistema giratorio; no los aleja del eje."},
+    {"option": "La fuerza normal", "why": "La normal es una fuerza real que ejerce una superficie, perpendicular a ella, sobre un objeto apoyado."}
+  ],
+  "remember": "Centrífuga = 'huye del centro', pero es ficticia; centrípeta = 'busca el centro' y es real."
+},
+{
+  "id": "PHYSICS_H_009",
+  "title": "Segunda ley termodinámica",
+  "basics": "La termodinámica estudia el calor, la energía y sus transformaciones. La entropía es una medida del desorden de un sistema, o, más precisamente, de cuántas maneras pueden organizarse sus partículas. La segunda ley de la termodinámica dice que en un sistema aislado la entropía total nunca disminuye: tiende a aumentar o, en el caso ideal, se mantiene igual. Por eso un vaso que se rompe no se arma solo y un café caliente se enfría hasta igualar la temperatura de la habitación.",
+  "steps": [
+    "Si pones un cubo de hielo en agua caliente dentro de un termo aislado, el calor pasa del agua al hielo.",
+    "Al final todo queda a una temperatura intermedia, y nunca ocurre espontáneamente lo contrario: la entropía total aumentó.",
+    "La ley que dice que la entropía de un sistema aislado no disminuye es la segunda ley de la termodinámica."
+  ],
+  "distractors": [
+    {"option": "La primera ley de la termodinámica", "why": "La primera ley es la conservación de la energía: la energía se transforma, pero no se crea ni se destruye."},
+    {"option": "La tercera ley de la termodinámica", "why": "La tercera ley dice que la entropía de un cristal perfecto tiende a cero al acercarse al cero absoluto."},
+    {"option": "La ley cero de la termodinámica", "why": "La ley cero dice que si dos cuerpos están en equilibrio térmico con un tercero, lo están entre sí; es la base de los termómetros."}
+  ],
+  "remember": "Segunda ley: el desorden (entropía) de un sistema aislado solo crece o se mantiene."
+},
+{
+  "id": "PHYSICS_H_010",
+  "title": "Inductancia",
+  "basics": "Una bobina es un cable enrollado en espiral. Cuando la corriente que pasa por ella cambia, la bobina genera un voltaje que se opone a ese cambio, como un volante pesado que se resiste a acelerar o frenar. Esta propiedad se llama inductancia. En el Sistema Internacional se mide en henrios (H), en honor al físico estadounidense Joseph Henry. Una bobina tiene 1 H si un cambio de 1 amperio por segundo induce 1 voltio.",
+  "steps": [
+    "Si en una bobina la corriente cambia 2 A por segundo y aparece un voltaje de 4 V, su inductancia es L = 4 V / (2 A/s) = 2 H.",
+    "La unidad de esa magnitud es el henrio.",
+    "Por lo tanto, la inductancia se mide en Henrio."
+  ],
+  "distractors": [
+    {"option": "Faradio", "why": "El faradio mide capacitancia, propia de los capacitores."},
+    {"option": "Weber", "why": "El weber mide flujo magnético; de hecho, 1 henrio equivale a 1 weber por amperio."},
+    {"option": "Tesla", "why": "El tesla mide la intensidad del campo magnético (densidad de flujo)."}
+  ],
+  "remember": "Inductancia de bobinas → Henrio, por Joseph Henry."
+},
+{
+  "id": "PHYSICS_H_011",
+  "title": "Inducción electromagnética",
+  "basics": "La electricidad y el magnetismo están íntimamente relacionados. En 1831, Michael Faraday descubrió que si el campo magnético que atraviesa un circuito cambia (por ejemplo, al acercar o alejar un imán de una bobina), aparece un voltaje que puede producir corriente. A este fenómeno se le llama inducción electromagnética, y lo describe la ley de Faraday. Es el principio con que funcionan los generadores de las centrales eléctricas y los cargadores inalámbricos.",
+  "steps": [
+    "Si mueves un imán dentro de una bobina conectada a un medidor, la aguja se mueve.",
+    "Cuando el imán se queda quieto, la corriente desaparece: solo hay corriente mientras el campo magnético cambia.",
+    "Ese fenómeno es La inducción electromagnética (ley de Faraday)."
+  ],
+  "distractors": [
+    {"option": "El efecto fotoeléctrico", "why": "En el efecto fotoeléctrico, la luz arranca electrones de un metal; no involucra campos magnéticos variables."},
+    {"option": "El efecto Joule", "why": "El efecto Joule es el calentamiento de un conductor cuando pasa corriente por él."},
+    {"option": "La polarización eléctrica", "why": "La polarización eléctrica es la separación de cargas dentro de un material por un campo eléctrico, no la generación de corriente por magnetismo."}
+  ],
+  "remember": "Faraday: imán que se mueve en una bobina = corriente eléctrica."
+},
+{
+  "id": "PHYSICS_H_012",
+  "title": "Partículas mediadoras",
+  "basics": "Según el modelo estándar de la física de partículas, las fuerzas fundamentales se transmiten mediante el intercambio de partículas llamadas bosones mediadores. Es como dos patinadores que se lanzan una pelota: al intercambiarla, se empujan entre sí. Cada fuerza tiene su mediador: el gluón para la fuerza nuclear fuerte, los bosones W y Z para la débil, y el fotón para la electromagnética. El fotón es también la partícula de la luz, sin masa ni carga.",
+  "steps": [
+    "Dos electrones se repelen por la fuerza electromagnética.",
+    "Según el modelo estándar, esa repulsión ocurre porque intercambian fotones (virtuales).",
+    "Por lo tanto, la mediadora de la fuerza electromagnética es El fotón."
+  ],
+  "distractors": [
+    {"option": "El gluón", "why": "El gluón media la fuerza nuclear fuerte, que une a los quarks dentro de protones y neutrones."},
+    {"option": "El bosón W", "why": "Los bosones W (y Z) median la fuerza nuclear débil, responsable de ciertas desintegraciones radiactivas."},
+    {"option": "El bosón de Higgs", "why": "El bosón de Higgs está asociado al campo que da masa a las partículas, no media la fuerza electromagnética."}
+  ],
+  "remember": "Electromagnetismo → fotón; fuerte → gluón; débil → W y Z."
+},
+{
+  "id": "PHYSICS_H_013",
+  "title": "Momento de inercia",
+  "basics": "La masa mide cuánto le cuesta a un objeto cambiar su movimiento en línea recta. Para los giros existe algo equivalente: el momento de inercia, que mide cuánto le cuesta a un objeto empezar a girar, girar más rápido o detenerse. No depende solo de la masa, sino de cómo está distribuida respecto al eje de giro: mientras más lejos del eje está la masa, mayor es el momento de inercia. Por eso una patinadora gira más rápido cuando recoge los brazos.",
+  "steps": [
+    "Para una masa puntual m a una distancia r del eje, I = m × r².",
+    "Una masa de 2 kg a 1 m del eje da I = 2 kg·m²; si está a 2 m, I = 2 × 2² = 8 kg·m², cuatro veces más difícil de hacer girar.",
+    "Esta magnitud, que en la rotación cumple el papel de la masa, es El momento de inercia."
+  ],
+  "distractors": [
+    {"option": "El momento lineal", "why": "El momento lineal es masa por velocidad, propio del movimiento en línea recta."},
+    {"option": "El torque", "why": "El torque es la 'fuerza de giro' que hace rotar algo; es el análogo de la fuerza, no de la masa."},
+    {"option": "El momento angular", "why": "El momento angular es el análogo rotacional del momento lineal (I × ω), no de la masa."}
+  ],
+  "remember": "Momento de inercia = la 'masa' de los giros: más masa lejos del eje, más cuesta girar."
+},
+{
+  "id": "PHYSICS_H_014",
+  "title": "Doble rendija",
+  "basics": "Las ondas, como las olas del agua, pueden superponerse: donde dos crestas coinciden se refuerzan y donde una cresta coincide con un valle se anulan. Esto se llama interferencia y produce un patrón de franjas. En 1801, Thomas Young hizo pasar luz por dos rendijas muy finas y obtuvo en una pantalla franjas claras y oscuras: la luz se comportaba como una onda. Más tarde, el experimento se repitió enviando un fotón (o electrón) a la vez, y el patrón seguía formándose punto por punto, mostrando que la luz tiene naturaleza dual: llega como partícula, pero se distribuye como onda.",
+  "steps": [
+    "La luz atraviesa dos rendijas cercanas y llega a una pantalla.",
+    "En vez de dos franjas, aparecen muchas franjas alternadas claras y oscuras: un patrón de interferencia, típico de las ondas.",
+    "Con fotones individuales, cada uno deja un punto, pero juntos forman el mismo patrón: es el experimento de la doble rendija."
+  ],
+  "distractors": [
+    {"option": "El experimento de Michelson-Morley", "why": "Michelson-Morley buscó el 'éter' midiendo la velocidad de la luz en distintas direcciones y no lo encontró."},
+    {"option": "El experimento de Millikan", "why": "Millikan midió la carga del electrón usando gotitas de aceite."},
+    {"option": "El experimento de Rutherford", "why": "Rutherford bombardeó una lámina de oro con partículas alfa y descubrió el núcleo atómico."}
+  ],
+  "remember": "Doble rendija = franjas de interferencia: la luz se comporta como onda y como partícula."
+},
+{
+  "id": "PHYSICS_H_015",
+  "title": "Fuerza de Lorentz",
+  "basics": "Una partícula con carga eléctrica, como un electrón, siente fuerzas cuando está en presencia de campos eléctricos y magnéticos. El campo eléctrico la empuja aunque esté quieta; el campo magnético solo la afecta si se mueve, y la empuja de forma perpendicular a su movimiento. La suma de ambos efectos se llama fuerza de Lorentz, en honor a Hendrik Lorentz. Gracias a ella funcionan los motores eléctricos y los aceleradores de partículas.",
+  "steps": [
+    "La fórmula es F = q × (E + v × B), donde q es la carga, E el campo eléctrico, v la velocidad y B el campo magnético.",
+    "El término qE es la parte eléctrica y el término q(v × B) es la parte magnética.",
+    "La fuerza total que combina ambas es La fuerza de Lorentz."
+  ],
+  "distractors": [
+    {"option": "La fuerza de Coulomb", "why": "Coulomb describe solo la fuerza eléctrica entre cargas, sin la parte magnética."},
+    {"option": "La fuerza de Ampère", "why": "La ley de fuerza de Ampère describe la fuerza magnética entre cables con corriente."},
+    {"option": "La fuerza de Faraday", "why": "Faraday es conocido por la inducción electromagnética; no hay una fuerza total sobre cargas con su nombre."}
+  ],
+  "remember": "Lorentz = eléctrica + magnética: F = q(E + v × B)."
+},
+{
+  "id": "PHYSICS_H_016",
+  "title": "Conservación del momento angular",
+  "basics": "El momento angular es la 'cantidad de giro' de un objeto, y depende de cuánto le cuesta girar (su momento de inercia, I) y de qué tan rápido gira (su velocidad angular, ω): L = I × ω. Un torque es una fuerza que tiende a hacer girar o frenar un objeto. Si sobre un sistema no actúa ningún torque externo, su momento angular total se conserva, es decir, se mantiene constante. Por eso, si el objeto cambia su forma, su velocidad de giro se ajusta para compensar.",
+  "steps": [
+    "Una patinadora gira con los brazos abiertos: I grande, ω pequeña.",
+    "Al recoger los brazos, su I disminuye, por ejemplo a la mitad; como L = I × ω debe mantenerse, ω se duplica y gira más rápido.",
+    "Esa magnitud que se mantiene sin torques externos es El momento angular."
+  ],
+  "distractors": [
+    {"option": "La energía potencial", "why": "La energía potencial depende de la posición y no se conserva por sí sola; la condición de 'sin torques' corresponde al momento angular."},
+    {"option": "El momento lineal solamente", "why": "El momento lineal se conserva cuando no hay fuerzas externas, y se refiere al movimiento en línea recta, no a la rotación."},
+    {"option": "La masa solamente", "why": "La masa se conserva en casi todos los procesos, pero no es la magnitud ligada a la rotación y a la ausencia de torques."}
+  ],
+  "remember": "Sin torques externos, L = I × ω se mantiene: brazos adentro, giro más rápido."
+}
+]

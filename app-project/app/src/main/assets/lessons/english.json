@@ -1,0 +1,804 @@
+[
+  {
+    "id": "ENGLISH_E_001",
+    "title": "Sinónimos",
+    "basics": "Un sinónimo es una palabra que significa lo mismo, o casi lo mismo, que otra. Por ejemplo, en español “contento” y “alegre” son sinónimos. En inglés pasa igual: hay varias palabras para expresar una misma idea. Conocer sinónimos te ayuda a entender textos y a no repetir siempre la misma palabra.",
+    "steps": [
+      "La palabra “happy” significa “feliz” o “contento”.",
+      "Revisamos cada opción: “joyful” significa “alegre, lleno de alegría”.",
+      "Como “joyful” expresa la misma idea que “happy”, la respuesta correcta es “Joyful”."
+    ],
+    "distractors": [
+      {"option": "Angry", "why": "“Angry” significa “enojado”, una emoción distinta a estar feliz."},
+      {"option": "Tired", "why": "“Tired” significa “cansado”, que describe falta de energía, no felicidad."},
+      {"option": "Hungry", "why": "“Hungry” significa “con hambre”, una sensación física que no tiene que ver con la alegría."}
+    ],
+    "remember": "“Joy” es “alegría”, así que “joyful” es “lleno de alegría”, igual que “happy”."
+  },
+  {
+    "id": "ENGLISH_E_002",
+    "title": "Pasado simple irregular",
+    "basics": "El pasado simple (simple past) se usa en inglés para hablar de acciones que ya terminaron en un momento del pasado. En la mayoría de los verbos se forma agregando “-ed”, como “play” → “played”. Pero hay verbos irregulares que cambian de forma completa, y hay que aprenderlos de memoria. Palabras como “yesterday” (ayer) o “last week” (la semana pasada) son pistas de que la oración está en pasado.",
+    "steps": [
+      "La palabra “yesterday” (ayer) indica que la acción ocurrió en el pasado.",
+      "El verbo es “go” (ir), que es irregular: su pasado no es “goed”, sino “went”.",
+      "Por eso la oración correcta es “Yesterday, she went to the market”."
+    ],
+    "distractors": [
+      {"option": "go", "why": "“Go” es la forma base en presente, y no concuerda con “yesterday”."},
+      {"option": "goes", "why": "“Goes” es presente simple para he/she/it, pero la oración habla de ayer."},
+      {"option": "going", "why": "“Going” es la forma -ing y necesita un verbo auxiliar como “was” para formar una oración correcta."}
+    ],
+    "remember": "Go → went → gone: el pasado de “go” es “went”, sin “-ed”."
+  },
+  {
+    "id": "ENGLISH_E_003",
+    "title": "Antónimos",
+    "basics": "Un antónimo es una palabra que significa lo contrario de otra. Por ejemplo, en español “día” y “noche” o “subir” y “bajar” son antónimos. Para encontrar el antónimo de un adjetivo, piensa en la cualidad opuesta en la misma escala. Si algo es muy grande, su opuesto es algo muy pequeño.",
+    "steps": [
+      "“Big” significa “grande”.",
+      "Buscamos la palabra que signifique lo contrario: “pequeño”.",
+      "“Small” significa “pequeño”, por lo tanto es el antónimo de “big”."
+    ],
+    "distractors": [
+      {"option": "Huge", "why": "“Huge” significa “enorme”, es casi un sinónimo de “big”, no su opuesto."},
+      {"option": "Tall", "why": "“Tall” significa “alto” y habla de altura, no de lo contrario de grande."},
+      {"option": "Wide", "why": "“Wide” significa “ancho”, también describe tamaño pero no es lo opuesto de “big”."}
+    ],
+    "remember": "Big ↔ small: grande ↔ pequeño."
+  },
+  {
+    "id": "ENGLISH_E_004",
+    "title": "Plurales irregulares",
+    "basics": "En inglés, la mayoría de los sustantivos forman el plural agregando “-s”, como “cat” → “cats”. Sin embargo, algunos sustantivos son irregulares y cambian de forma, como “man” → “men” o “foot” → “feet”. Estos plurales no siguen la regla y hay que memorizarlos. Un plural irregular nunca lleva además una “-s” extra.",
+    "steps": [
+      "“Child” significa “niño” o “niña”.",
+      "Es un sustantivo irregular: su plural no se forma con “-s”.",
+      "El plural correcto es “children” (niños)."
+    ],
+    "distractors": [
+      {"option": "Childs", "why": "Aplica la regla general de agregar “-s”, pero “child” es irregular."},
+      {"option": "Childes", "why": "Agrega “-es”, terminación que no existe para esta palabra."},
+      {"option": "Childrens", "why": "“Children” ya es plural, así que agregarle “-s” es un error doble."}
+    ],
+    "remember": "Un niño es “child”; varios niños son “children”, sin “s” al final."
+  },
+  {
+    "id": "ENGLISH_E_005",
+    "title": "Vocabulario de lugares",
+    "basics": "Cada lugar de una ciudad tiene un nombre en inglés según lo que se hace allí. Aprender este vocabulario te permite pedir indicaciones o entender carteles cuando viajas. Muchas palabras parecen similares al español, pero algunas engañan: son los llamados “falsos amigos”. Por ejemplo, “library” se parece a “librería”, pero no significa lo mismo.",
+    "steps": [
+      "La pregunta busca el lugar donde se pueden pedir libros prestados gratis.",
+      "En español ese lugar se llama “biblioteca”.",
+      "En inglés, biblioteca se dice “library”, así que esa es la respuesta."
+    ],
+    "distractors": [
+      {"option": "Bakery", "why": "“Bakery” es una panadería, donde se compra pan."},
+      {"option": "Pharmacy", "why": "“Pharmacy” es una farmacia, donde se compran medicamentos."},
+      {"option": "Garage", "why": "“Garage” es un garaje o taller, donde se guardan o reparan autos."}
+    ],
+    "remember": "Ojo con el falso amigo: “library” es biblioteca; librería se dice “bookstore”."
+  },
+  {
+    "id": "ENGLISH_E_006",
+    "title": "Modismos (idioms)",
+    "basics": "Un modismo o “idiom” es una expresión cuyo significado no se puede deducir traduciendo palabra por palabra. Por ejemplo, en español “estar en las nubes” no significa estar flotando en el cielo, sino estar distraído. En inglés hay muchos modismos de uso diario. Para entenderlos hay que aprender su significado figurado completo.",
+    "steps": [
+      "Literalmente, “it's raining cats and dogs” sería “están lloviendo gatos y perros”.",
+      "Como es un modismo, no se interpreta de forma literal.",
+      "Su significado figurado es que está lloviendo muchísimo, como cuando en español decimos “llueve a cántaros”."
+    ],
+    "distractors": [
+      {"option": "Animals are falling from the sky", "why": "Es la interpretación literal, pero los modismos tienen un sentido figurado."},
+      {"option": "It is a sunny day", "why": "La expresión habla de lluvia, no de un día soleado."},
+      {"option": "It is raining lightly", "why": "Es lo contrario: la expresión indica lluvia muy intensa, no suave."}
+    ],
+    "remember": "“Raining cats and dogs” = llover a cántaros."
+  },
+  {
+    "id": "ENGLISH_E_007",
+    "title": "Artículos a / an",
+    "basics": "En inglés, “a” y “an” son artículos indefinidos, equivalentes a “un” o “una”. Se usan para hablar de una cosa cualquiera, no de una específica. La elección depende del sonido con que empieza la palabra siguiente: “a” antes de sonido consonante (a dog) y “an” antes de sonido vocal (an egg). Lo que importa es el sonido, no la letra: se dice “an hour” porque la “h” no suena.",
+    "steps": [
+      "La palabra que sigue es “apple” (manzana), que comienza con sonido vocal /æ/.",
+      "Se habla de una manzana cualquiera, así que va un artículo indefinido.",
+      "Antes de sonido vocal se usa “an”: “She ate an apple for breakfast”."
+    ],
+    "distractors": [
+      {"option": "a", "why": "“A” se usa antes de sonido consonante, y “apple” empieza con sonido vocal."},
+      {"option": "the", "why": "“The” se usa para algo específico ya conocido, y aquí se habla de una manzana cualquiera."},
+      {"option": "no article needed", "why": "“Apple” es un sustantivo contable en singular, por lo que necesita un artículo."}
+    ],
+    "remember": "Sonido vocal → “an” (an apple); sonido consonante → “a” (a banana)."
+  },
+  {
+    "id": "ENGLISH_E_008",
+    "title": "Antónimos de temperatura",
+    "basics": "Un antónimo es la palabra que expresa lo contrario de otra. Con la temperatura hay una escala: “hot” (caliente), “warm” (tibio), “mild” (templado), “cool” (fresco) y “cold” (frío). El antónimo directo de un extremo es el otro extremo de la escala. Por ejemplo, lo opuesto de un café muy caliente es un helado muy frío.",
+    "steps": [
+      "“Hot” significa “caliente” o “caluroso”, un extremo de la escala.",
+      "Su opuesto es el otro extremo: “frío”.",
+      "“Cold” significa “frío”, por lo tanto es el antónimo de “hot”."
+    ],
+    "distractors": [
+      {"option": "Warm", "why": "“Warm” significa “tibio” o “cálido”, está cerca de “hot”, no en el lado opuesto."},
+      {"option": "Mild", "why": "“Mild” significa “templado” o “suave”, un punto intermedio, no el contrario."},
+      {"option": "Humid", "why": "“Humid” significa “húmedo” y describe la humedad del aire, no la temperatura."}
+    ],
+    "remember": "Hot ↔ cold: caliente ↔ frío."
+  },
+  {
+    "id": "ENGLISH_E_009",
+    "title": "Traducción de sustantivos",
+    "basics": "Traducir es pasar una palabra de un idioma a otro conservando su significado. Los sustantivos son palabras que nombran cosas, personas, animales o lugares. Muchos objetos de la vida diaria tienen nombres en inglés muy distintos a los del español, así que conviene memorizarlos. Por ejemplo, “mesa” se dice “table” y “puerta” se dice “door”.",
+    "steps": [
+      "“Casa” es el lugar donde vive una persona.",
+      "En inglés, “casa” se traduce como “house” (también “home” cuando se refiere al hogar).",
+      "Por eso la respuesta correcta es “House”."
+    ],
+    "distractors": [
+      {"option": "Car", "why": "“Car” significa “auto” o “carro”, no “casa”."},
+      {"option": "Horse", "why": "“Horse” significa “caballo”."},
+      {"option": "Chair", "why": "“Chair” significa “silla”."}
+    ],
+    "remember": "Casa = “house”; car = auto, horse = caballo, chair = silla."
+  },
+  {
+    "id": "ENGLISH_E_010",
+    "title": "Presente simple: tercera persona",
+    "basics": "El presente simple (simple present) se usa para hábitos, rutinas y hechos generales, como “I walk to work every day”. Su regla clave es que, con los sujetos he, she o it (tercera persona singular), el verbo lleva una “-s” o “-es” al final. Así, “I play” pasa a “she plays”. Algunos verbos terminados en -o, como “go” y “do”, agregan “-es”: “goes”, “does”.",
+    "steps": [
+      "“Every day” (todos los días) indica una rutina, así que usamos presente simple.",
+      "El sujeto es “he”, tercera persona singular, por lo que el verbo necesita “-s/-es”.",
+      "“Go” termina en “o”, así que agrega “-es”: “He goes to school every day”."
+    ],
+    "distractors": [
+      {"option": "go", "why": "Le falta la terminación “-es” obligatoria con he/she/it."},
+      {"option": "going", "why": "La forma -ing necesita un auxiliar (“is going”) y no expresa rutina."},
+      {"option": "gone", "why": "“Gone” es el participio pasado y requiere “has” o “have” delante."}
+    ],
+    "remember": "He, she, it → el verbo en presente lleva “s”: he goes, she plays, it works."
+  },
+  {
+    "id": "ENGLISH_E_011",
+    "title": "Sinónimos de velocidad",
+    "basics": "Los sinónimos son palabras con significado igual o muy parecido. Para describir velocidad, en inglés existen varias palabras: “fast”, “quick” y “rapid” expresan rapidez, mientras que “slow” expresa lentitud. Identificar sinónimos te permite entender mejor un texto aunque usen palabras distintas. Por ejemplo, “a fast car” y “a quick car” describen ambos un auto rápido.",
+    "steps": [
+      "“Fast” significa “rápido”.",
+      "Buscamos otra palabra que también signifique “rápido”.",
+      "“Quick” significa “rápido, veloz”, así que es el sinónimo correcto."
+    ],
+    "distractors": [
+      {"option": "Slow", "why": "“Slow” significa “lento”, es el antónimo de “fast”."},
+      {"option": "Lazy", "why": "“Lazy” significa “flojo” o “perezoso”, describe actitud, no velocidad."},
+      {"option": "Heavy", "why": "“Heavy” significa “pesado” y habla de peso, no de rapidez."}
+    ],
+    "remember": "Fast = quick = rápido; lo contrario es “slow”."
+  },
+  {
+    "id": "ENGLISH_E_012",
+    "title": "Comprensión lectora: causa",
+    "basics": "La comprensión lectora es la habilidad de entender lo que dice un texto. Una pregunta común es identificar la causa de algo, es decir, por qué ocurrió. En inglés, palabras como “so” (así que, por eso) y “because” (porque) conectan causas con consecuencias. Por ejemplo, en “It rained, so we stayed home”, la lluvia es la causa de quedarse en casa.",
+    "steps": [
+      "El texto dice: “Maria woke up late, so she skipped breakfast”.",
+      "La palabra “so” indica que lo que viene antes es la causa de lo que viene después.",
+      "Lo que viene antes es “she woke up late” (se despertó tarde): esa es la razón por la que no desayunó."
+    ],
+    "distractors": [
+      {"option": "She was not hungry", "why": "El texto nunca menciona que no tuviera hambre."},
+      {"option": "She does not like breakfast", "why": "El texto no dice nada sobre sus gustos; se lo saltó por falta de tiempo."},
+      {"option": "The bus was late", "why": "El texto no dice que el bus se atrasara; ella corrió para alcanzarlo."}
+    ],
+    "remember": "En inglés, lo que va antes de “so” es la causa y lo que va después es la consecuencia."
+  },
+  {
+    "id": "ENGLISH_E_013",
+    "title": "Comparativos irregulares",
+    "basics": "Los comparativos sirven para comparar dos cosas, como “más alto que”. En inglés, los adjetivos cortos agregan “-er” (tall → taller) y los largos usan “more” (beautiful → more beautiful). Algunos adjetivos son irregulares y cambian por completo: “good” → “better” → “best” y “bad” → “worse” → “worst”. El superlativo (“el mejor”) es otra forma distinta del comparativo.",
+    "steps": [
+      "“Good” significa “bueno”.",
+      "Es irregular: su comparativo no se forma con “-er” ni con “more”.",
+      "El comparativo de “good” es “better” (mejor), como en “This book is better than that one”."
+    ],
+    "distractors": [
+      {"option": "Gooder", "why": "Aplica la regla de “-er”, pero “good” es irregular y esa palabra no existe."},
+      {"option": "More good", "why": "“More” se usa con adjetivos largos, no con “good”, que tiene forma irregular."},
+      {"option": "Best", "why": "“Best” es el superlativo (“el mejor”), no el comparativo."}
+    ],
+    "remember": "Good → better → best (bueno → mejor → el mejor)."
+  },
+  {
+    "id": "ENGLISH_E_014",
+    "title": "Vocabulario de profesiones",
+    "basics": "Las profesiones son los trabajos que realizan las personas. En inglés, cada profesión tiene su nombre, y conocerlas te permite describir a las personas y sus actividades. Por ejemplo, “firefighter” es bombero y “chef” es cocinero. Para identificar una profesión, fíjate en qué hace la persona y dónde trabaja.",
+    "steps": [
+      "La persona descrita trata a enfermos en un hospital.",
+      "En español, esa profesión es “médico” o “doctor”.",
+      "En inglés se dice “doctor”, así que esa es la respuesta."
+    ],
+    "distractors": [
+      {"option": "Teacher", "why": "“Teacher” es profesor, que enseña en una escuela."},
+      {"option": "Lawyer", "why": "“Lawyer” es abogado, que trabaja con leyes y juicios."},
+      {"option": "Driver", "why": "“Driver” es conductor, que maneja vehículos."}
+    ],
+    "remember": "Doctor = médico; teacher = profesor; lawyer = abogado; driver = conductor."
+  },
+  {
+    "id": "ENGLISH_E_015",
+    "title": "Modismo “break the ice”",
+    "basics": "Un modismo es una frase con un significado figurado distinto al de sus palabras por separado. En situaciones sociales, cuando las personas no se conocen, suele haber tensión o silencio incómodo. En inglés se compara esa tensión con el “hielo”, y romperlo significa hacer que el ambiente se relaje. En español decimos algo muy parecido: “romper el hielo”.",
+    "steps": [
+      "Literalmente, “break the ice” es “romper el hielo”.",
+      "En sentido figurado, el “hielo” es la incomodidad entre personas que no se conocen.",
+      "Por eso, quien rompe el hielo inicia una conversación para aliviar la tensión."
+    ],
+    "distractors": [
+      {"option": "Literally breaking ice cubes", "why": "Es la lectura literal, pero se trata de un modismo con sentido figurado."},
+      {"option": "Leaving the party early", "why": "Irse temprano no tiene relación con romper el hielo."},
+      {"option": "Arguing with someone", "why": "Discutir aumenta la tensión, que es lo contrario de romper el hielo."}
+    ],
+    "remember": "“Break the ice” = romper el hielo: iniciar la conversación para que todos se relajen."
+  },
+  {
+    "id": "ENGLISH_E_016",
+    "title": "Presente continuo",
+    "basics": "El presente continuo (present continuous) describe acciones que están ocurriendo justo ahora. Se forma con el verbo “to be” en presente (am, is, are) más el verbo con “-ing”. Por ejemplo, “She is eating” significa “Ella está comiendo”. Expresiones como “right now” o “at the moment” son pistas de que se usa este tiempo.",
+    "steps": [
+      "“Right now” (ahora mismo) indica una acción en progreso, así que usamos presente continuo.",
+      "Con el sujeto “I”, el verbo “to be” es “am”.",
+      "Agregamos el verbo con -ing: “I am reading a book”."
+    ],
+    "distractors": [
+      {"option": "read", "why": "Es presente simple, que se usa para hábitos, no para lo que pasa en este momento."},
+      {"option": "reads", "why": "Es presente simple de tercera persona, y además no concuerda con “I”."},
+      {"option": "readed", "why": "No existe: “read” es irregular y su pasado se escribe igual, “read”."}
+    ],
+    "remember": "Ahora mismo = am/is/are + verbo-ing (I am reading)."
+  },
+  {
+    "id": "ENGLISH_E_017",
+    "title": "Vocabulario de animales",
+    "basics": "Los nombres de animales son parte del vocabulario básico de cualquier idioma. En inglés, los animales domésticos más comunes son “dog” (perro), “cat” (gato), “bird” (pájaro) y “fish” (pez). Conocerlos te ayuda a entender cuentos, canciones y conversaciones cotidianas. Una forma de recordarlos es asociarlos con imágenes o sonidos del animal.",
+    "steps": [
+      "“Gato” es el animal doméstico que maúlla.",
+      "En inglés, gato se dice “cat”.",
+      "Por eso la respuesta correcta es “Cat”."
+    ],
+    "distractors": [
+      {"option": "Dog", "why": "“Dog” significa “perro”."},
+      {"option": "Bird", "why": "“Bird” significa “pájaro” o “ave”."},
+      {"option": "Fish", "why": "“Fish” significa “pez” o “pescado”."}
+    ],
+    "remember": "Gato = “cat”, perro = “dog”, pájaro = “bird”, pez = “fish”."
+  },
+  {
+    "id": "ENGLISH_M_001",
+    "title": "Vocabulario: postergar",
+    "basics": "En inglés hay verbos específicos para hablar del tiempo de los eventos: adelantar, retrasar, cancelar, etc. Cuando una reunión o una fiesta se cambia para más adelante, en español decimos “posponer” o “postergar”. Por ejemplo, si llueve, un partido de fútbol puede posponerse para el domingo siguiente. El prefijo latino “post-” significa “después”, lo que ayuda a recordar estas palabras.",
+    "steps": [
+      "La definición es “retrasar algo hasta un momento posterior”.",
+      "En español eso es “posponer”.",
+      "“Postpone” tiene la misma raíz y el mismo significado, así que es la respuesta."
+    ],
+    "distractors": [
+      {"option": "Accelerate", "why": "“Accelerate” significa “acelerar”, hacer algo más rápido, casi lo contrario."},
+      {"option": "Announce", "why": "“Announce” significa “anunciar”, comunicar algo públicamente."},
+      {"option": "Resolve", "why": "“Resolve” significa “resolver” o “decidir”, no retrasar."}
+    ],
+    "remember": "Post- = después: “postpone” es dejar algo para después."
+  },
+  {
+    "id": "ENGLISH_M_002",
+    "title": "Modismo “hit the sack”",
+    "basics": "Los modismos informales son muy comunes en el inglés hablado. Muchos se refieren a acciones cotidianas como comer, dormir o trabajar. Antiguamente, los colchones podían ser sacos (“sacks”) rellenos de paja, y de ahí viene una expresión para irse a dormir. En español también tenemos frases informales parecidas, como “irse al sobre”.",
+    "steps": [
+      "Literalmente, “hit the sack” es “golpear el saco”.",
+      "El “saco” se refiere a la cama (antiguos colchones de saco).",
+      "Por lo tanto, “I'm going to hit the sack” significa “me voy a dormir”."
+    ],
+    "distractors": [
+      {"option": "They are going to exercise", "why": "Golpear un saco de boxeo es la lectura literal, pero el modismo habla de dormir."},
+      {"option": "They are going shopping", "why": "La expresión no tiene relación con ir de compras."},
+      {"option": "They are going to fight", "why": "Aunque incluye “hit” (golpear), el modismo no se refiere a pelear."}
+    ],
+    "remember": "“Hit the sack” (o “hit the hay”) = irse a la cama a dormir."
+  },
+  {
+    "id": "ENGLISH_M_003",
+    "title": "Voz pasiva",
+    "basics": "Una oración en voz activa pone primero a quien hace la acción: “El perro mordió al cartero”. En voz pasiva, el foco pasa a quien recibe la acción: “El cartero fue mordido por el perro”. En inglés, la voz pasiva se forma con el verbo “to be” (en el tiempo adecuado) más el participio pasado, y quien hace la acción se puede agregar con “by”. Por ejemplo: “The letter was written by Ana”.",
+    "steps": [
+      "Buscamos la estructura: objeto + was/were + participio pasado + (by + quien hace la acción).",
+      "En “The meal was cooked by the chef”, el sujeto “the meal” recibe la acción.",
+      "Usa “was” + “cooked” (participio) + “by the chef”, así que está en voz pasiva."
+    ],
+    "distractors": [
+      {"option": "The chef cooked the meal.", "why": "Es voz activa en pasado simple: el chef, que hace la acción, es el sujeto."},
+      {"option": "The chef is cooking the meal.", "why": "Es voz activa en presente continuo; el chef sigue siendo el sujeto."},
+      {"option": "The chef will cook the meal.", "why": "Es voz activa en futuro; no usa “to be” + participio."}
+    ],
+    "remember": "Pasiva = to be + participio (+ by): “was cooked by”."
+  },
+  {
+    "id": "ENGLISH_M_004",
+    "title": "Inferencia en lectura",
+    "basics": "Inferir es deducir algo que el texto no dice directamente, usando las pistas que sí entrega. Por ejemplo, si leemos “Juan llegó empapado y cerró su paraguas roto”, podemos inferir que llovía aunque no se diga. En inglés, conectores como “although” (aunque) muestran un contraste, y “knowing that” (sabiendo que) muestra una razón. Una buena inferencia siempre se apoya en el texto, no en suposiciones sin base.",
+    "steps": [
+      "“Although the hikers were exhausted” indica que estaban agotados.",
+      "Aun así, “they pressed on” (siguieron adelante) hacia la cumbre.",
+      "La razón es “knowing the view would be worth the effort”: sabían que la vista valdría la pena.",
+      "Se infiere que los motivaba la recompensa esperada: la vista."
+    ],
+    "distractors": [
+      {"option": "They gave up before reaching the top", "why": "El texto dice que siguieron adelante (“pressed on”), no que se rindieran."},
+      {"option": "They did not care about the view", "why": "Al contrario, la vista era justamente su motivación."},
+      {"option": "They were not tired at all", "why": "El texto dice explícitamente que estaban agotados (“exhausted”)."}
+    ],
+    "remember": "Inferir es leer entre líneas, pero siempre con pruebas del texto."
+  },
+  {
+    "id": "ENGLISH_M_005",
+    "title": "Adjetivo “meticulous”",
+    "basics": "Los adjetivos de personalidad describen cómo es o cómo actúa una persona. Algunas personas revisan cada detalle de su trabajo y no dejan nada al azar; otras son descuidadas. En español, a alguien muy cuidadoso y preciso le decimos “meticuloso”. Por ejemplo, un relojero debe ser meticuloso para armar piezas diminutas.",
+    "steps": [
+      "“Meticulous” se parece a la palabra española “meticuloso”.",
+      "Meticuloso significa muy cuidadoso, atento a cada detalle y preciso.",
+      "Por eso la respuesta es “Extremely careful and precise”."
+    ],
+    "distractors": [
+      {"option": "Careless with details", "why": "Es lo contrario: “careless” significa descuidado."},
+      {"option": "Quick to anger", "why": "Describe a alguien irritable, lo que se diría “short-tempered”, no meticuloso."},
+      {"option": "Indifferent to outcomes", "why": "Una persona meticulosa se preocupa mucho por el resultado, no es indiferente."}
+    ],
+    "remember": "Meticulous = meticuloso: cuida cada detalle."
+  },
+  {
+    "id": "ENGLISH_M_006",
+    "title": "Pasado simple vs. perfecto",
+    "basics": "En inglés, el pasado simple (“I visited”) se usa para acciones terminadas en un momento específico del pasado. El presente perfecto (“I have visited”) se usa para experiencias sin fecha concreta o acciones conectadas con el presente. Por eso, si la oración menciona cuándo ocurrió (yesterday, last year, in 2010), se usa pasado simple. Ejemplo: “I have been to Chile” (alguna vez) vs. “I went to Chile in 2020” (fecha concreta).",
+    "steps": [
+      "La oración incluye “last year” (el año pasado), un momento específico y terminado.",
+      "Con un momento específico del pasado se usa pasado simple, no presente perfecto.",
+      "El pasado simple de “visit” es “visited”: “I visited Paris last year”."
+    ],
+    "distractors": [
+      {"option": "I have visited Paris last year.", "why": "El presente perfecto no se combina con una fecha pasada concreta como “last year”."},
+      {"option": "I have visit Paris last year.", "why": "Además de usar presente perfecto, usa “visit” en vez del participio “visited”."},
+      {"option": "I was visiting Paris last year since.", "why": "“Since” al final no tiene sentido aquí, y el pasado continuo no corresponde."}
+    ],
+    "remember": "Si dices cuándo (last year, yesterday), usa pasado simple."
+  },
+  {
+    "id": "ENGLISH_M_007",
+    "title": "Fórmulas de cortesía",
+    "basics": "Las fórmulas de cortesía son frases fijas que usamos para ser amables, como saludar, agradecer o responder a un agradecimiento. No se deben traducir palabra por palabra, sino buscando la frase equivalente que se usa en el otro idioma. Cuando alguien dice “thank you” (gracias), en inglés lo natural es responder “you're welcome”. En español respondemos “de nada” o “no hay de qué”.",
+    "steps": [
+      "“No hay de qué” es una respuesta amable cuando alguien nos da las gracias.",
+      "Traducirlo literalmente (“there isn't anything”) no tendría sentido en inglés.",
+      "La frase equivalente natural en inglés es “You're welcome”."
+    ],
+    "distractors": [
+      {"option": "There isn't anything", "why": "Es una traducción literal que no funciona como respuesta a “thank you”."},
+      {"option": "I don't know", "why": "Significa “no sé”, que no tiene relación con la frase."},
+      {"option": "Not at all possible", "why": "Significa “para nada posible”; “not at all” solo sí se usa como respuesta cortés."}
+    ],
+    "remember": "Gracias → “thank you”; de nada / no hay de qué → “you're welcome”."
+  },
+  {
+    "id": "ENGLISH_M_008",
+    "title": "Modismo “spill the beans”",
+    "basics": "Muchos modismos en inglés usan comida con un significado figurado. “Spill” significa derramar o desparramar, y “beans” significa porotos o frijoles. Igual que al derramar algo queda todo a la vista, esta expresión se usa cuando alguien cuenta algo que debía mantenerse oculto. En español diríamos “soltar la lengua” o “írsele a alguien la lengua”.",
+    "steps": [
+      "Literalmente, “spill the beans” es “derramar los porotos”.",
+      "En sentido figurado, lo que se “derrama” es un secreto que queda al descubierto.",
+      "Por eso significa revelar un secreto, muchas veces sin querer."
+    ],
+    "distractors": [
+      {"option": "To make a mess", "why": "Es una lectura cercana a lo literal; el modismo se refiere a contar secretos."},
+      {"option": "To cook a meal", "why": "Aunque menciona porotos, no tiene que ver con cocinar."},
+      {"option": "To waste food", "why": "La expresión no habla de desperdiciar comida, sino de revelar información."}
+    ],
+    "remember": "“Spill the beans” = soltar un secreto."
+  },
+  {
+    "id": "ENGLISH_M_009",
+    "title": "Adjetivo “reluctant”",
+    "basics": "Algunos adjetivos describen la actitud con que alguien enfrenta una acción: con ganas, con miedo, con dudas. Cuando una persona hace algo sin querer, o duda antes de hacerlo, decimos que está “reacia” o que lo hace “a regañadientes”. Por ejemplo, un niño que no quiere ir al dentista está reacio a ir. En inglés, ese adjetivo es “reluctant”.",
+    "steps": [
+      "“Reluctant” significa “reacio” o “renuente”.",
+      "Una persona reacia no tiene ganas de hacer algo o duda en hacerlo.",
+      "Por eso la respuesta es “Unwilling or hesitant” (poco dispuesto o vacilante)."
+    ],
+    "distractors": [
+      {"option": "Eager and excited", "why": "“Eager” significa “ansioso, con muchas ganas”, lo contrario de “reluctant”."},
+      {"option": "Completely forbidden", "why": "“Forbidden” significa prohibido; ser reacio es una actitud propia, no una prohibición."},
+      {"option": "Fully confident", "why": "Estar totalmente seguro es lo opuesto a dudar o vacilar."}
+    ],
+    "remember": "Reluctant = reacio: lo hace sin ganas o con dudas."
+  },
+  {
+    "id": "ENGLISH_M_010",
+    "title": "Pronombres relativos",
+    "basics": "Los pronombres relativos conectan una oración con información extra sobre un sustantivo, como “que” o “quien” en español. En inglés, “who” se usa para personas, “which” para cosas o animales, y “that” para ambos en muchos casos. “Whom” también es para personas, pero solo cuando la persona es el objeto (recibe la acción), no el sujeto. Ejemplo: “The girl who sings” (la chica que canta).",
+    "steps": [
+      "El sustantivo es “the man”, una persona.",
+      "En “___ called you”, el hombre es quien realiza la acción de llamar, es decir, el sujeto.",
+      "Para una persona que es sujeto se usa “who”: “The man who called you is my uncle”."
+    ],
+    "distractors": [
+      {"option": "The man which called you is my uncle.", "why": "“Which” se usa para cosas o animales, no para personas."},
+      {"option": "The man whom called you is my uncle.", "why": "“Whom” es para la persona que recibe la acción, pero aquí el hombre es quien llama."},
+      {"option": "The man what called you is my uncle.", "why": "“What” no funciona como pronombre relativo después de un sustantivo."}
+    ],
+    "remember": "Who → personas; which → cosas; whom → persona que recibe la acción."
+  },
+  {
+    "id": "ENGLISH_M_011",
+    "title": "Adjetivo “ambiguous”",
+    "basics": "Una frase es ambigua cuando se puede entender de más de una manera. Por ejemplo, “Vi a Juan con los binoculares” puede significar que yo usé los binoculares o que Juan los tenía. La ambigüedad genera dudas sobre lo que realmente se quiso decir. En inglés, el adjetivo para esto es “ambiguous”, muy parecido al español “ambiguo”.",
+    "steps": [
+      "“Ambiguous” equivale a “ambiguo” en español.",
+      "Ambiguo significa que admite más de una interpretación.",
+      "Por eso la respuesta es “Open to more than one interpretation”."
+    ],
+    "distractors": [
+      {"option": "Perfectly clear", "why": "Es lo contrario: algo ambiguo no es claro."},
+      {"option": "Definitely false", "why": "Ambiguo no significa falso; una frase ambigua puede ser verdadera según cómo se entienda."},
+      {"option": "Extremely long", "why": "La ambigüedad no tiene que ver con la longitud; una frase corta puede ser ambigua."}
+    ],
+    "remember": "Ambiguous = ambiguo: se puede entender de varias formas."
+  },
+  {
+    "id": "ENGLISH_M_012",
+    "title": "Estilo indirecto (reported speech)",
+    "basics": "El estilo indirecto sirve para contar lo que otra persona dijo, sin citar sus palabras exactas. En inglés, cuando el verbo introductorio está en pasado (“said”), los tiempos verbales suelen retroceder un paso: el presente pasa a pasado. También cambian los pronombres según quién habla. Por ejemplo: He said, “I like pizza.” → He said that he liked pizza.",
+    "steps": [
+      "La frase directa es: She said, “I am tired.”",
+      "El pronombre “I” cambia a “she”, porque ahora contamos lo que dijo ella.",
+      "El verbo “am” (presente) retrocede a “was” (pasado).",
+      "Resultado: “She said that she was tired.”"
+    ],
+    "distractors": [
+      {"option": "She said that she is tired.", "why": "No aplica el cambio de tiempo habitual: “am” debe pasar a “was”."},
+      {"option": "She say that she was tired.", "why": "“Say” está en presente y sin “-s”; el verbo introductorio debe ser “said”."},
+      {"option": "She said that I am tired.", "why": "No cambia el pronombre ni el tiempo: parece que la cansada soy yo."}
+    ],
+    "remember": "Al reportar con “said”, el verbo retrocede un tiempo: am → was."
+  },
+  {
+    "id": "ENGLISH_M_013",
+    "title": "Modismo “under the weather”",
+    "basics": "Algunos modismos en inglés describen estados de salud o de ánimo. Uno muy común relaciona el clima con cómo se siente una persona. Se cree que viene de los marineros que se mareaban con el mal tiempo y bajaban bajo cubierta. Hoy se usa para decir que alguien se siente un poco enfermo, algo así como “estar medio resfriado” o “no andar muy bien”.",
+    "steps": [
+      "Literalmente, “under the weather” es “bajo el clima”.",
+      "Es un modismo, así que tiene un sentido figurado.",
+      "Significa sentirse un poco enfermo o indispuesto: “Slightly ill”."
+    ],
+    "distractors": [
+      {"option": "Extremely happy", "why": "Para estar muy feliz se usa otro modismo, “on cloud nine”."},
+      {"option": "Very cold", "why": "Es una lectura literal relacionada con el clima, pero el modismo habla de salud."},
+      {"option": "Confused", "why": "El modismo no expresa confusión, sino malestar físico."}
+    ],
+    "remember": "“Under the weather” = sentirse medio enfermo."
+  },
+  {
+    "id": "ENGLISH_M_014",
+    "title": "Adjetivo “candid”",
+    "basics": "Hay adjetivos que describen cómo se comunica una persona: con sinceridad, con rodeos, con mentiras. Alguien que dice lo que piensa de forma abierta y honesta, aunque sea incómodo, es una persona franca. En inglés, eso se dice “candid”. Ojo: aunque se parece a “cándido” en español (ingenuo), su significado es distinto, es un falso amigo.",
+    "steps": [
+      "“Candid” significa “franco” o “sincero”.",
+      "Una respuesta franca dice la verdad de forma directa, sin esconder la opinión real.",
+      "Por eso la respuesta es “Honest and direct”."
+    ],
+    "distractors": [
+      {"option": "Deceptive and misleading", "why": "Significa “engañoso”, lo opuesto a una respuesta sincera."},
+      {"option": "Overly formal", "why": "La formalidad no tiene que ver con ser franco; se puede ser franco en tono informal."},
+      {"option": "Deliberately vague", "why": "Ser vago a propósito es lo contrario de ser directo."}
+    ],
+    "remember": "Falso amigo: “candid” no es cándido, es franco y honesto."
+  },
+  {
+    "id": "ENGLISH_M_015",
+    "title": "Segundo condicional",
+    "basics": "Las oraciones condicionales tienen dos partes: la condición (“if...”) y el resultado. El segundo condicional se usa para situaciones imaginarias o poco probables en el presente, como “Si fuera millonario, compraría una isla”. Su estructura en inglés es: If + pasado simple, would + verbo base. Aunque el verbo de la condición esté en pasado, la idea es hipotética y se refiere al presente o futuro.",
+    "steps": [
+      "La segunda parte usa “would travel”, lo que indica segundo condicional.",
+      "En el segundo condicional, la parte con “if” va en pasado simple.",
+      "El pasado simple de “have” es “had”: “If I had more money, I would travel the world”."
+    ],
+    "distractors": [
+      {"option": "have", "why": "El presente corresponde al primer condicional, que se combina con “will”, no con “would”."},
+      {"option": "will have", "why": "No se usa “will” dentro de la parte con “if” en los condicionales."},
+      {"option": "would have", "why": "“Would” va en la parte del resultado, no en la condición con “if”."}
+    ],
+    "remember": "Segundo condicional: If + pasado, would + verbo (If I had..., I would...)."
+  },
+  {
+    "id": "ENGLISH_M_016",
+    "title": "Modismo “think twice”",
+    "basics": "“Think twice” es una expresión muy común en inglés que literalmente significa “pensar dos veces”. Se usa cuando alguien duda o reconsidera una decisión antes de tomarla, generalmente porque hay algún riesgo o inconveniente. En español decimos algo parecido: “pensarlo dos veces”. Por ejemplo, el precio alto de un celular puede hacer que lo pienses dos veces antes de comprarlo.",
+    "steps": [
+      "El texto dice que, pese a las buenas críticas, los precios hicieron que Tom “think twice”.",
+      "“Think twice” significa dudar y reconsiderar antes de decidir.",
+      "Por eso se deduce que Tom reconsideró su decisión: “He reconsidered his decision”."
+    ],
+    "distractors": [
+      {"option": "He decided immediately", "why": "Pensarlo dos veces implica dudar, no decidir de inmediato."},
+      {"option": "He ignored the reviews", "why": "El texto no dice que ignorara las críticas; lo que lo hizo dudar fueron los precios."},
+      {"option": "He booked the table instantly", "why": "Reservar al instante es lo contrario de reconsiderar."}
+    ],
+    "remember": "“Think twice” = pensarlo dos veces antes de actuar."
+  },
+  {
+    "id": "ENGLISH_M_017",
+    "title": "Adjetivo “benevolent”",
+    "basics": "“Benevolent” viene del latín “bene” (bien) y “volens” (que quiere): alguien que quiere el bien de los demás. En español existe la palabra parecida “benévolo”. Se usa para describir a personas, líderes o instituciones que actúan con bondad y buena voluntad. Por ejemplo, un rey benévolo se preocupa por el bienestar de su pueblo.",
+    "steps": [
+      "“Benevolent” equivale a “benévolo” en español.",
+      "Benévolo significa bondadoso y con buenas intenciones hacia los demás.",
+      "Por eso la respuesta es “Kind and well-meaning”."
+    ],
+    "distractors": [
+      {"option": "Cruel and harsh", "why": "Es lo opuesto; para eso se usa “malevolent” (malévolo)."},
+      {"option": "Indecisive and weak", "why": "La benevolencia es bondad, no indecisión ni debilidad."},
+      {"option": "Secretive and distant", "why": "Ser reservado y distante no tiene relación con la bondad."}
+    ],
+    "remember": "Bene = bien: benevolent = que quiere el bien de otros."
+  },
+  {
+    "id": "ENGLISH_H_001",
+    "title": "Adjetivo “ephemeral”",
+    "basics": "Algunas cosas duran mucho tiempo, como las montañas, y otras duran muy poco, como una burbuja de jabón. Lo que dura muy poco se llama “efímero” en español. La palabra viene del griego y significa “que dura un día”. En inglés se dice “ephemeral” y se usa, por ejemplo, para la fama pasajera o las flores que se marchitan rápido.",
+    "steps": [
+      "“Ephemeral” equivale a “efímero” en español.",
+      "Efímero significa que dura muy poco tiempo.",
+      "Por eso la respuesta es “Lasting for a very short time”."
+    ],
+    "distractors": [
+      {"option": "Lasting forever", "why": "Durar para siempre es lo opuesto; eso sería “eternal” o “permanent”."},
+      {"option": "Extremely durable", "why": "Muy duradero es lo contrario de efímero."},
+      {"option": "Impossible to perceive", "why": "Lo efímero sí se percibe, solo que por poco tiempo; imperceptible es otra idea."}
+    ],
+    "remember": "Ephemeral = efímero: dura poquito, como una burbuja."
+  },
+  {
+    "id": "ENGLISH_H_002",
+    "title": "Subjuntivo con “wish”",
+    "basics": "En inglés, “I wish” se usa para expresar deseos sobre situaciones irreales o imposibles en el presente, como “Ojalá fuera más alto”. Después de “wish”, el verbo retrocede al pasado aunque se hable del presente. Con el verbo “to be”, el inglés formal usa “were” para todas las personas (I were, he were), lo que se llama subjuntivo. En el habla informal muchos dicen “I wish I was”, pero la forma correcta según la gramática formal es “were”.",
+    "steps": [
+      "La oración expresa un deseo irreal en el presente: ser más alto.",
+      "Después de “wish”, el verbo va en pasado, no en presente ni futuro.",
+      "En gramática formal, con “to be” se usa “were” para todas las personas: “I wish I were taller”."
+    ],
+    "distractors": [
+      {"option": "I wish I was taller.", "why": "Es común en el habla informal, pero la gramática formal exige el subjuntivo “were”."},
+      {"option": "I wish I am taller.", "why": "Después de “wish” para un deseo irreal no se usa el presente."},
+      {"option": "I wish I will be taller.", "why": "“Wish” no se combina con “will”; para deseos futuros se usaría “hope”."}
+    ],
+    "remember": "I wish I were...: tras “wish”, “were” para todos en inglés formal."
+  },
+  {
+    "id": "ENGLISH_H_003",
+    "title": "Modismo “bite the bullet”",
+    "basics": "“Bite the bullet” significa literalmente “morder la bala”. Se dice que viene de épocas en que, sin anestesia, los heridos mordían una bala para soportar el dolor de una operación. Hoy se usa cuando alguien decide enfrentar algo desagradable pero inevitable, con valentía. Por ejemplo, ir al dentista aunque te dé miedo es “bite the bullet”.",
+    "steps": [
+      "La imagen literal es morder una bala para aguantar el dolor.",
+      "En sentido figurado, significa aguantar y enfrentar algo difícil o doloroso.",
+      "Por eso la respuesta es “Face a painful or difficult situation with courage”."
+    ],
+    "distractors": [
+      {"option": "Avoid a difficult situation entirely", "why": "Es lo opuesto: el modismo implica enfrentar la situación, no evitarla."},
+      {"option": "Celebrate an unexpected success", "why": "La expresión habla de soportar algo malo, no de celebrar."},
+      {"option": "Blame someone else for a mistake", "why": "Culpar a otro se dice “pass the buck”, no “bite the bullet”."}
+    ],
+    "remember": "“Bite the bullet” = apretar los dientes y enfrentar lo inevitable."
+  },
+  {
+    "id": "ENGLISH_H_004",
+    "title": "Adjetivo “ubiquitous”",
+    "basics": "“Ubiquitous” viene del latín “ubique”, que significa “en todas partes”. En español existe la palabra “ubicuo”, que se usa para algo que parece estar presente en todos lados al mismo tiempo. Se usa mucho para describir tecnologías o productos que se volvieron comunes. Por ejemplo, hoy el wifi es ubicuo en las ciudades.",
+    "steps": [
+      "“Ubiquitous” equivale a “ubicuo” en español.",
+      "Ubicuo significa que está presente en todas partes.",
+      "Si los smartphones son ubicuos, los ves en todos lados: “Present everywhere”."
+    ],
+    "distractors": [
+      {"option": "Rare and hard to find", "why": "Es lo contrario: algo ubicuo está en todas partes, no es escaso."},
+      {"option": "Becoming obsolete", "why": "Obsoleto significa que deja de usarse, y lo ubicuo se usa en todos lados."},
+      {"option": "Expensive to produce", "why": "La palabra no dice nada sobre el costo de producción."}
+    ],
+    "remember": "Ubique = en todas partes: ubiquitous = está en todos lados."
+  },
+  {
+    "id": "ENGLISH_H_005",
+    "title": "Estructura causativa",
+    "basics": "La estructura causativa se usa cuando no haces una acción tú mismo, sino que alguien la hace por ti. En español decimos “me corté el pelo” aunque lo haya hecho un peluquero, pero en inglés se distingue con “have + objeto + participio pasado”. Por ejemplo, “I had my car repaired” significa “mandé a reparar mi auto”. También se usa “get” de forma similar: “I got my car repaired”.",
+    "steps": [
+      "Buscamos la estructura: have + objeto + participio pasado.",
+      "En “I had my hair cut”, “had” es el verbo “have”, “my hair” el objeto y “cut” el participio.",
+      "Así se indica que otra persona (el peluquero) cortó el pelo, por lo que esa es la oración correcta."
+    ],
+    "distractors": [
+      {"option": "I cut my hair yesterday at the salon myself.", "why": "“Myself” indica que lo hizo uno mismo, justo lo contrario del causativo."},
+      {"option": "I have cutting my hair at the salon.", "why": "“Have cutting” es incorrecto: el causativo necesita el participio “cut”."},
+      {"option": "I was cut my hair at the salon.", "why": "Mezcla mal la voz pasiva con un objeto; no es una estructura válida."}
+    ],
+    "remember": "Causativo: have + cosa + participio (I had my hair cut = me lo cortaron)."
+  },
+  {
+    "id": "ENGLISH_H_006",
+    "title": "Inferencia e ironía",
+    "basics": "Inferir es deducir lo que un texto sugiere sin decirlo directamente. A veces el autor da pistas que contradicen la versión oficial, por ejemplo cuando alguien elogia algo en público pero lo rechaza en privado. Las comillas alrededor de una frase (como 'budgetary realities') suelen indicar que el autor duda de esa explicación. Leer estas contradicciones te ayuda a detectar motivos ocultos.",
+    "steps": [
+      "El comité elogió la ambición de la propuesta (“praised”), pero la archivó en silencio (“quietly shelved it”).",
+      "Dio como razón 'budgetary realities' (realidades presupuestarias), que nunca se habían mencionado antes.",
+      "Ese contraste y la excusa nueva sugieren que la razón oficial quizás no es la verdadera."
+    ],
+    "distractors": [
+      {"option": "The committee was enthusiastic about funding the proposal", "why": "La archivaron, así que no estaban dispuestos a financiarla."},
+      {"option": "The proposal lacked ambition", "why": "El texto dice lo contrario: el comité elogió su ambición."},
+      {"option": "Budget had always been the main topic of discussion", "why": "El texto dice que el presupuesto no se había mencionado en ninguna reunión previa."}
+    ],
+    "remember": "Elogio público + rechazo silencioso + excusa nueva = motivo oculto."
+  },
+  {
+    "id": "ENGLISH_H_007",
+    "title": "Verbo “disparage”",
+    "basics": "Hay verbos que describen cómo hablamos de algo: elogiar, criticar, burlarse. “Disparage” significa hablar mal de algo o alguien para quitarle valor, con desprecio. En español lo traduciríamos como “menospreciar” o “desacreditar”. Por ejemplo, decir que el dibujo de un niño “no vale nada” es menospreciarlo.",
+    "steps": [
+      "“Disparage” significa menospreciar o desacreditar.",
+      "Menospreciar el trabajo de alguien es hablar de él con desprecio o críticas negativas.",
+      "Por eso la respuesta es “Speak of it with contempt or criticism”."
+    ],
+    "distractors": [
+      {"option": "Praise it enthusiastically", "why": "Elogiar con entusiasmo es lo opuesto a menospreciar."},
+      {"option": "Ignore it completely", "why": "Menospreciar implica hablar negativamente, no simplemente ignorar."},
+      {"option": "Copy it without credit", "why": "Copiar sin dar crédito es plagiar (“plagiarize”), no menospreciar."}
+    ],
+    "remember": "Disparage = menospreciar: hablar mal para restarle valor."
+  },
+  {
+    "id": "ENGLISH_H_008",
+    "title": "Modismo “blessing in disguise”",
+    "basics": "“A blessing in disguise” significa literalmente “una bendición disfrazada”. Se usa para algo que al principio parece malo, pero que con el tiempo resulta tener un efecto positivo. En español decimos “no hay mal que por bien no venga”. Por ejemplo, perder un bus y conocer en la parada a tu futuro mejor amigo.",
+    "steps": [
+      "Perder el trabajo parece, a primera vista, algo negativo.",
+      "Llamarlo “a blessing in disguise” indica que esa desgracia escondía algo bueno.",
+      "Por lo tanto, al inicio parecía malo pero llevó a un buen resultado."
+    ],
+    "distractors": [
+      {"option": "It was a purely negative event with no upside", "why": "El modismo dice justo lo contrario: sí tuvo un lado positivo."},
+      {"option": "It was predicted by a fortune teller", "why": "La expresión no tiene relación con predicciones."},
+      {"option": "It happened because of bad luck", "why": "El modismo no habla de la causa, sino de que el resultado final fue bueno."}
+    ],
+    "remember": "Blessing in disguise = no hay mal que por bien no venga."
+  },
+  {
+    "id": "ENGLISH_H_009",
+    "title": "Inversión condicional",
+    "basics": "El tercer condicional habla de situaciones irreales del pasado: “If I had known, I would have left earlier” (Si lo hubiera sabido, habría salido antes). En inglés formal se puede quitar el “if” e invertir el orden: se pone “had” antes del sujeto. Así, “If I had known” pasa a ser “Had I known”. El resto de la oración se mantiene igual, con “would have” + participio.",
+    "steps": [
+      "La versión normal sería: “If I had known about the traffic, I would have left earlier.”",
+      "Para invertir, quitamos “if” y ponemos “had” antes del sujeto: “Had I known...”.",
+      "Se mantiene el participio “known” y el resultado “I would have left earlier”, así que la primera opción es la correcta."
+    ],
+    "distractors": [
+      {"option": "Had I know about the traffic, I would have left earlier.", "why": "Usa “know” en lugar del participio “known”."},
+      {"option": "If I had known about the traffic, I will leave earlier.", "why": "No tiene inversión, y “will leave” no corresponde al tercer condicional."},
+      {"option": "Had I known about the traffic, I will have left earlier.", "why": "El resultado del tercer condicional usa “would have”, no “will have”."}
+    ],
+    "remember": "Had + sujeto + participio..., would have + participio."
+  },
+  {
+    "id": "ENGLISH_H_010",
+    "title": "Adjetivo “pragmatic”",
+    "basics": "Una persona pragmática se enfoca en lo práctico y en lo que funciona en la realidad, más que en teorías o ideales perfectos. La palabra viene del griego “pragma”, que significa “acción” o “hecho”. En español también se dice “pragmático”. Por ejemplo, si se rompe el paraguas, alguien pragmático usa una bolsa para cubrirse en vez de lamentarse.",
+    "steps": [
+      "“Pragmatic” equivale a “pragmático” en español.",
+      "Ser pragmático es priorizar soluciones prácticas que funcionen.",
+      "Por eso la respuesta es “Practical outcomes over ideals”."
+    ],
+    "distractors": [
+      {"option": "Abstract theory over results", "why": "Es lo contrario: lo pragmático prioriza resultados por sobre la teoría."},
+      {"option": "Emotional reactions", "why": "El pragmatismo se basa en lo práctico y sensato, no en reacciones emocionales."},
+      {"option": "Following tradition strictly", "why": "Seguir la tradición al pie de la letra no es lo mismo que buscar lo que funciona."}
+    ],
+    "remember": "Pragma = acción: pragmatic = práctico, enfocado en lo que funciona."
+  },
+  {
+    "id": "ENGLISH_H_011",
+    "title": "Modismos equivalentes",
+    "basics": "Muchos idiomas tienen modismos con la misma idea pero con imágenes distintas. Para traducir un modismo no basta con traducir las palabras: hay que buscar la expresión que transmite el mismo significado en el otro idioma. “Estar entre la espada y la pared” describe estar atrapado entre dos opciones igual de malas. En inglés, la imagen cambia a “una roca y un lugar duro”.",
+    "steps": [
+      "“Estar entre la espada y la pared” significa enfrentar dos alternativas igual de difíciles.",
+      "Buscamos el modismo inglés con ese mismo sentido.",
+      "“To be between a rock and a hard place” expresa justamente estar atrapado entre dos opciones malas."
+    ],
+    "distractors": [
+      {"option": "To be on cloud nine", "why": "Significa estar feliz, en las nubes de alegría."},
+      {"option": "To be a piece of cake", "why": "Significa que algo es muy fácil, “pan comido”."},
+      {"option": "To let the cat out of the bag", "why": "Significa revelar un secreto sin querer."}
+    ],
+    "remember": "Entre la espada y la pared = between a rock and a hard place."
+  },
+  {
+    "id": "ENGLISH_H_012",
+    "title": "Condicional mixto",
+    "basics": "Un condicional mixto combina dos tiempos distintos: una condición en el pasado y un resultado en el presente (o al revés). Se usa cuando algo que no pasó antes tendría consecuencias ahora. La estructura es: If + past perfect (had + participio), would + verbo base (+ now). Por ejemplo: “If I had eaten breakfast, I wouldn't be hungry now” (Si hubiera desayunado, no tendría hambre ahora).",
+    "steps": [
+      "La condición está en el pasado: “If I had studied medicine” (past perfect).",
+      "El resultado está en el presente: “I would be a doctor now”.",
+      "La primera opción combina ambas partes correctamente, así que es la respuesta."
+    ],
+    "distractors": [
+      {"option": "If I study medicine, I would be a doctor now.", "why": "La condición está en presente, no en past perfect, y no combina con “would”."},
+      {"option": "If I had studied medicine, I would have been a doctor now.", "why": "“Would have been” es resultado pasado, y choca con “now”."},
+      {"option": "If I studied medicine, I will be a doctor now.", "why": "Mezcla pasado con “will”, y no expresa una condición pasada irreal."}
+    ],
+    "remember": "Condicional mixto: If + had + participio, would + verbo + now."
+  },
+  {
+    "id": "ENGLISH_H_013",
+    "title": "Sustantivo “cacophony”",
+    "basics": "“Cacophony” viene del griego “kakós” (malo) y “phoné” (sonido): literalmente, “mal sonido”. Se usa para una mezcla de ruidos fuertes, desordenados y desagradables al oído. En español existe “cacofonía”. Por ejemplo, el tráfico de una gran ciudad, con bocinas, motores y gritos, es una cacofonía. Su opuesto es la armonía (“harmony”).",
+    "steps": [
+      "“Cacophony” equivale a “cacofonía” en español.",
+      "Significa una mezcla de sonidos ásperos y discordantes.",
+      "Por eso la respuesta es “A harsh, discordant mixture of noises”."
+    ],
+    "distractors": [
+      {"option": "A pleasant, harmonious melody", "why": "Es lo opuesto: la cacofonía es desagradable, no armoniosa."},
+      {"option": "Complete silence", "why": "La cacofonía es ruido, así que no puede ser silencio."},
+      {"option": "A single soft tone", "why": "La cacofonía es una mezcla de muchos ruidos fuertes, no un tono suave."}
+    ],
+    "remember": "Kakós = malo, phoné = sonido: cacophony = ruido desagradable."
+  },
+  {
+    "id": "ENGLISH_H_014",
+    "title": "Modismo del elefante",
+    "basics": "“The elephant in the room” significa literalmente “el elefante en la habitación”. Un elefante dentro de una sala sería imposible de no ver, pero en este modismo todos fingen que no está. Se usa para un problema evidente del que nadie quiere hablar porque es incómodo. Por ejemplo, en una familia, una deuda grande que todos conocen pero nadie menciona.",
+    "steps": [
+      "Un elefante en una habitación es algo enorme y obvio.",
+      "El modismo describe algo obvio que todos evitan mencionar.",
+      "Por eso la respuesta es “An obvious problem everyone avoids discussing”."
+    ],
+    "distractors": [
+      {"option": "A trivial matter nobody notices", "why": "Es lo contrario: el “elefante” es obvio e importante, no trivial."},
+      {"option": "A secret known to no one", "why": "Todos lo conocen; simplemente evitan hablar de él."},
+      {"option": "A humorous story about animals", "why": "Es la lectura literal; el modismo no tiene relación con animales ni humor."}
+    ],
+    "remember": "Elephant in the room = el tema obvio que nadie se atreve a tocar."
+  },
+  {
+    "id": "ENGLISH_H_015",
+    "title": "Subjuntivo de exigencia",
+    "basics": "En inglés existe el subjuntivo, una forma del verbo que se usa tras verbos que expresan exigencia, sugerencia o recomendación, como “insist”, “demand”, “suggest” o “recommend”. En esos casos, el verbo que sigue a “that” va en su forma base: sin “-s”, sin pasado y sin “will”. Por ejemplo: “The doctor recommended that she rest” (no “rests”). En español pasa algo parecido: “insistió en que él entregue”.",
+    "steps": [
+      "El verbo principal es “insisted”, que expresa una exigencia.",
+      "Tras un verbo de exigencia + “that”, el verbo siguiente va en forma base (subjuntivo).",
+      "La forma base de “submit” es “submit”, sin “-s”: “The board insisted that he submit the report by Friday”."
+    ],
+    "distractors": [
+      {"option": "The board insisted that he submits the report by Friday.", "why": "Agrega la “-s” de presente simple, pero el subjuntivo usa la forma base."},
+      {"option": "The board insisted that he submitted the report by Friday.", "why": "El pasado aquí cambia el sentido a afirmar que ya lo entregó, no a exigirlo."},
+      {"option": "The board insisted that he will submit the report by Friday.", "why": "El subjuntivo no usa “will”; va solo el verbo base."}
+    ],
+    "remember": "Insist/demand/suggest that + verbo base: that he submit."
+  },
+  {
+    "id": "ENGLISH_H_016",
+    "title": "Sustantivo “conundrum”",
+    "basics": "Un “conundrum” es un problema confuso o difícil de resolver, a veces sin una solución clara. También puede ser una adivinanza basada en un juego de palabras. En español lo traduciríamos como “enigma”, “dilema” o “rompecabezas”. Por ejemplo, decidir cómo repartir un solo pastel entre diez personas que lo quieren entero es un verdadero conundrum.",
+    "steps": [
+      "“Conundrum” significa enigma o problema difícil.",
+      "Se caracteriza por ser confuso y no tener una solución sencilla.",
+      "Por eso la respuesta es “A confusing and difficult problem”."
+    ],
+    "distractors": [
+      {"option": "A simple and obvious solution", "why": "Es lo contrario: un conundrum es un problema difícil, no una solución fácil."},
+      {"option": "A type of celebration", "why": "No tiene relación con fiestas o celebraciones."},
+      {"option": "A formal apology", "why": "Una disculpa formal se dice “formal apology”; no es el significado de conundrum."}
+    ],
+    "remember": "Conundrum = rompecabezas: un problema enredado y difícil."
+  }
+]

@@ -1,0 +1,809 @@
+[
+{
+  "id": "CHEMISTRY_E_001",
+  "title": "Fórmulas químicas",
+  "basics": "Toda la materia está hecha de átomos, partículas diminutas que se unen entre sí para formar moléculas. Una fórmula química es una forma abreviada de escribir qué átomos forman una molécula y cuántos hay de cada uno. Cada elemento se representa con su símbolo (H para hidrógeno, O para oxígeno, C para carbono) y el número pequeño a su derecha indica cuántos átomos de ese tipo hay; si no hay número, significa que hay uno solo. Es como una receta: «H2O» se lee «dos de hidrógeno y uno de oxígeno».",
+  "steps": [
+    "Una molécula de agua está formada por dos átomos de hidrógeno y un átomo de oxígeno.",
+    "El hidrógeno se escribe H y, como hay dos, se anota H2.",
+    "El oxígeno se escribe O y, como hay uno solo, no lleva número.",
+    "Juntando ambas partes se obtiene H2O, la fórmula del agua."
+  ],
+  "distractors": [
+    {"option": "CO2", "why": "Es el dióxido de carbono, el gas que exhalamos al respirar: un carbono y dos oxígenos."},
+    {"option": "NaCl", "why": "Es el cloruro de sodio, es decir, la sal de mesa."},
+    {"option": "O2", "why": "Es el oxígeno gaseoso que respiramos, formado solo por dos átomos de oxígeno y sin hidrógeno."}
+  ],
+  "remember": "H2O: dos hidrógenos (H2) y un oxígeno (O); el número pequeño cuenta los átomos que tiene a su izquierda."
+},
+{
+  "id": "CHEMISTRY_E_002",
+  "title": "Símbolos químicos",
+  "basics": "Cada elemento químico tiene un símbolo de una o dos letras que se usa en todo el mundo, sin importar el idioma. La primera letra siempre va en mayúscula y la segunda, si existe, en minúscula. Muchos símbolos salen del nombre en español o inglés, pero otros vienen del nombre antiguo en latín. Por eso algunos símbolos parecen no tener relación con el nombre que usamos hoy.",
+  "steps": [
+    "El nombre en latín del oro es «aurum».",
+    "El símbolo se forma con las dos primeras letras de ese nombre: A mayúscula y u minúscula.",
+    "Por eso el símbolo químico del oro es Au."
+  ],
+  "distractors": [
+    {"option": "Ag", "why": "Es el símbolo de la plata, del latín «argentum»."},
+    {"option": "Or", "why": "Parece venir de «oro», pero no es el símbolo de ningún elemento."},
+    {"option": "Go", "why": "Parece venir del inglés «gold», pero no es el símbolo de ningún elemento."}
+  ],
+  "remember": "Oro = Au, de «aurum»; plata = Ag, de «argentum» (de ahí el nombre de Argentina)."
+},
+{
+  "id": "CHEMISTRY_E_003",
+  "title": "El átomo",
+  "basics": "Si tomas un trozo de cobre y lo divides una y otra vez, llegarías a una partícula que ya no puedes dividir sin dejar de tener cobre: el átomo. El átomo es la unidad más pequeña de un elemento que conserva sus propiedades químicas. Por dentro tiene un núcleo con protones y neutrones, rodeado de electrones. Los átomos se pueden unir para formar moléculas, y también pueden ganar o perder electrones para convertirse en iones.",
+  "steps": [
+    "La pregunta busca la unidad más pequeña de un elemento que todavía conserva sus propiedades.",
+    "Una molécula puede tener varios átomos, así que no es la unidad mínima de un elemento.",
+    "Un electrón es solo una parte del átomo y por sí solo no tiene las propiedades del elemento.",
+    "Por lo tanto, la respuesta es el átomo."
+  ],
+  "distractors": [
+    {"option": "Molécula", "why": "Una molécula es un grupo de dos o más átomos unidos, por lo que no es la unidad más pequeña de un elemento."},
+    {"option": "Ion", "why": "Un ion es un átomo (o grupo de átomos) que ganó o perdió electrones, así que sus propiedades ya cambiaron."},
+    {"option": "Electrón", "why": "El electrón es una partícula que forma parte del átomo, y es igual en todos los elementos."}
+  ],
+  "remember": "El átomo es el «ladrillo» de cada elemento: más pequeño que eso, ya no es el mismo elemento."
+},
+{
+  "id": "CHEMISTRY_E_004",
+  "title": "La tabla periódica",
+  "basics": "La tabla periódica es un cuadro que ordena todos los elementos químicos conocidos según sus características. Los elementos que se comportan de forma parecida quedan en la misma columna, lo que permite predecir cómo reaccionará un elemento solo mirando su ubicación. En 1869 el químico ruso Dmitri Mendeléiev ordenó los elementos conocidos por su masa atómica y sus propiedades. Su idea fue tan buena que dejó espacios vacíos para elementos que aún no se habían descubierto, y predijo cómo serían.",
+  "steps": [
+    "La pregunta pide al principal creador de la tabla periódica moderna.",
+    "En 1869 Dmitri Mendeléiev publicó una tabla que ordenaba los elementos por masa atómica y propiedades.",
+    "Sus predicciones de elementos aún no descubiertos se cumplieron, por eso se le reconoce como su principal creador."
+  ],
+  "distractors": [
+    {"option": "Isaac Newton", "why": "Newton es famoso por las leyes del movimiento y la gravedad, no por la tabla periódica."},
+    {"option": "Albert Einstein", "why": "Einstein es conocido por la teoría de la relatividad, un tema de física."},
+    {"option": "Marie Curie", "why": "Marie Curie estudió la radiactividad y descubrió el polonio y el radio, pero no creó la tabla periódica."}
+  ],
+  "remember": "Mendeléiev, 1869: ordenó los elementos y hasta dejó huecos para los que faltaban por descubrir."
+},
+{
+  "id": "CHEMISTRY_E_005",
+  "title": "Escala de pH",
+  "basics": "El pH es un número que indica qué tan ácida o básica es una sustancia, y normalmente va de 0 a 14. Un pH de 7 es neutro, como el del agua pura. Si el pH es menor que 7 la sustancia es ácida, como el jugo de limón o el vinagre; si es mayor que 7 es básica (o alcalina), como el jabón o el cloro. Mientras más lejos esté del 7, más ácida o más básica es la sustancia.",
+  "steps": [
+    "El punto de referencia es 7, que corresponde a una sustancia neutra.",
+    "Los valores por debajo de 7 indican acidez.",
+    "Por lo tanto, un pH menor a 7 significa que la sustancia es ácida."
+  ],
+  "distractors": [
+    {"option": "Que es básica o alcalina", "why": "Las sustancias básicas tienen un pH mayor que 7, no menor."},
+    {"option": "Que es neutra", "why": "Neutro corresponde exactamente a pH 7."},
+    {"option": "Que no tiene propiedades químicas", "why": "Toda sustancia tiene propiedades químicas; el pH solo describe su acidez o basicidad."}
+  ],
+  "remember": "Menos de 7, ácido; 7, neutro; más de 7, básico."
+},
+{
+  "id": "CHEMISTRY_E_006",
+  "title": "Estados de la materia",
+  "basics": "La materia es todo lo que tiene masa y ocupa un lugar en el espacio, y puede encontrarse en distintos estados. En estado sólido tiene forma y volumen fijos, como un cubo de hielo. En estado líquido tiene volumen fijo pero toma la forma del recipiente, como el agua en un vaso. En estado gaseoso no tiene forma ni volumen fijos y se expande para ocupar todo el espacio, como el vapor; existe además el plasma, que aparece en condiciones especiales como en el Sol.",
+  "steps": [
+    "La pregunta pide los estados en que puede encontrarse la materia.",
+    "El agua lo muestra bien: hielo (sólido), agua (líquido) y vapor (gaseoso).",
+    "Por eso la respuesta es sólido, líquido y gaseoso."
+  ],
+  "distractors": [
+    {"option": "Ácido, básico y neutro", "why": "Son clasificaciones según el pH, no estados de la materia."},
+    {"option": "Orgánico, inorgánico y mineral", "why": "Es una forma de clasificar sustancias según su composición, no su estado físico."},
+    {"option": "Puro, mezcla y compuesto", "why": "Describe cómo está compuesta una sustancia, no si es sólida, líquida o gaseosa."}
+  ],
+  "remember": "Hielo, agua y vapor: la misma sustancia en los tres estados, sólido, líquido y gaseoso."
+},
+{
+  "id": "CHEMISTRY_E_007",
+  "title": "Símbolos químicos",
+  "basics": "Cada elemento químico tiene un símbolo de una o dos letras: la primera en mayúscula y la segunda, si la hay, en minúscula. El símbolo representa al elemento en sí, es decir, a un átomo de él. Cuando a un símbolo se le agrega un número pequeño a la derecha, ya no se habla del elemento solo, sino de una molécula con varios átomos de ese elemento. Por ejemplo, H es el hidrógeno, pero H2 es una molécula formada por dos átomos de hidrógeno.",
+  "steps": [
+    "El oxígeno es uno de los elementos cuyo símbolo usa una sola letra: su inicial.",
+    "Por eso su símbolo es O, en mayúscula.",
+    "O2 describe la molécula de oxígeno gaseoso (dos átomos unidos), no el símbolo del elemento."
+  ],
+  "distractors": [
+    {"option": "Ox", "why": "Parece una abreviatura de «oxígeno», pero no es el símbolo de ningún elemento."},
+    {"option": "Og", "why": "Og es el símbolo del oganesón, un elemento artificial muy pesado, no del oxígeno."},
+    {"option": "O2", "why": "Es la fórmula de la molécula de oxígeno que respiramos, formada por dos átomos, no el símbolo del elemento."}
+  ],
+  "remember": "O es el elemento; O2 es la molécula de oxígeno que respiramos."
+},
+{
+  "id": "CHEMISTRY_E_008",
+  "title": "Compuestos y fórmulas",
+  "basics": "Un compuesto es una sustancia formada por dos o más elementos distintos unidos químicamente. Su fórmula indica qué elementos lo forman usando sus símbolos. Por ejemplo, Na es el símbolo del sodio, un metal muy reactivo, y Cl el del cloro, un gas tóxico. Curiosamente, cuando se unen forman algo totalmente distinto e inofensivo: la sal que usamos para cocinar.",
+  "steps": [
+    "En la fórmula NaCl, Na representa al sodio (del latín «natrium») y Cl al cloro.",
+    "Un átomo de sodio unido a uno de cloro forma el cloruro de sodio.",
+    "El cloruro de sodio es la sal común de mesa."
+  ],
+  "distractors": [
+    {"option": "Agua", "why": "La fórmula del agua es H2O y no contiene sodio ni cloro."},
+    {"option": "Azúcar", "why": "El azúcar de mesa (sacarosa) está formado por carbono, hidrógeno y oxígeno: C12H22O11."},
+    {"option": "Vinagre", "why": "El vinagre es una mezcla de agua y ácido acético (CH3COOH), sin sodio ni cloro."}
+  ],
+  "remember": "NaCl = sodio (Na) + cloro (Cl) = la sal de tu cocina."
+},
+{
+  "id": "CHEMISTRY_E_009",
+  "title": "Mezclas y compuestos",
+  "basics": "Una mezcla se forma al juntar dos o más sustancias sin que se unan químicamente, como arena con agua o una ensalada. En una mezcla cada componente conserva sus propiedades y se puede separar con métodos físicos como filtrar, colar, evaporar o usar un imán. Un compuesto, en cambio, se forma cuando los elementos se unen con enlaces químicos y nace una sustancia nueva con propiedades distintas, como el agua. Para separar un compuesto en sus elementos hace falta una reacción química.",
+  "steps": [
+    "En una mezcla las sustancias solo están juntas, no unidas químicamente.",
+    "Por ejemplo, si mezclas arena y agua, puedes recuperar la arena filtrando, y sigue siendo arena.",
+    "Por eso lo característico de una mezcla es que sus componentes se separan por métodos físicos y mantienen sus propiedades."
+  ],
+  "distractors": [
+    {"option": "Sus componentes están unidos por enlaces químicos fijos", "why": "Eso describe a un compuesto; en una mezcla no hay enlaces químicos entre los componentes."},
+    {"option": "Siempre tiene una fórmula química fija", "why": "Los compuestos tienen fórmula fija; una mezcla puede tener cualquier proporción, como agua con más o menos sal."},
+    {"option": "No puede existir en estado líquido", "why": "Hay muchísimas mezclas líquidas, como el agua de mar o el café con leche."}
+  ],
+  "remember": "Mezcla: se separa sin química (filtrar, evaporar); compuesto: solo se separa con una reacción química."
+},
+{
+  "id": "CHEMISTRY_E_010",
+  "title": "Grupos y períodos",
+  "basics": "La tabla periódica ordena los elementos en filas y columnas, como una cuadrícula. Las filas horizontales se llaman períodos y las columnas verticales se llaman grupos o familias. Los elementos de un mismo grupo se comportan de forma parecida, igual que los miembros de una familia comparten rasgos. Por ejemplo, el grupo 18 reúne a los gases nobles, que casi no reaccionan con nada.",
+  "steps": [
+    "La pregunta se refiere a las columnas verticales de la tabla.",
+    "Esas columnas agrupan elementos con propiedades químicas similares.",
+    "Su nombre es grupos o familias."
+  ],
+  "distractors": [
+    {"option": "Periodos", "why": "Los períodos son las filas horizontales de la tabla, no las columnas."},
+    {"option": "Series", "why": "«Series» se usa para conjuntos especiales como la serie de los lantánidos, no para las columnas en general."},
+    {"option": "Bloques", "why": "Los bloques (s, p, d, f) son zonas de la tabla que abarcan varias columnas, según el tipo de orbital que se llena."}
+  ],
+  "remember": "Columnas = grupos (familias que se parecen); filas = períodos."
+},
+{
+  "id": "CHEMISTRY_E_011",
+  "title": "La combustión",
+  "basics": "La combustión es una reacción química en la que un material, llamado combustible, reacciona con oxígeno y libera calor y, a menudo, luz. Es lo que ocurre cuando se quema leña, gas o una vela. Para que haya fuego se necesitan tres cosas: combustible, oxígeno y una fuente de calor que inicie la reacción. Si falta cualquiera de ellas, el fuego se apaga; por eso tapar una vela con un vaso la apaga.",
+  "steps": [
+    "Una combustión necesita un combustible y otra sustancia con la que reaccionar.",
+    "Esa sustancia es el oxígeno, presente en el aire.",
+    "Al tapar una vela con un vaso, el oxígeno se acaba y la llama se apaga, lo que confirma que el oxígeno es indispensable."
+  ],
+  "distractors": [
+    {"option": "Nitrógeno", "why": "Aunque es el gas más abundante del aire, el nitrógeno casi no participa en la combustión."},
+    {"option": "Hidrógeno", "why": "El hidrógeno puede ser un combustible, pero también necesita oxígeno para arder."},
+    {"option": "Helio", "why": "El helio es un gas noble que no reacciona, así que no puede mantener una combustión."}
+  ],
+  "remember": "Sin oxígeno no hay fuego: combustible + oxígeno + calor."
+},
+{
+  "id": "CHEMISTRY_E_012",
+  "title": "Fórmulas químicas",
+  "basics": "Los nombres de muchos compuestos indican cuántos átomos tienen gracias a prefijos: «mono» significa uno, «di» dos y «tri» tres. En la fórmula, ese número se escribe pequeño a la derecha del símbolo del elemento. Si un elemento aparece sin número, significa que hay un solo átomo de él. Así, conociendo el nombre se puede deducir la fórmula, como armar un rompecabezas.",
+  "steps": [
+    "«Dióxido» significa dos oxígenos: O2 dentro de la fórmula.",
+    "«De carbono» indica un átomo de carbono, que se escribe C.",
+    "Juntando un carbono y dos oxígenos se obtiene CO2."
+  ],
+  "distractors": [
+    {"option": "CO", "why": "Es el monóxido de carbono, con un solo oxígeno, un gas muy tóxico."},
+    {"option": "C2O", "why": "Indicaría dos carbonos y un oxígeno, lo contrario de lo que dice el nombre."},
+    {"option": "CO3", "why": "Tiene tres oxígenos; corresponde al ion carbonato (CO3²⁻), no al dióxido de carbono."}
+  ],
+  "remember": "Di-óxido = dos oxígenos: CO2."
+},
+{
+  "id": "CHEMISTRY_E_013",
+  "title": "Ácidos cotidianos",
+  "basics": "Un ácido es una sustancia que en agua libera iones de hidrógeno (H+) y tiene un pH menor que 7. Los ácidos suaves tienen sabor agrio, como el limón, que contiene ácido cítrico. En la cocina encontramos varios ácidos comunes, aunque también existen ácidos fuertes y peligrosos, como el de las baterías. Lo contrario de un ácido es una base, como el bicarbonato o el jabón.",
+  "steps": [
+    "Hay que buscar entre las opciones una sustancia de sabor agrio y pH menor que 7.",
+    "El vinagre contiene ácido acético, que le da su sabor agrio característico.",
+    "Su pH es cercano a 2 o 3, así que el vinagre es el ejemplo de ácido."
+  ],
+  "distractors": [
+    {"option": "Agua pura", "why": "El agua pura es neutra, con pH 7."},
+    {"option": "Sal de mesa", "why": "La sal (cloruro de sodio) disuelta en agua da una solución neutra, no ácida."},
+    {"option": "Azúcar", "why": "El azúcar disuelto en agua tampoco altera el pH; es una sustancia neutra."}
+  ],
+  "remember": "Sabor agrio, como el vinagre o el limón, es una pista de que hay un ácido."
+},
+{
+  "id": "CHEMISTRY_E_014",
+  "title": "Elemento químico",
+  "basics": "Un elemento químico es una sustancia pura formada por un solo tipo de átomo, como el oro, el oxígeno o el hierro. Lo que define el tipo de átomo es el número de protones de su núcleo: todos los átomos de carbono tienen 6 protones. Los elementos no se pueden descomponer en sustancias más simples mediante reacciones químicas. Todos los elementos conocidos están ordenados en la tabla periódica, y hasta hoy se conocen 118.",
+  "steps": [
+    "La clave es cuántos tipos de átomos forman la sustancia.",
+    "Si contiene un único tipo de átomo, como un lingote de oro puro, es un elemento.",
+    "Por eso un elemento es una sustancia pura formada por un solo tipo de átomo."
+  ],
+  "distractors": [
+    {"option": "Una sustancia formada por dos o más tipos de átomos diferentes", "why": "Eso describe a un compuesto, como el agua (H2O), no a un elemento."},
+    {"option": "Cualquier mezcla homogénea", "why": "Una mezcla homogénea, como el agua con sal, combina varias sustancias; no es un elemento."},
+    {"option": "Un compuesto disuelto en agua", "why": "Eso es una disolución, que contiene al menos dos sustancias distintas."}
+  ],
+  "remember": "Elemento = un solo tipo de átomo; compuesto = varios tipos unidos."
+},
+{
+  "id": "CHEMISTRY_E_015",
+  "title": "Gases nobles",
+  "basics": "Los átomos tienen electrones organizados en capas alrededor del núcleo, y la capa más externa es la que participa en las reacciones. Los átomos reaccionan para ganar, perder o compartir electrones hasta completar esa capa externa. Los gases nobles (helio, neón, argón, kriptón, xenón y radón) ya tienen su capa externa completa, así que casi no necesitan reaccionar. Por eso son muy estables; el helio de los globos o el neón de los letreros luminosos son ejemplos.",
+  "steps": [
+    "Los gases nobles están en la última columna de la tabla periódica, el grupo 18.",
+    "Su capa de electrones externa ya está completa.",
+    "Al no necesitar ganar ni perder electrones, son muy poco reactivos."
+  ],
+  "distractors": [
+    {"option": "Son muy reactivos y explosivos", "why": "Es lo contrario: son de los elementos menos reactivos que existen."},
+    {"option": "Solo existen en estado líquido", "why": "A temperatura ambiente todos son gases, como indica su nombre."},
+    {"option": "Son todos metales pesados", "why": "Son no metales, y el helio es uno de los elementos más livianos."}
+  ],
+  "remember": "Gases nobles: capa completa, son «nobles» porque no se mezclan con nadie."
+},
+{
+  "id": "CHEMISTRY_E_016",
+  "title": "Símbolos químicos",
+  "basics": "Cada elemento tiene un símbolo de una o dos letras que se usa en todo el mundo. Muchos vienen del nombre en latín, el idioma científico de siglos pasados, por eso no siempre coinciden con el nombre en español. Por ejemplo, el sodio es Na (de «natrium») y el oro es Au (de «aurum»). Conocer el origen latino ayuda a recordar estos símbolos que parecen raros.",
+  "steps": [
+    "El nombre del hierro en latín es «ferrum».",
+    "Su símbolo se toma de las dos primeras letras: F mayúscula y e minúscula.",
+    "Por eso el símbolo del hierro es Fe."
+  ],
+  "distractors": [
+    {"option": "Ir", "why": "Ir es el símbolo del iridio, otro metal distinto."},
+    {"option": "Hr", "why": "Parece venir de «hierro», pero no es el símbolo de ningún elemento."},
+    {"option": "Fr", "why": "Fr es el símbolo del francio, un metal alcalino radiactivo."}
+  ],
+  "remember": "Hierro = Fe, de «ferrum», como en «ferretería» o «ferrocarril»."
+},
+{
+  "id": "CHEMISTRY_E_017",
+  "title": "Cambio químico",
+  "basics": "Un cambio físico altera la forma o el estado de una sustancia, pero no la convierte en otra: el hielo derretido sigue siendo agua. Un cambio químico, en cambio, transforma las sustancias en otras nuevas con propiedades diferentes. Algunas señales de un cambio químico son la aparición de gases, cambios de color, liberación de luz o calor, o la formación de algo que antes no estaba. Además, los cambios químicos suelen ser difíciles de revertir: no puedes «desquemar» un papel.",
+  "steps": [
+    "Hay que buscar el proceso en que se forman sustancias nuevas.",
+    "Al quemar madera aparecen cenizas, humo, dióxido de carbono y vapor de agua, que antes no existían.",
+    "Además se libera luz y calor y no se puede volver a obtener la madera, así que es un cambio químico."
+  ],
+  "distractors": [
+    {"option": "Derretir hielo", "why": "Es un cambio de estado: el agua sólida pasa a líquida pero sigue siendo H2O."},
+    {"option": "Cortar un trozo de papel", "why": "Solo cambia el tamaño y la forma; cada trozo sigue siendo papel."},
+    {"option": "Disolver sal en agua", "why": "La sal se dispersa en el agua, pero sigue siendo sal y puede recuperarse evaporando el agua."}
+  ],
+  "remember": "Si aparece una sustancia nueva (como ceniza o gas), es un cambio químico."
+},
+{
+  "id": "CHEMISTRY_M_001",
+  "title": "Número atómico",
+  "basics": "Un átomo tiene en su centro un núcleo con protones (carga positiva) y neutrones (sin carga), y a su alrededor se mueven los electrones (carga negativa). El número atómico, que se representa con la letra Z, es la cantidad de protones del núcleo. Este número funciona como el «DNI» del elemento: todos los átomos con 6 protones son carbono y todos los que tienen 8 son oxígeno. Si cambiara el número de protones, cambiaría el elemento.",
+  "steps": [
+    "El número atómico es el número que aparece en cada casilla de la tabla periódica y la ordena.",
+    "Por ejemplo, el hidrógeno tiene Z = 1 porque su núcleo tiene 1 protón.",
+    "Por lo tanto, el número atómico representa el número de protones del núcleo."
+  ],
+  "distractors": [
+    {"option": "El número de neutrones en el núcleo", "why": "Los neutrones pueden variar en un mismo elemento (isótopos) sin cambiar el número atómico."},
+    {"option": "La masa total del átomo", "why": "La masa depende de protones y neutrones juntos; eso es el número másico o la masa atómica."},
+    {"option": "El número de electrones en la última capa", "why": "Esos son los electrones de valencia, que no definen qué elemento es."}
+  ],
+  "remember": "Número atómico (Z) = protones = identidad del elemento."
+},
+{
+  "id": "CHEMISTRY_M_002",
+  "title": "Balanceo de ecuaciones",
+  "basics": "Una ecuación química describe una reacción: a la izquierda los reactivos y a la derecha los productos. En una reacción los átomos no se crean ni se destruyen, solo se reorganizan, así que debe haber la misma cantidad de cada tipo de átomo a ambos lados. Para lograrlo se agregan coeficientes, números grandes delante de cada fórmula que indican cuántas moléculas hay. Nunca se cambian los subíndices, porque eso cambiaría la sustancia.",
+  "steps": [
+    "Sin coeficientes, H2 + O2 → H2O tiene 2 oxígenos a la izquierda y solo 1 a la derecha.",
+    "Se pone un 2 delante del agua: 2H2O tiene 4 hidrógenos y 2 oxígenos.",
+    "Ahora faltan hidrógenos a la izquierda, así que se pone un 2 delante del H2: 2H2 tiene 4 hidrógenos.",
+    "Queda 2H2 + O2 → 2H2O: 4 H y 2 O a cada lado, ecuación balanceada."
+  ],
+  "distractors": [
+    {"option": "H2 + O2 → H2O", "why": "Hay 2 oxígenos a la izquierda y solo 1 a la derecha, así que no está balanceada."},
+    {"option": "H2 + 2O2 → H2O", "why": "Deja 4 oxígenos a la izquierda contra 1 a la derecha, lo que empeora el desbalance."},
+    {"option": "3H2 + O2 → 2H2O", "why": "Hay 6 hidrógenos a la izquierda y solo 4 a la derecha."}
+  ],
+  "remember": "Cuenta cada tipo de átomo a ambos lados y ajusta solo los coeficientes, nunca los subíndices."
+},
+{
+  "id": "CHEMISTRY_M_003",
+  "title": "Isótopos",
+  "basics": "El núcleo de un átomo contiene protones y neutrones. El número de protones define qué elemento es, pero el número de neutrones puede variar. Los átomos de un mismo elemento con distinto número de neutrones se llaman isótopos: tienen el mismo comportamiento químico, pero distinta masa. Por ejemplo, el carbono-12 y el carbono-14 tienen 6 protones, pero 6 y 8 neutrones respectivamente; el carbono-14 se usa para fechar restos arqueológicos.",
+  "steps": [
+    "Para ser el mismo elemento, dos átomos deben tener el mismo número de protones.",
+    "Los isótopos cumplen eso, pero tienen distinto número de neutrones.",
+    "Por eso los isótopos son átomos del mismo elemento con igual número de protones y distinto número de neutrones."
+  ],
+  "distractors": [
+    {"option": "Átomos del mismo elemento con diferente número de protones", "why": "Si cambia el número de protones cambia el elemento, así que no serían del mismo elemento."},
+    {"option": "Elementos diferentes con la misma masa atómica", "why": "Átomos de elementos distintos con igual número másico se llaman isóbaros, no isótopos."},
+    {"option": "Moléculas formadas por el mismo elemento", "why": "Eso describe moléculas como O2 u O3; las distintas formas de un elemento se llaman alótropos."}
+  ],
+  "remember": "Isótopos: mismos protones (mismo elemento), distintos neutrones (distinta masa)."
+},
+{
+  "id": "CHEMISTRY_M_004",
+  "title": "Energía en reacciones",
+  "basics": "Las reacciones químicas siempre intercambian energía con su entorno, generalmente en forma de calor. Una reacción exotérmica libera energía, por lo que el entorno se calienta; quemar leña en una estufa es un ejemplo. Una reacción endotérmica absorbe energía del entorno, por lo que necesita calor para avanzar o enfría lo que la rodea; cocinar un huevo o la fotosíntesis de las plantas son ejemplos. Los prefijos ayudan: «exo» significa hacia afuera y «endo» hacia adentro.",
+  "steps": [
+    "«Exo» significa afuera: en una reacción exotérmica la energía sale hacia el entorno.",
+    "«Endo» significa adentro: en una reacción endotérmica la energía entra desde el entorno.",
+    "Por lo tanto, la exotérmica libera energía y la endotérmica la absorbe."
+  ],
+  "distractors": [
+    {"option": "La exotérmica absorbe energía y la endotérmica la libera", "why": "Invierte los conceptos: es justo al revés."},
+    {"option": "Ambas liberan la misma cantidad de energía", "why": "La endotérmica no libera energía en total, sino que la absorbe."},
+    {"option": "Solo las reacciones endotérmicas producen luz", "why": "La luz suele venir de reacciones exotérmicas, como la combustión de una vela."}
+  ],
+  "remember": "EXOtérmica: la energía sale (EXIT); ENDOtérmica: la energía entra."
+},
+{
+  "id": "CHEMISTRY_M_005",
+  "title": "Electrones de valencia",
+  "basics": "Los electrones de un átomo se ordenan en capas alrededor del núcleo, como las capas de una cebolla. La capa más externa se llama capa de valencia, y sus electrones son los electrones de valencia. Son los que quedan más expuestos, así que son los que se ganan, se pierden o se comparten cuando un átomo forma enlaces con otros. Por ejemplo, el sodio tiene 11 electrones repartidos en capas de 2, 8 y 1, así que tiene 1 electrón de valencia.",
+  "steps": [
+    "Los electrones de valencia son los que están en la capa más externa del átomo.",
+    "Al estar en la parte más exterior, son los que interactúan con otros átomos.",
+    "Por eso son los responsables de los enlaces químicos."
+  ],
+  "distractors": [
+    {"option": "Todos los electrones de un átomo", "why": "Los electrones de las capas internas no participan en los enlaces, así que no son de valencia."},
+    {"option": "Los electrones que se encuentran en el núcleo", "why": "En el núcleo solo hay protones y neutrones; los electrones están fuera de él."},
+    {"option": "Los electrones que han sido ionizados", "why": "Esos electrones ya abandonaron el átomo; los de valencia todavía le pertenecen."}
+  ],
+  "remember": "Valencia = capa externa = los electrones que hacen los enlaces."
+},
+{
+  "id": "CHEMISTRY_M_006",
+  "title": "Enlaces químicos",
+  "basics": "Un enlace químico es la fuerza que mantiene unidos a los átomos, y se forma porque los átomos buscan completar su capa externa de electrones. En el enlace covalente, dos átomos comparten electrones, como dos personas que comparten un paraguas; así se forma el agua (H2O). En el enlace iónico, un átomo le entrega electrones a otro: el que pierde electrones queda con carga positiva y el que los gana queda con carga negativa, y ambos se atraen como imanes. La sal (NaCl) es un ejemplo: el sodio cede un electrón al cloro.",
+  "steps": [
+    "En el enlace covalente los electrones se comparten entre los átomos.",
+    "En el enlace iónico un átomo cede electrones y otro los recibe, formando iones de cargas opuestas.",
+    "Esos iones se atraen, así que la respuesta correcta describe compartir (covalente) frente a transferir (iónico)."
+  ],
+  "distractors": [
+    {"option": "El covalente implica transferencia completa de electrones; el iónico los comparte", "why": "Invierte las definiciones: el covalente comparte y el iónico transfiere."},
+    {"option": "Ambos tipos de enlace son idénticos en su naturaleza", "why": "Son distintos: uno comparte electrones y el otro los transfiere."},
+    {"option": "El enlace iónico solo ocurre entre metales", "why": "El iónico suele darse entre un metal y un no metal; entre metales se forma el enlace metálico."}
+  ],
+  "remember": "CO-valente = COmpartir; iónico = un átomo da y otro recibe."
+},
+{
+  "id": "CHEMISTRY_M_007",
+  "title": "Catalizadores",
+  "basics": "Muchas reacciones químicas son lentas porque necesitan un «empujón» de energía para empezar, llamado energía de activación. Un catalizador es una sustancia que hace que la reacción ocurra más rápido, ofreciéndole un camino más fácil. Lo especial es que el catalizador no se gasta: al final de la reacción queda igual que al principio y puede volver a usarse. Las enzimas de nuestro cuerpo, que nos ayudan a digerir los alimentos, son catalizadores naturales.",
+  "steps": [
+    "Un catalizador ofrece un camino con menor energía de activación.",
+    "Así la reacción ocurre más rápido.",
+    "Como no se consume ni cambia los productos, su función es acelerar la reacción sin gastarse."
+  ],
+  "distractors": [
+    {"option": "Aumentar la cantidad de producto final más allá del límite estequiométrico", "why": "Un catalizador solo acelera la reacción; la cantidad máxima de producto sigue dependiendo de los reactivos."},
+    {"option": "Cambiar los productos finales de la reacción", "why": "Los productos son los mismos con o sin catalizador; solo llegan antes."},
+    {"option": "Detener completamente la reacción", "why": "Eso sería lo contrario; una sustancia que frena una reacción se llama inhibidor."}
+  ],
+  "remember": "El catalizador acelera la reacción y sale intacto, como un atajo que no se gasta."
+},
+{
+  "id": "CHEMISTRY_M_008",
+  "title": "El mol",
+  "basics": "Los átomos y moléculas son tan pequeños que contarlos uno por uno es imposible, así que los químicos los cuentan en paquetes. Igual que una docena son 12 unidades, un mol son aproximadamente 6,022 × 10²³ partículas, un número llamado número de Avogadro. Esas partículas pueden ser átomos, moléculas o iones. Por ejemplo, un mol de agua son unos 18 gramos, aproximadamente lo que cabe en una cucharada, y contiene 6,022 × 10²³ moléculas.",
+  "steps": [
+    "El mol es una unidad para contar cantidad de partículas, como la docena.",
+    "Un mol equivale al número de Avogadro: unas 6,022 × 10²³ partículas.",
+    "Por eso el mol representa la cantidad de sustancia que contiene aproximadamente 6,022 × 10²³ partículas."
+  ],
+  "distractors": [
+    {"option": "Una unidad de masa equivalente a un gramo", "why": "El mol cuenta partículas; un mol de distintas sustancias tiene masas distintas (un mol de agua pesa unos 18 g)."},
+    {"option": "La unidad de volumen de un gas a temperatura ambiente", "why": "El volumen se mide en litros; un mol de gas ocupa cierto volumen, pero el mol no es una unidad de volumen."},
+    {"option": "Una medida exclusiva de la concentración de ácidos", "why": "El mol sirve para cualquier sustancia, no solo para ácidos."}
+  ],
+  "remember": "Un mol es una «docena gigante»: 6,022 × 10²³ partículas."
+},
+{
+  "id": "CHEMISTRY_M_009",
+  "title": "Electronegatividad",
+  "basics": "La electronegatividad mide qué tan fuerte atrae un átomo a los electrones cuando está unido a otro átomo, como en un juego de tira y afloja. En la tabla periódica, al avanzar de izquierda a derecha por una fila (período), los átomos tienen más protones en su núcleo mientras sus electrones externos siguen en la misma capa. Por eso el núcleo atrae con más fuerza a los electrones. El flúor, arriba a la derecha, es el elemento más electronegativo de todos.",
+  "steps": [
+    "Al moverse a la derecha en un período, el núcleo gana protones.",
+    "Los electrones externos están en la misma capa, así que reciben una atracción cada vez mayor.",
+    "Por ejemplo, en el período 2 va desde el litio (alrededor de 1,0) hasta el flúor (alrededor de 4,0): aumenta progresivamente."
+  ],
+  "distractors": [
+    {"option": "Disminuye progresivamente", "why": "Es lo contrario; la electronegatividad disminuye al bajar por un grupo, no al avanzar a la derecha."},
+    {"option": "Permanece constante", "why": "Cambia de forma clara: los valores crecen de izquierda a derecha."},
+    {"option": "Varía de forma aleatoria sin ningún patrón", "why": "Sigue una tendencia muy definida, que es justamente una de las utilidades de la tabla periódica."}
+  ],
+  "remember": "La electronegatividad sube hacia la derecha y hacia arriba; el flúor es el campeón."
+},
+{
+  "id": "CHEMISTRY_M_010",
+  "title": "Oxidación y reducción",
+  "basics": "En muchas reacciones, unos átomos le pasan electrones a otros; se llaman reacciones redox (de reducción-oxidación). Oxidarse significa perder electrones, y reducirse significa ganar electrones. Ambos procesos ocurren siempre juntos: si alguien pierde electrones, otro los tiene que recibir. Por ejemplo, cuando el hierro se oxida y forma óxido, los átomos de hierro pierden electrones que gana el oxígeno.",
+  "steps": [
+    "La sustancia que se oxida es la que entrega electrones.",
+    "Por ejemplo, el sodio se oxida así: Na → Na⁺ + e⁻, y queda con carga positiva porque perdió un electrón negativo.",
+    "Por lo tanto, la sustancia que se oxida pierde electrones."
+  ],
+  "distractors": [
+    {"option": "Gana electrones", "why": "Ganar electrones es reducirse, el proceso opuesto."},
+    {"option": "No participa en la transferencia de electrones", "why": "La redox es precisamente una transferencia de electrones, y quien se oxida es el que los entrega."},
+    {"option": "Se convierte en un gas noble", "why": "Un elemento no se transforma en otro por oxidarse; solo cambia su número de electrones."}
+  ],
+  "remember": "Oxidación = Pérdida; Reducción = Ganancia (la carga se «reduce» al recibir electrones negativos)."
+},
+{
+  "id": "CHEMISTRY_M_011",
+  "title": "Solubilidad y temperatura",
+  "basics": "La solubilidad es la cantidad máxima de una sustancia (soluto) que puede disolverse en un líquido (disolvente), como el agua, a una temperatura dada. Cuando la temperatura sube, las partículas del agua se mueven más rápido y separan con más facilidad a las del sólido. Por eso, en la mayoría de los casos, un sólido se disuelve más en agua caliente que en agua fría: el azúcar se disuelve mejor en el té caliente que en el helado. Hay excepciones, y con los gases ocurre lo contrario: se disuelven menos en agua caliente.",
+  "steps": [
+    "Al calentar el agua, sus moléculas se mueven más y rompen mejor la estructura del sólido.",
+    "Eso permite que se disuelva más cantidad de soluto.",
+    "Por eso, para la mayoría de los sólidos, un aumento de temperatura generalmente aumenta la solubilidad."
+  ],
+  "distractors": [
+    {"option": "La disminuye siempre", "why": "Eso ocurre con los gases, pero no con la mayoría de los sólidos, y además no es «siempre»."},
+    {"option": "No tiene ningún efecto", "why": "La temperatura sí influye, como se ve al disolver azúcar en agua fría y en agua caliente."},
+    {"option": "Hace que el sólido se convierta en gas", "why": "Disolver no es evaporar; el sólido se dispersa en el líquido, no se vuelve gas."}
+  ],
+  "remember": "Agua caliente disuelve más sólido; en cambio, las bebidas calientes pierden su gas."
+},
+{
+  "id": "CHEMISTRY_M_012",
+  "title": "Conservación de la masa",
+  "basics": "En el siglo XVIII, Antoine Lavoisier demostró que en una reacción química la materia no se crea ni se destruye, solo se transforma. Esto significa que la masa total de las sustancias iniciales (reactivos) es igual a la masa total de las sustancias finales (productos). A veces parece que algo «desaparece», como la leña que se quema y deja poca ceniza, pero en realidad parte de la materia se fue en forma de gases. Si la reacción ocurre en un recipiente cerrado, la balanza marca lo mismo antes y después.",
+  "steps": [
+    "En una reacción los átomos solo se reordenan; ninguno aparece ni desaparece.",
+    "Si los átomos son los mismos, su masa total también es la misma.",
+    "Por eso la masa total de los reactivos es igual a la masa total de los productos."
+  ],
+  "distractors": [
+    {"option": "La masa de los reactivos siempre es mayor que la de los productos", "why": "Puede parecerlo cuando se escapan gases, pero si se cuentan todos los productos la masa es igual."},
+    {"option": "La masa se puede crear libremente durante una reacción", "why": "Contradice la ley: la materia no se crea ni se destruye."},
+    {"option": "Solo aplica a reacciones en estado gaseoso", "why": "La ley se cumple en todas las reacciones químicas, sin importar el estado de las sustancias."}
+  ],
+  "remember": "Nada se pierde, todo se transforma: lo que entra pesa lo mismo que lo que sale."
+},
+{
+  "id": "CHEMISTRY_M_013",
+  "title": "Escala logarítmica de pH",
+  "basics": "El pH mide la concentración de iones de hidrógeno (H⁺) en una disolución: mientras más H⁺, más ácida es. Como esas concentraciones son números muy pequeños, el pH usa una escala logarítmica en base 10, en la que cada unidad equivale a multiplicar o dividir por 10. Por ejemplo, pH 3 significa una concentración de 0,001 y pH 4 una de 0,0001. Es parecido a la escala de los sismos, donde cada grado representa un salto grande y no un simple paso de uno en uno.",
+  "steps": [
+    "A pH 4, la concentración de H⁺ es 10⁻⁴ = 0,0001 mol/L.",
+    "A pH 5, la concentración de H⁺ es 10⁻⁵ = 0,00001 mol/L.",
+    "0,0001 ÷ 0,00001 = 10, así que la de pH 4 tiene diez veces más H⁺.",
+    "Esto ocurre porque la escala de pH es logarítmica en base 10."
+  ],
+  "distractors": [
+    {"option": "Porque la escala de pH es lineal", "why": "Si fuera lineal, pasar de 5 a 4 sería un cambio pequeño y no multiplicaría la acidez por diez."},
+    {"option": "Porque el pH mide directamente la temperatura", "why": "El pH mide la concentración de iones H⁺, no la temperatura."},
+    {"option": "Porque ambas sustancias tienen la misma concentración de iones hidrógeno", "why": "Si tuvieran la misma concentración tendrían el mismo pH."}
+  ],
+  "remember": "Cada punto menos de pH significa diez veces más ácido."
+},
+{
+  "id": "CHEMISTRY_M_014",
+  "title": "Metales alcalinos",
+  "basics": "Los átomos tienden a quedar estables cuando su capa externa de electrones queda completa, como la de los gases nobles. Los metales alcalinos (litio, sodio, potasio, etc.) están en la primera columna de la tabla periódica y tienen un solo electrón en su capa externa. Les resulta muy fácil perder ese único electrón para quedar con una capa completa, formando un ion con carga +1. Por eso son tan reactivos: el sodio puede reaccionar violentamente al contacto con el agua.",
+  "steps": [
+    "Los metales del grupo 1 tienen un solo electrón de valencia.",
+    "Al perderlo, quedan con la configuración estable de un gas noble y forman iones como Na⁺.",
+    "Como ese electrón se pierde con mucha facilidad, reaccionan con gran rapidez: son altamente reactivos."
+  ],
+  "distractors": [
+    {"option": "Porque tienen la capa de valencia completa", "why": "Tener la capa completa hace a un elemento poco reactivo; eso describe a los gases nobles."},
+    {"option": "Porque son los elementos más pesados de la tabla periódica", "why": "Incluyen al litio, el metal más liviano; su reactividad no depende de ser pesados."},
+    {"option": "Porque no forman compuestos con otros elementos", "why": "Forman muchísimos compuestos, como la sal (NaCl); ser reactivo significa justamente eso."}
+  ],
+  "remember": "Grupo 1: un solo electrón que «quiere» soltar, por eso reaccionan tan fácil."
+},
+{
+  "id": "CHEMISTRY_M_015",
+  "title": "Polaridad molecular",
+  "basics": "Cuando dos átomos distintos comparten electrones, el más electronegativo los atrae más hacia sí, y queda con una pequeña carga negativa mientras el otro queda con una pequeña carga positiva. Una molécula es polar cuando, en conjunto, tiene un lado más negativo y otro más positivo, como un imán con dos polos. Para eso no basta con que haya átomos distintos: también importa la forma de la molécula. Si la molécula es simétrica, las cargas se cancelan y no es polar.",
+  "steps": [
+    "El oxígeno es más electronegativo que el hidrógeno, así que atrae más los electrones compartidos.",
+    "El oxígeno queda con carga parcial negativa y los hidrógenos con carga parcial positiva.",
+    "Como la molécula de agua tiene forma angular (unos 104,5°), esas cargas no se cancelan.",
+    "Por eso el agua es polar: por su forma angular y la diferencia de electronegatividad."
+  ],
+  "distractors": [
+    {"option": "Porque está formada por dos elementos diferentes", "why": "No basta: el CO2 también tiene dos elementos distintos y no es polar porque es lineal y simétrico."},
+    {"option": "Porque siempre está en estado líquido", "why": "El agua también existe como hielo y vapor, y su polaridad no depende del estado."},
+    {"option": "Porque no puede formar enlaces de hidrógeno", "why": "El agua sí forma enlaces de hidrógeno, precisamente gracias a que es polar."}
+  ],
+  "remember": "Polaridad = diferencia de electronegatividad + forma no simétrica; el agua tiene ambas."
+},
+{
+  "id": "CHEMISTRY_M_016",
+  "title": "Reactivo limitante",
+  "basics": "En una reacción, los reactivos se combinan en proporciones fijas, como los ingredientes de una receta. Si tienes 10 panes y 3 láminas de queso y cada sándwich lleva 2 panes y 1 queso, solo puedes hacer 3 sándwiches, porque el queso se acaba primero. Ese ingrediente que se termina primero es el reactivo limitante: determina cuánto producto se puede formar. Lo que sobra, en este caso el pan, es el reactivo en exceso.",
+  "steps": [
+    "Los reactivos no siempre están en la proporción exacta que pide la reacción.",
+    "El que se agota primero detiene la reacción, aunque quede de los otros.",
+    "Por eso el reactivo limitante es el que se consume primero y fija la cantidad máxima de producto."
+  ],
+  "distractors": [
+    {"option": "El reactivo que se encuentra en mayor cantidad", "why": "Ese suele ser el reactivo en exceso, que sobra al final de la reacción."},
+    {"option": "Un reactivo que no participa en la reacción", "why": "Si no participara no sería un reactivo; el limitante participa y se consume por completo."},
+    {"option": "El producto final de la reacción", "why": "El limitante es un reactivo, es decir, algo que entra a la reacción, no lo que sale."}
+  ],
+  "remember": "El limitante es el ingrediente que se acaba primero y te obliga a dejar de cocinar."
+},
+{
+  "id": "CHEMISTRY_M_017",
+  "title": "Alotropía",
+  "basics": "Algunos elementos pueden existir en varias formas distintas según cómo se ordenan sus átomos, aunque todos los átomos sean del mismo tipo. Este fenómeno se llama alotropía, y cada forma es un alótropo. El carbono es el ejemplo más famoso: en el diamante sus átomos forman una red muy rígida, lo que lo hace durísimo, mientras que en el grafito (la mina de un lápiz) forman capas que se deslizan, por eso es blando. El oxígeno también tiene alótropos: el O2 que respiramos y el ozono (O3).",
+  "steps": [
+    "El diamante y el grafito están hechos solo de átomos de carbono.",
+    "Sus propiedades distintas se deben a que los átomos están ordenados de otra manera.",
+    "Que un mismo elemento tenga distintas estructuras se llama alotropía."
+  ],
+  "distractors": [
+    {"option": "Isomería", "why": "La isomería se da entre compuestos con la misma fórmula molecular y distinta estructura, no entre formas de un elemento."},
+    {"option": "Isotopía", "why": "Los isótopos difieren en el número de neutrones; el diamante y el grafito tienen los mismos átomos de carbono."},
+    {"option": "Polimerización", "why": "La polimerización es la unión de muchas moléculas pequeñas para formar cadenas largas, como los plásticos."}
+  ],
+  "remember": "Alótropos: mismo elemento, distinto orden de átomos (diamante y grafito)."
+},
+{
+  "id": "CHEMISTRY_H_001",
+  "title": "Principio de Le Chatelier",
+  "basics": "Muchas reacciones pueden ir en ambos sentidos: los reactivos forman productos y los productos vuelven a formar reactivos. Cuando ambas velocidades se igualan, las cantidades dejan de cambiar y se dice que la reacción está en equilibrio. El principio de Le Chatelier dice que si se altera ese equilibrio (cambiando concentración, presión o temperatura), el sistema se desplaza en la dirección que contrarresta el cambio. Es como una balanza que se reacomoda cuando le agregas peso de un lado.",
+  "steps": [
+    "Un sistema en equilibrio recibe una perturbación, por ejemplo, se agrega más reactivo.",
+    "El sistema reacciona consumiendo parte de ese exceso, formando más producto.",
+    "Así se desplaza en la dirección que contrarresta la perturbación, que es lo que predice el principio."
+  ],
+  "distractors": [
+    {"option": "El sistema permanece sin cambios ante cualquier perturbación", "why": "El principio dice justamente que el equilibrio sí se desplaza ante una perturbación."},
+    {"option": "La reacción se detiene por completo", "why": "La reacción no se detiene; cambia de dirección o de intensidad hasta alcanzar un nuevo equilibrio."},
+    {"option": "Solo la temperatura puede afectar el equilibrio", "why": "También lo afectan los cambios de concentración y, en reacciones con gases, de presión."}
+  ],
+  "remember": "Le Chatelier: el equilibrio siempre hace lo contrario de lo que le haces."
+},
+{
+  "id": "CHEMISTRY_H_002",
+  "title": "Hibridación de orbitales",
+  "basics": "Los electrones de un átomo ocupan zonas llamadas orbitales, que tienen distintas formas: los orbitales s son esféricos y los p tienen forma de lóbulos. Cuando un átomo forma enlaces, a veces sus orbitales se «mezclan» para crear orbitales nuevos e idénticos entre sí: eso es la hibridación. El nombre indica qué se mezcló: sp3 significa un orbital s más tres p, lo que da cuatro orbitales iguales. La cantidad de orbitales híbridos coincide con la cantidad de zonas de electrones alrededor del átomo.",
+  "steps": [
+    "En el metano (CH4), el carbono forma cuatro enlaces simples iguales con cuatro hidrógenos.",
+    "Necesita cuatro orbitales idénticos, así que mezcla un orbital s con tres orbitales p.",
+    "1 s + 3 p = 4 orbitales sp3, dirigidos hacia los vértices de un tetraedro (ángulos de 109,5°)."
+  ],
+  "distractors": [
+    {"option": "sp", "why": "Da solo dos orbitales híbridos con geometría lineal, como en el acetileno (C2H2) o el CO2."},
+    {"option": "sp2", "why": "Da tres orbitales híbridos en un plano, como en el etileno (C2H4), que tiene un doble enlace."},
+    {"option": "sp3d", "why": "Formaría cinco orbitales híbridos, como en el PCl5; el carbono no tiene orbitales d en su capa de valencia."}
+  ],
+  "remember": "Cuenta las zonas de electrones: 2 = sp, 3 = sp2, 4 = sp3; el metano tiene 4."
+},
+{
+  "id": "CHEMISTRY_H_003",
+  "title": "Soluciones amortiguadoras",
+  "basics": "Si echas un poco de ácido en agua pura, su pH cambia muchísimo. Una solución amortiguadora (o buffer) es una mezcla que resiste esos cambios: absorbe pequeñas cantidades de ácido o de base sin que el pH varíe mucho. Normalmente está formada por un ácido débil y su base conjugada, como el ácido acético y el acetato: uno neutraliza las bases que llegan y el otro, los ácidos. Nuestra sangre usa un buffer de ácido carbónico y bicarbonato para mantener su pH cerca de 7,4.",
+  "steps": [
+    "Un buffer contiene dos componentes que reaccionan con lo que llegue: uno con los ácidos y otro con las bases.",
+    "Si se agrega un poco de ácido, la base conjugada lo neutraliza; si se agrega base, el ácido débil la neutraliza.",
+    "Por eso su característica es resistir cambios significativos de pH ante pequeñas adiciones de ácido o base."
+  ],
+  "distractors": [
+    {"option": "Cambia drásticamente de pH ante pequeñas adiciones de ácido o base", "why": "Es justo lo contrario de lo que hace un buffer; eso le pasa al agua pura."},
+    {"option": "Solo puede existir en estado sólido", "why": "Los buffers son disoluciones líquidas, como la sangre."},
+    {"option": "No contiene ni ácidos ni bases", "why": "Un buffer contiene precisamente un ácido débil y su base conjugada."}
+  ],
+  "remember": "El buffer es el «amortiguador» del pH: absorbe los golpes de ácido o base."
+},
+{
+  "id": "CHEMISTRY_H_004",
+  "title": "Energía libre de Gibbs",
+  "basics": "Una reacción espontánea es la que puede ocurrir por sí sola, sin que haya que aportarle energía continuamente, como el hierro que se oxida con el tiempo (espontáneo no significa rápido). Para saber si una reacción es espontánea se usa la energía libre de Gibbs, con la fórmula ΔG = ΔH − TΔS. En ella, ΔH es el calor que se libera o absorbe (entalpía), T es la temperatura absoluta y ΔS es el cambio en el desorden (entropía). Si ΔG es negativo, la reacción es espontánea; si es positivo, no lo es.",
+  "steps": [
+    "A temperatura y presión constantes, el criterio de espontaneidad lo da ΔG.",
+    "ΔG combina dos tendencias: liberar energía (ΔH negativo) y aumentar el desorden (ΔS positivo).",
+    "Cuando el balance ΔH − TΔS da un resultado negativo, la reacción es espontánea: ΔG < 0."
+  ],
+  "distractors": [
+    {"option": "Que la entalpía (ΔH) sea positiva", "why": "Un ΔH positivo significa que la reacción absorbe calor, lo que más bien juega en contra de la espontaneidad."},
+    {"option": "Que la entropía (ΔS) sea siempre cero", "why": "La entropía puede cambiar en cualquier sentido, y un aumento de ΔS en realidad favorece la espontaneidad."},
+    {"option": "Que la reacción libere luz visible", "why": "Emitir luz no es un criterio termodinámico; muchas reacciones espontáneas no emiten luz."}
+  ],
+  "remember": "ΔG negativo = la reacción puede ocurrir sola."
+},
+{
+  "id": "CHEMISTRY_H_005",
+  "title": "Exclusión de Pauli",
+  "basics": "Cada electrón de un átomo se puede describir con cuatro números cuánticos, que funcionan como una dirección: el nivel de energía (n), la forma del orbital (l), su orientación (ml) y el espín (ms), que puede tomar dos valores. El principio de exclusión de Pauli dice que dos electrones del mismo átomo no pueden tener los cuatro números iguales. Es como un cine donde cada butaca tiene un número único: no pueden sentarse dos personas en la misma. Por eso, en cada orbital caben como máximo dos electrones, y con espines opuestos.",
+  "steps": [
+    "Cada electrón queda identificado por sus cuatro números cuánticos: n, l, ml y ms.",
+    "Dos electrones en el mismo orbital comparten n, l y ml, así que deben diferir en el espín.",
+    "Por eso el principio establece que dos electrones no pueden tener los cuatro números cuánticos idénticos."
+  ],
+  "distractors": [
+    {"option": "Todos los electrones de un átomo deben tener la misma energía", "why": "Los electrones ocupan distintos niveles de energía; el principio impide justamente que todos estén en el mismo estado."},
+    {"option": "Los electrones solo pueden existir en el núcleo", "why": "Los electrones están fuera del núcleo, en los orbitales."},
+    {"option": "Un átomo solo puede tener un electrón en total", "why": "Solo el hidrógeno tiene un electrón; el principio limita cuántos electrones caben por orbital, no por átomo."}
+  ],
+  "remember": "Pauli: cada electrón tiene su «dirección» única; máximo dos por orbital, con espines opuestos."
+},
+{
+  "id": "CHEMISTRY_H_006",
+  "title": "Orden de reacción",
+  "basics": "La velocidad de una reacción indica qué tan rápido se gastan los reactivos o se forman los productos. Muchas veces depende de la concentración de los reactivos, y esa relación se escribe en una ley de velocidad, como v = k[A]ⁿ, donde [A] es la concentración de A y k es una constante. El exponente n se llama orden de reacción respecto a A. Si n = 1, duplicar [A] duplica la velocidad; si n = 2, duplicar [A] la cuadruplica.",
+  "steps": [
+    "La ley dada es v = k[A]², así que el exponente de [A] es 2.",
+    "El orden respecto a un reactivo es justamente ese exponente.",
+    "Por ejemplo, si [A] se duplica, la velocidad se multiplica por 2² = 4.",
+    "Por lo tanto, la reacción es de segundo orden respecto a A."
+  ],
+  "distractors": [
+    {"option": "Orden cero respecto a A", "why": "Sería el caso de v = k[A]⁰ = k, donde la velocidad no depende de [A]."},
+    {"option": "Primer orden respecto a A", "why": "Correspondería a v = k[A], con exponente 1."},
+    {"option": "Orden infinito respecto a A", "why": "No existe un orden infinito; el orden es el exponente, que aquí vale 2."}
+  ],
+  "remember": "El orden de reacción es el exponente de la concentración en la ley de velocidad."
+},
+{
+  "id": "CHEMISTRY_H_007",
+  "title": "Teoría VSEPR",
+  "basics": "Las moléculas tienen formas tridimensionales, y esa forma influye en cómo se comportan. La teoría VSEPR (o TRPEV) explica esa forma con una idea sencilla: los pares de electrones alrededor del átomo central tienen carga negativa y se repelen entre sí. Por eso se acomodan lo más lejos posible unos de otros, como globos atados por un mismo nudo, que se separan solos. Así, dos pares dan una forma lineal, tres una triangular plana y cuatro una tetraédrica.",
+  "steps": [
+    "La teoría cuenta cuántos pares de electrones hay alrededor del átomo central.",
+    "Esos pares se repelen y se ubican lo más separados posible.",
+    "Por ejemplo, en el metano los cuatro pares forman un tetraedro; así la teoría predice la geometría molecular."
+  ],
+  "distractors": [
+    {"option": "La masa molecular de un compuesto", "why": "La masa molecular se obtiene sumando las masas de los átomos, sin necesidad de ninguna teoría de repulsión."},
+    {"option": "La solubilidad de un compuesto en agua", "why": "La forma puede influir en la solubilidad, pero la teoría VSEPR predice la geometría, no la solubilidad."},
+    {"option": "La velocidad de una reacción química", "why": "La velocidad de reacción la estudia la cinética química, no la teoría VSEPR."}
+  ],
+  "remember": "VSEPR: los pares de electrones se repelen y se alejan, y así dibujan la forma de la molécula."
+},
+{
+  "id": "CHEMISTRY_H_008",
+  "title": "Entropía",
+  "basics": "La entropía mide, de forma simple, el grado de desorden de un sistema o, más exactamente, cuántas maneras distintas tiene de organizarse su energía. Un sistema aislado es uno que no intercambia ni materia ni energía con su entorno. La segunda ley de la termodinámica dice que en un sistema aislado la entropía total nunca disminuye por sí sola: tiende a aumentar o, en el caso ideal, a mantenerse igual. Por eso un cubo de hielo se derrite en una habitación cálida, pero el agua nunca se congela sola en esa misma habitación.",
+  "steps": [
+    "La pregunta se refiere a un sistema aislado, sin intercambios con el exterior.",
+    "Según la segunda ley, en ese sistema la entropía total no puede disminuir espontáneamente.",
+    "Solo puede aumentar o, en procesos ideales reversibles, permanecer igual."
+  ],
+  "distractors": [
+    {"option": "Tiende a disminuir espontáneamente", "why": "Es lo que prohíbe la segunda ley en un sistema aislado."},
+    {"option": "Tiende a mantenerse siempre constante", "why": "Solo se mantiene en procesos ideales reversibles; en los procesos reales aumenta."},
+    {"option": "Se vuelve negativa en reacciones exotérmicas", "why": "La entropía no se vuelve negativa por liberar calor; además, el calor liberado aumenta la entropía del entorno."}
+  ],
+  "remember": "En un sistema aislado el desorden nunca baja solo: la entropía siempre sube o se queda igual."
+},
+{
+  "id": "CHEMISTRY_H_009",
+  "title": "Sustancias anfóteras",
+  "basics": "Según una definición muy usada, un ácido es una sustancia que entrega iones de hidrógeno (H⁺) y una base es una sustancia que los recibe. Algunas sustancias pueden hacer ambas cosas según con quién reaccionen: se llaman anfóteras. El agua es el ejemplo clásico: frente a un ácido fuerte recibe H⁺ y actúa como base, y frente a una base como el amoníaco entrega H⁺ y actúa como ácido. Es como una persona que en un juego puede ser atacante o defensora según el equipo rival.",
+  "steps": [
+    "Frente al ácido clorhídrico, el agua recibe un H⁺ y forma H3O⁺: actúa como base.",
+    "Frente al amoníaco, el agua entrega un H⁺ y forma OH⁻: actúa como ácido.",
+    "Como puede comportarse de ambas formas según la sustancia con la que reacciona, el agua es anfótera."
+  ],
+  "distractors": [
+    {"option": "Que no reacciona con ácidos ni con bases", "why": "Es lo contrario: una sustancia anfótera puede reaccionar con ambos."},
+    {"option": "Que solo existe en estado gaseoso", "why": "El agua y el hidróxido de aluminio son anfóteros y no son gases a temperatura ambiente."},
+    {"option": "Que siempre tiene carga eléctrica negativa", "why": "Ser anfótero no depende de la carga; el agua, por ejemplo, es neutra."}
+  ],
+  "remember": "«Anfi» significa ambos: una sustancia anfótera juega de ácido o de base."
+},
+{
+  "id": "CHEMISTRY_H_010",
+  "title": "Regla de Markovnikov",
+  "basics": "Un alqueno es una molécula orgánica con un doble enlace entre dos carbonos, como el propeno (CH2=CH−CH3). Cuando se le agrega un ácido como HBr, el doble enlace se abre: el H se pega a uno de esos carbonos y el halógeno (Br) al otro. Si el alqueno es asimétrico, hay dos opciones posibles, y la regla de Markovnikov predice cuál predomina. Se resume con la frase «al que tiene, se le dará»: el H va al carbono del doble enlace que ya tiene más hidrógenos.",
+  "steps": [
+    "En el propeno, el carbono del extremo (CH2) tiene 2 hidrógenos y el del medio (CH) tiene 1.",
+    "Según Markovnikov, el H del HBr se une al CH2, que ya tiene más hidrógenos.",
+    "El Br queda en el carbono central y se forma 2-bromopropano (CH3−CHBr−CH3), porque así se pasa por el carbocatión más estable."
+  ],
+  "distractors": [
+    {"option": "El hidrógeno se adiciona al carbono con menos sustituyentes de hidrógeno", "why": "Es al revés: el hidrógeno va al carbono que ya tiene más hidrógenos."},
+    {"option": "El halógeno siempre se adiciona al carbono terminal", "why": "El halógeno suele ir al carbono más sustituido, que en el propeno es el central y no el terminal."},
+    {"option": "La reacción no depende de la estructura del alqueno", "why": "La regla existe justamente porque el resultado depende de qué carbonos tienen más hidrógenos."}
+  ],
+  "remember": "Markovnikov: «al que tiene, se le dará»; el H va al carbono con más H."
+},
+{
+  "id": "CHEMISTRY_H_011",
+  "title": "Estados de oxidación",
+  "basics": "El estado de oxidación es una carga «de contabilidad» que se le asigna a cada átomo para seguir el movimiento de electrones en un compuesto. Hay reglas fijas: el oxígeno casi siempre vale −2 y el hidrógeno +1. Además, la suma de los estados de oxidación de todos los átomos debe ser igual a la carga total: 0 en una molécula neutra o la carga del ion si es un ion. Con eso se puede despejar el valor de un átomo desconocido, como en una ecuación.",
+  "steps": [
+    "En SO4²⁻ hay 4 oxígenos con −2 cada uno: 4 × (−2) = −8.",
+    "La suma total debe ser igual a la carga del ion, que es −2.",
+    "Se plantea S + (−8) = −2, de donde S = −2 + 8 = +6.",
+    "El estado de oxidación del azufre en el sulfato es +6."
+  ],
+  "distractors": [
+    {"option": "+2", "why": "Con +2 la suma daría +2 − 8 = −6, que no coincide con la carga −2 del ion."},
+    {"option": "+4", "why": "Es el estado del azufre en el ion sulfito (SO3²⁻), que tiene solo 3 oxígenos."},
+    {"option": "-2", "why": "Es el estado del azufre en el ion sulfuro (S²⁻), cuando no está unido a oxígenos."}
+  ],
+  "remember": "Suma todos los estados de oxidación y deben dar la carga total del ion."
+},
+{
+  "id": "CHEMISTRY_H_012",
+  "title": "Propiedades coligativas",
+  "basics": "Una disolución se forma cuando una sustancia (soluto) se disuelve en otra (disolvente), como sal en agua. Las propiedades coligativas son las que cambian solo según cuántas partículas de soluto hay disueltas, sin importar qué sustancia sea. Las cuatro principales son el descenso del punto de congelación, el aumento del punto de ebullición, la disminución de la presión de vapor y la presión osmótica. Por eso se echa sal en calles con hielo: las partículas disueltas hacen que el agua se congele a una temperatura más baja.",
+  "steps": [
+    "Hay que buscar una propiedad de la disolución que dependa solo de la cantidad de partículas disueltas.",
+    "Al disolver un soluto, el agua ya no se congela a 0 °C sino a una temperatura menor, y mientras más partículas, mayor es el descenso.",
+    "Por eso el descenso del punto de congelación (descenso crioscópico) es una propiedad coligativa."
+  ],
+  "distractors": [
+    {"option": "El color de la disolución", "why": "El color depende de qué sustancia está disuelta, no solo de cuántas partículas hay."},
+    {"option": "La densidad del soluto puro", "why": "Es una propiedad del soluto por sí solo, no de la disolución."},
+    {"option": "La conductividad eléctrica del disolvente puro", "why": "Es una propiedad del disolvente sin nada disuelto, así que no puede depender de las partículas de soluto."}
+  ],
+  "remember": "Coligativa = depende de cuántas partículas hay disueltas, no de cuáles son."
+},
+{
+  "id": "CHEMISTRY_H_013",
+  "title": "Resonancia",
+  "basics": "Las estructuras de Lewis son dibujos que muestran cómo se distribuyen los electrones en una molécula, con líneas para los enlaces. En algunas moléculas, ningún dibujo único describe bien la realidad, porque ciertos electrones no están fijos entre dos átomos sino repartidos (deslocalizados) entre varios. Entonces se dibujan varias estructuras, llamadas de resonancia, y la molécula real es una mezcla o «promedio» de todas. Es como describir un rinoceronte como una mezcla entre un dragón y un unicornio: el animal real no es ninguno de los dos, es algo intermedio.",
+  "steps": [
+    "En el ozono (O3) se puede dibujar el doble enlace a la izquierda o a la derecha del oxígeno central.",
+    "En la realidad, ambos enlaces O−O miden lo mismo, algo intermedio entre un enlace simple y uno doble.",
+    "Las estructuras de resonancia son distintas formas de representar esa deslocalización, que una sola estructura de Lewis no logra describir."
+  ],
+  "distractors": [
+    {"option": "Diferentes compuestos que coexisten en equilibrio químico", "why": "Las estructuras de resonancia no son sustancias reales que se transformen entre sí; son dibujos de una misma molécula."},
+    {"option": "Isótopos del mismo elemento", "why": "Los isótopos difieren en neutrones; la resonancia trata sobre la distribución de electrones."},
+    {"option": "Reacciones secundarias no deseadas", "why": "La resonancia no es una reacción, sino una forma de representar los electrones de una molécula."}
+  ],
+  "remember": "La molécula real es el «promedio» de sus estructuras de resonancia, no una que salta entre ellas."
+},
+{
+  "id": "CHEMISTRY_H_014",
+  "title": "Constante de equilibrio",
+  "basics": "Cuando una reacción reversible llega al equilibrio, las cantidades de reactivos y productos dejan de cambiar. La constante de equilibrio Kc resume esa situación: es, en esencia, la concentración de los productos dividida por la de los reactivos (cada una elevada a su coeficiente). Si Kc es mucho mayor que 1, el numerador (productos) es mucho más grande que el denominador (reactivos). Si Kc es mucho menor que 1, ocurre lo contrario y predominan los reactivos.",
+  "steps": [
+    "Kc es aproximadamente productos ÷ reactivos en el equilibrio.",
+    "Si Kc es mucho mayor que 1, por ejemplo 10⁵, los productos superan con creces a los reactivos.",
+    "Por lo tanto, el equilibrio favorece fuertemente a los productos."
+  ],
+  "distractors": [
+    {"option": "El equilibrio favorece fuertemente a los reactivos", "why": "Eso ocurre cuando Kc es mucho menor que 1."},
+    {"option": "La reacción no alcanza nunca el equilibrio", "why": "Kc se define precisamente en el equilibrio, así que la reacción sí lo alcanza."},
+    {"option": "La reacción es necesariamente muy lenta", "why": "Kc indica hasta dónde llega la reacción, no qué tan rápido; la rapidez es tema de la cinética."}
+  ],
+  "remember": "Kc grande = gana el lado de los productos; Kc pequeña = gana el de los reactivos."
+},
+{
+  "id": "CHEMISTRY_H_015",
+  "title": "Aromaticidad y Hückel",
+  "basics": "Algunas moléculas con forma de anillo, como el benceno, son especialmente estables: se llaman aromáticas. Para serlo deben cumplir varias condiciones: ser cíclicas, planas, tener electrones π (de los dobles enlaces o pares libres) repartidos por todo el anillo, y tener el número correcto de esos electrones. La regla de Hückel dice que ese número debe ser 4n + 2, donde n es un entero no negativo (0, 1, 2, ...). Eso da 2, 6, 10, 14... electrones π.",
+  "steps": [
+    "La regla de Hückel exige 4n + 2 electrones π deslocalizados, con n = 0, 1, 2, ...",
+    "El benceno tiene 3 dobles enlaces, es decir, 6 electrones π.",
+    "Con n = 1: 4 × 1 + 2 = 6, así que el benceno cumple la regla y es aromático."
+  ],
+  "distractors": [
+    {"option": "4n electrones", "why": "Los anillos planos conjugados con 4n electrones π, como el ciclobutadieno (4), son antiaromáticos e inestables."},
+    {"option": "Exactamente 6 electrones en todos los casos sin excepción", "why": "6 es solo el caso n = 1; también hay aromáticos con 2 electrones π, como el catión ciclopropenilo (n = 0)."},
+    {"option": "Un número impar de electrones", "why": "4n + 2 siempre da un número par, así que nunca puede ser impar."}
+  ],
+  "remember": "Aromático = 4n + 2 electrones π: 2, 6, 10, 14...; el benceno tiene 6."
+},
+{
+  "id": "CHEMISTRY_H_016",
+  "title": "Catalizadores y activación",
+  "basics": "Para que una reacción comience, las moléculas deben chocar con suficiente energía para romper sus enlaces: esa energía mínima se llama energía de activación. Se puede imaginar como una colina que hay que subir antes de bajar al otro lado. Un catalizador ofrece un camino alternativo, como un túnel a través de la colina, que requiere menos energía. Así la reacción ocurre más rápido, pero el punto de partida y el de llegada siguen siendo los mismos.",
+  "steps": [
+    "La energía de activación es la barrera que deben superar los reactivos.",
+    "El catalizador ofrece una vía de reacción distinta, con una barrera más baja.",
+    "Por lo tanto, disminuye la energía de activación y acelera la reacción sin cambiar la energía total liberada o absorbida."
+  ],
+  "distractors": [
+    {"option": "La aumenta, haciendo la reacción más lenta pero más completa", "why": "Un catalizador hace lo contrario, y además no cambia cuánto producto se obtiene."},
+    {"option": "No tiene ningún efecto sobre la energía de activación", "why": "Precisamente funciona bajando la energía de activación; por eso acelera la reacción."},
+    {"option": "Elimina por completo la necesidad de energía de activación", "why": "La reduce, pero siempre queda una barrera que superar."}
+  ],
+  "remember": "El catalizador no elimina la colina: abre un túnel más bajo para cruzarla."
+}
+]

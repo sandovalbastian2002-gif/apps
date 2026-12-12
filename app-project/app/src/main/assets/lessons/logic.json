@@ -1,0 +1,804 @@
+[
+  {
+    "id": "LOGIC_E_001",
+    "title": "Secuencias aritméticas",
+    "basics": "Una secuencia es una lista de números ordenados que siguen una regla. La forma más simple de regla es sumar siempre la misma cantidad para pasar de un número al siguiente; a eso se le llama secuencia aritmética. Para descubrir la regla, resta cada número menos el anterior y mira si la diferencia se repite. Por ejemplo, en 10, 20, 30, 40 siempre se suma 10.",
+    "steps": [
+      "Calcula las diferencias: 3 − 1 = 2, 5 − 3 = 2, 7 − 5 = 2.",
+      "La regla es sumar 2 cada vez (son los números impares).",
+      "El siguiente es 7 + 2 = 9."
+    ],
+    "distractors": [
+      {"option": "8", "why": "Saldría sumando solo 1, pero la regla es sumar 2 (y 8 es par)."},
+      {"option": "10", "why": "Saldría sumando 3; además es par y la secuencia es de impares."},
+      {"option": "11", "why": "Salta un impar: después del 7 viene el 9, no el 11."}
+    ],
+    "remember": "Resta cada número menos el anterior: si la diferencia se repite, ya tienes la regla."
+  },
+  {
+    "id": "LOGIC_E_002",
+    "title": "Silogismos",
+    "basics": "Un silogismo es un razonamiento con dos afirmaciones de partida (premisas) y una conclusión que se deduce de ellas con total seguridad. La forma clásica es: \"Todos los A son B\" y \"X es un A\", por lo tanto \"X es B\". Piensa en cajas: si la caja de los perros está completamente dentro de la caja de los animales, cualquier cosa que esté en la caja de los perros también está en la de los animales. Ojo: que todos los A sean B no significa que todos los B sean A.",
+    "steps": [
+      "Premisa 1: todos los perros son animales (los perros están dentro del grupo de animales).",
+      "Premisa 2: Rex es un perro (Rex está en el grupo de los perros).",
+      "Como el grupo de perros está dentro del de animales, Rex es un animal."
+    ],
+    "distractors": [
+      {"option": "Rex no es un animal", "why": "Contradice directamente las premisas: si Rex es perro y todo perro es animal, Rex es animal."},
+      {"option": "Todos los animales son perros", "why": "Invierte la premisa; que todo perro sea animal no significa que todo animal sea perro."},
+      {"option": "No se puede concluir nada", "why": "Sí se puede: las dos premisas juntas permiten concluir con certeza que Rex es un animal."}
+    ],
+    "remember": "Si todos los A son B y X es A, entonces X es B (pero no al revés)."
+  },
+  {
+    "id": "LOGIC_E_003",
+    "title": "Patrones que se repiten",
+    "basics": "Un patrón repetitivo es una serie de elementos que se repite una y otra vez en el mismo orden, como los colores de un semáforo o los días de la semana. Para encontrar el siguiente elemento, identifica el bloque que se repite y luego continúa la cuenta. Por ejemplo, en rojo, azul, rojo, azul, el bloque es \"rojo, azul\". Una vez que conoces el bloque, solo debes ver en qué parte del bloque vas.",
+    "steps": [
+      "Observa la serie: círculo, cuadrado, círculo, cuadrado.",
+      "El bloque que se repite es \"círculo, cuadrado\".",
+      "Terminó en cuadrado, así que vuelve a empezar el bloque: círculo."
+    ],
+    "distractors": [
+      {"option": "Triángulo", "why": "El triángulo nunca aparece en el patrón, así que no hay razón para que aparezca ahora."},
+      {"option": "Cuadrado", "why": "Repetiría el cuadrado dos veces seguidas, rompiendo la alternancia."},
+      {"option": "Rectángulo", "why": "El rectángulo no forma parte del bloque que se repite."}
+    ],
+    "remember": "Encuentra el bloque que se repite y sigue contando dentro de él."
+  },
+  {
+    "id": "LOGIC_E_004",
+    "title": "Acertijos de doble sentido",
+    "basics": "Muchos acertijos juegan con palabras que tienen más de un significado. La pista suena extraña si la tomas literalmente, pero tiene sentido si piensas en otro uso de la palabra. Por ejemplo, la \"pata\" de una mesa no es la de un animal. La estrategia es preguntarte: ¿qué objeto tiene algo que se llame así, aunque no sea lo mismo?",
+    "steps": [
+      "\"Tengo manos pero no puedo aplaudir\": busca un objeto con partes llamadas \"manos\".",
+      "En algunos lugares, a las agujas del reloj se les llama \"manecillas\" o \"manos\".",
+      "\"Tengo números pero no soy calculadora\": el reloj tiene números en su cara. La respuesta es un reloj."
+    ],
+    "distractors": [
+      {"option": "Un libro", "why": "Puede tener números de página, pero no tiene nada que se llame \"manos\"."},
+      {"option": "Una regla", "why": "Tiene números, pero no tiene \"manos\"."},
+      {"option": "Un teléfono", "why": "Tiene números en el teclado, pero no tiene \"manos\"; además puede hacer cálculos."}
+    ],
+    "remember": "En los acertijos, busca el otro significado de la palabra: las \"manos\" del reloj son sus agujas."
+  },
+  {
+    "id": "LOGIC_E_005",
+    "title": "El intruso del grupo",
+    "basics": "En los ejercicios de \"cuál no pertenece\", todos los elementos menos uno comparten una característica, y debes encontrar al que no la tiene. Con números, las características más comunes son: ser par o impar, ser múltiplo de algo o ir en cierto orden. Un número es par si se puede dividir en 2 sin que sobre nada (2, 4, 6, 8...) e impar si sobra 1 (1, 3, 5, 7, 9...). Es como encontrar al único que llegó sin uniforme a la sala.",
+    "steps": [
+      "Revisa una característica simple: ¿cada número es par o impar?",
+      "2, 4, 6 y 8 son pares.",
+      "9 es impar, así que es el que no pertenece al grupo."
+    ],
+    "distractors": [
+      {"option": "2", "why": "El 2 es par, como 4, 6 y 8, así que sí pertenece al grupo."},
+      {"option": "6", "why": "El 6 es par, igual que la mayoría del grupo."},
+      {"option": "4", "why": "El 4 es par, así que comparte la característica del grupo."}
+    ],
+    "remember": "Busca lo que comparten casi todos; el intruso es el único que no lo cumple."
+  },
+  {
+    "id": "LOGIC_E_006",
+    "title": "Ordenar por comparaciones",
+    "basics": "Cuando te dan comparaciones como \"A es más alto que B\", puedes ordenar a todos en una fila del más alto al más bajo. Las comparaciones de este tipo son transitivas: si A es más alto que B y B es más alto que C, entonces A también es más alto que C. Para no confundirte, dibuja una línea y ve ubicando a cada persona según lo que dice cada pista. Así el más alto queda en un extremo y el más bajo en el otro.",
+    "steps": [
+      "Ana es más alta que Beto: Ana > Beto.",
+      "Beto es más alto que Carlos: Beto > Carlos.",
+      "Juntando: Ana > Beto > Carlos, así que el más bajo es Carlos."
+    ],
+    "distractors": [
+      {"option": "Ana", "why": "Ana es la más alta, no la más baja."},
+      {"option": "Beto", "why": "Beto está al medio: es más bajo que Ana pero más alto que Carlos."},
+      {"option": "No se puede saber", "why": "Sí se puede: las dos pistas juntas dan el orden completo."}
+    ],
+    "remember": "Si A > B y B > C, entonces A > C: ordena en una línea y lee los extremos."
+  },
+  {
+    "id": "LOGIC_E_007",
+    "title": "Secuencias de letras",
+    "basics": "Las secuencias de letras funcionan como las de números si piensas en la posición de cada letra en el alfabeto: A = 1, B = 2, C = 3, y así sucesivamente. Luego buscas cuánto avanza la secuencia en cada paso. Por ejemplo, A, B, C avanza de 1 en 1, y A, D, G avanza de 3 en 3. Escribir el alfabeto a mano ayuda mucho a no saltarse letras.",
+    "steps": [
+      "Pasa las letras a posiciones: A = 1, C = 3, E = 5, G = 7.",
+      "Cada paso avanza 2 posiciones (se salta una letra).",
+      "7 + 2 = 9, y la letra número 9 es la I."
+    ],
+    "distractors": [
+      {"option": "H", "why": "La H avanza solo 1 posición desde la G; la regla es avanzar 2."},
+      {"option": "J", "why": "La J avanza 3 posiciones desde la G, una de más."},
+      {"option": "F", "why": "La F retrocede, pero la secuencia siempre avanza."}
+    ],
+    "remember": "Convierte las letras en números (A = 1, B = 2...) y busca el salto."
+  },
+  {
+    "id": "LOGIC_E_008",
+    "title": "Peso y volumen",
+    "basics": "El peso (o masa) indica cuánta materia tiene algo, y se mide en kilos o gramos. El volumen indica cuánto espacio ocupa. Dos cosas pueden pesar lo mismo y ocupar espacios muy distintos: un kilo de algodón llena una bolsa grande, mientras un kilo de hierro cabe en la mano. Esta pregunta es una trampa clásica: nuestra intuición asocia \"piedra\" con pesado, pero los números mandan.",
+    "steps": [
+      "Ambos montones pesan exactamente \"un kilo\": lo dice la pregunta.",
+      "Lo que cambia entre plumas y piedras es el volumen, no el peso.",
+      "Por lo tanto, pesan lo mismo."
+    ],
+    "distractors": [
+      {"option": "El kilo de plumas", "why": "Las plumas ocupan más espacio, pero un kilo sigue siendo un kilo."},
+      {"option": "El kilo de piedras", "why": "Es la trampa de la intuición: las piedras parecen pesadas, pero aquí ambos pesan un kilo."},
+      {"option": "Depende del color", "why": "El color no cambia el peso de nada."}
+    ],
+    "remember": "Un kilo es un kilo, sea de lo que sea: cambia el volumen, no el peso."
+  },
+  {
+    "id": "LOGIC_E_009",
+    "title": "Acertijos al revés",
+    "basics": "Algunos acertijos describen algo que se comporta al contrario de lo habitual: normalmente, cuando le quitas algo a un objeto, se achica. La clave es buscar una cosa que crezca justamente cuando le quitas material. Estos acertijos entrenan a pensar en lo que \"falta\" y no solo en lo que \"hay\". Un ejemplo parecido: \"¿qué se moja mientras seca?\" (la toalla).",
+    "steps": [
+      "Cavar significa sacar tierra o material.",
+      "Casi todo se achica cuando le sacas material, pero un hoyo es justamente el espacio vacío.",
+      "Mientras más tierra sacas, más grande queda el hoyo."
+    ],
+    "distractors": [
+      {"option": "Un pastel", "why": "Si \"cavas\" en un pastel, se achica: le estás quitando pastel."},
+      {"option": "Una cuerda", "why": "Una cuerda no se cava, y cortarla no la hace más grande."},
+      {"option": "Una manzana", "why": "Si le sacas pedazos a una manzana, queda más pequeña."}
+    ],
+    "remember": "Un hoyo es lo único que crece mientras más le quitas."
+  },
+  {
+    "id": "LOGIC_E_010",
+    "title": "Contar días",
+    "basics": "La semana tiene 7 días que se repiten en orden: lunes, martes, miércoles, jueves, viernes, sábado y domingo. Para saber qué día será dentro de cierta cantidad de días, cuenta hacia adelante desde hoy, sin contar el día de hoy. Si la cantidad es grande, puedes restar grupos de 7, porque cada 7 días se vuelve al mismo día. Contar con los dedos ayuda a no equivocarse.",
+    "steps": [
+      "Hoy es lunes y no se cuenta.",
+      "Día 1: martes. Día 2: miércoles. Día 3: jueves.",
+      "Dentro de 3 días será jueves."
+    ],
+    "distractors": [
+      {"option": "Miércoles", "why": "Sale de contar el lunes como día 1; hoy no se cuenta."},
+      {"option": "Viernes", "why": "Es contar un día de más: viernes está a 4 días del lunes."},
+      {"option": "Martes", "why": "Martes es dentro de 1 día, no de 3."}
+    ],
+    "remember": "Para contar días hacia adelante, el día de hoy no cuenta: empieza desde mañana."
+  },
+  {
+    "id": "LOGIC_E_011",
+    "title": "Clasificar por categorías",
+    "basics": "Clasificar es agrupar cosas según lo que tienen en común. En los ejercicios de \"cuál no pertenece\", la mayoría de los elementos comparten una categoría y uno queda fuera. Las categorías pueden ser seres vivos versus objetos, frutas versus verduras, colores, etc. La estrategia es preguntarte \"¿qué son estas cosas?\" y buscar la respuesta que le sirve a casi todas.",
+    "steps": [
+      "Pregúntate qué es cada elemento.",
+      "Perro, gato y loro son animales (seres vivos).",
+      "La mesa es un objeto sin vida, así que es la que no pertenece."
+    ],
+    "distractors": [
+      {"option": "Perro", "why": "El perro es un animal, como el gato y el loro."},
+      {"option": "Gato", "why": "El gato es un animal, así que sí pertenece al grupo."},
+      {"option": "Loro", "why": "Aunque es un ave y no un mamífero, sigue siendo un animal como los otros."}
+    ],
+    "remember": "Pregúntate \"¿qué son?\": el que tenga otra respuesta es el intruso."
+  },
+  {
+    "id": "LOGIC_E_012",
+    "title": "Múltiplos de 5",
+    "basics": "Una secuencia aritmética avanza sumando siempre la misma cantidad. Para descubrirla, resta cada número menos el anterior. Contar de 5 en 5 es muy común: es como contar monedas de 5 pesos (5, 10, 15, 20...). Todos los números de esa serie son múltiplos de 5 y terminan en 0 o en 5.",
+    "steps": [
+      "Diferencias: 10 − 5 = 5, 15 − 10 = 5, 20 − 15 = 5.",
+      "La regla es sumar 5.",
+      "El siguiente es 20 + 5 = 25."
+    ],
+    "distractors": [
+      {"option": "22", "why": "Saldría sumando 2; además no termina en 0 ni en 5."},
+      {"option": "24", "why": "Saldría sumando 4; no es múltiplo de 5."},
+      {"option": "30", "why": "Se salta un término: 30 viene después del 25."}
+    ],
+    "remember": "Contando de 5 en 5, todos los números terminan en 0 o en 5."
+  },
+  {
+    "id": "LOGIC_E_013",
+    "title": "Representaciones",
+    "basics": "Una representación es algo que muestra una cosa sin ser esa cosa. Un dibujo de un perro no ladra, y una foto de una torta no se puede comer. Muchos acertijos describen algo que \"tiene\" elementos pero sin sus partes reales: eso es una pista de que se trata de una representación. La clave es buscar un objeto que muestre todos esos elementos a la vez.",
+    "steps": [
+      "Tiene ciudades sin casas, bosques sin árboles y agua sin peces: son ciudades, bosques y agua \"dibujados\".",
+      "Necesitamos algo que represente lugares geográficos.",
+      "Un mapa muestra ciudades, bosques y ríos o mares, pero solo como dibujos: es un mapa."
+    ],
+    "distractors": [
+      {"option": "Un sueño", "why": "En un sueño podrías imaginar casas o árboles; no es una representación fija de geografía."},
+      {"option": "Un libro", "why": "Un libro puede hablar de ciudades, pero no está hecho para mostrar ciudades, bosques y agua a la vez."},
+      {"option": "Un cuadro", "why": "Un cuadro podría pintar un bosque, pero lo normal es que muestre los árboles; no es la respuesta que encaja con todas las pistas."}
+    ],
+    "remember": "\"Lo tiene, pero sin lo real\" suele apuntar a una representación, como un mapa."
+  },
+  {
+    "id": "LOGIC_E_014",
+    "title": "Posiciones en una carrera",
+    "basics": "En una carrera, tu posición indica cuántas personas van delante de ti: si vas segundo, hay una persona adelante. Cuando adelantas a alguien, tomas su lugar y esa persona queda justo detrás de ti. Es una pregunta trampa porque la intuición dice \"si adelanto al segundo, quedo primero\", pero el primero sigue estando adelante. Imagínalo paso a paso con personas reales.",
+    "steps": [
+      "Antes del adelantamiento, la persona en segundo lugar va justo delante de ti (tú vas tercero).",
+      "Al adelantarla, ocupas su lugar y ella pasa a tercero.",
+      "El primero sigue adelante, así que tú quedas segundo."
+    ],
+    "distractors": [
+      {"option": "Primero", "why": "Para quedar primero tendrías que adelantar a quien va en primer lugar, no al segundo."},
+      {"option": "Tercero", "why": "Tercero era tu posición antes de adelantar; al pasar al segundo, subes un lugar."},
+      {"option": "No cambia", "why": "Adelantar a alguien siempre te hace subir una posición."}
+    ],
+    "remember": "Al adelantar a alguien, tomas exactamente su lugar."
+  },
+  {
+    "id": "LOGIC_E_015",
+    "title": "Encontrar el intruso",
+    "basics": "En estos ejercicios, todos los elementos comparten algo menos uno. Con palabras, la característica común puede ser su significado (todos son colores, animales, números...) y no su forma. Por eso no basta con mirar cuántas letras tienen: hay que pensar qué significan. Pregúntate \"¿qué representa cada palabra?\" y busca la que no encaja.",
+    "steps": [
+      "UNO, DOS y TRES son nombres de números.",
+      "SOL es una estrella, no una cantidad.",
+      "Por lo tanto, SOL es la palabra que no representa un número."
+    ],
+    "distractors": [
+      {"option": "UNO", "why": "UNO es el número 1, así que pertenece al grupo."},
+      {"option": "DOS", "why": "DOS es el número 2; tiene tres letras como SOL, pero sí es un número."},
+      {"option": "TRES", "why": "TRES es el número 3, así que sí representa un número."}
+    ],
+    "remember": "Fíjate en el significado de las palabras, no solo en su forma."
+  },
+  {
+    "id": "LOGIC_E_016",
+    "title": "Relaciones familiares",
+    "basics": "Los acertijos de familia se resuelven poniéndose en el lugar de cada persona. Un mismo niño es \"el hermano\" de todas sus hermanas a la vez: no hay un hermano distinto para cada una. Por eso conviene dibujar a la familia y trazar las relaciones. Por ejemplo, si dos hermanas tienen \"un hermano\", ese hermano puede ser la misma persona para ambas.",
+    "steps": [
+      "Juan tiene 3 hermanas.",
+      "Cada hermana tiene exactamente 1 hermano, y ese hermano es Juan.",
+      "Las tres comparten al mismo hermano, así que en la familia hay 1 solo hermano varón: Juan."
+    ],
+    "distractors": [
+      {"option": "2", "why": "Si hubiera 2 hermanos varones, cada hermana tendría 2 hermanos, no 1."},
+      {"option": "3", "why": "Confunde el número de hermanas con el de hermanos."},
+      {"option": "4", "why": "Ese es el total de hijos (3 hermanas + Juan), no la cantidad de hermanos varones."}
+    ],
+    "remember": "Un mismo hermano es hermano de todas sus hermanas a la vez."
+  },
+  {
+    "id": "LOGIC_E_017",
+    "title": "Múltiplos y secuencias",
+    "basics": "Los múltiplos de un número se obtienen multiplicándolo por 1, 2, 3, 4... Por ejemplo, los múltiplos de 3 son 3, 6, 9, 12, 15... Una secuencia formada por múltiplos es una secuencia aritmética: se suma siempre lo mismo para pasar al siguiente. Es como subir una escalera donde todos los escalones tienen la misma altura.",
+    "steps": [
+      "Diferencias: 6 − 3 = 3, 9 − 6 = 3, 12 − 9 = 3.",
+      "La regla es sumar 3 (son los múltiplos de 3).",
+      "El siguiente es 12 + 3 = 15."
+    ],
+    "distractors": [
+      {"option": "14", "why": "Saldría sumando 2; 14 no es múltiplo de 3."},
+      {"option": "16", "why": "Saldría sumando 4; 16 no es múltiplo de 3."},
+      {"option": "18", "why": "Se salta un término: 18 viene después del 15."}
+    ],
+    "remember": "Si todos son múltiplos de un número, el siguiente es el próximo múltiplo."
+  },
+  {
+    "id": "LOGIC_M_001",
+    "title": "Ordenar edades",
+    "basics": "Cuando un problema da varias pistas sobre quién es mayor o menor, lo mejor es ordenar a todos en una línea, del mayor al menor. Algunas pistas dan una relación directa (\"Luis es mayor que Marta\") y otras solo descartan opciones (\"Ana no es la más joven\"). Primero usa las pistas directas y luego comprueba que las demás se cumplan. Si todo encaja, tienes la respuesta.",
+    "steps": [
+      "Luis es mayor que Marta: Luis > Marta.",
+      "Luis es menor que Ana: Ana > Luis. Juntando: Ana > Luis > Marta.",
+      "Se cumple que Ana no es la más joven, y la más joven es Marta."
+    ],
+    "distractors": [
+      {"option": "Ana", "why": "Ana es la mayor; además la pista dice que no es la más joven."},
+      {"option": "Luis", "why": "Luis está al medio: es mayor que Marta."},
+      {"option": "No se puede determinar", "why": "Las pistas alcanzan para ordenar a los tres sin dudas."}
+    ],
+    "remember": "Ordena a todos en una línea con las pistas directas y luego verifica las demás."
+  },
+  {
+    "id": "LOGIC_M_002",
+    "title": "Diferencias crecientes",
+    "basics": "Algunas secuencias no suman siempre lo mismo, pero lo que suman sí sigue un patrón. Por eso, si las diferencias entre números no son iguales, calcula las diferencias y luego mira cómo cambian esas diferencias. Otra forma es buscar una fórmula con la posición del término: por ejemplo, multiplicar la posición por la siguiente (1×2, 2×3, 3×4...). Ambos caminos deben llevarte al mismo resultado.",
+    "steps": [
+      "Diferencias: 6 − 2 = 4, 12 − 6 = 6, 20 − 12 = 8, 30 − 20 = 10.",
+      "Las diferencias aumentan de 2 en 2, así que la próxima es 12.",
+      "30 + 12 = 42 (también sale con la fórmula 6 × 7 = 42)."
+    ],
+    "distractors": [
+      {"option": "38", "why": "Sale sumando 8, pero la diferencia debía crecer a 12, no bajar."},
+      {"option": "40", "why": "Repite la última diferencia (+10), pero las diferencias van creciendo."},
+      {"option": "44", "why": "Sale sumando 14, saltándose la diferencia de 12."}
+    ],
+    "remember": "Si las diferencias no son iguales, mira la secuencia de las diferencias."
+  },
+  {
+    "id": "LOGIC_M_003",
+    "title": "Cabezas y patas",
+    "basics": "Este tipo de problema mezcla dos clases de cosas con características distintas, como gallinas (2 patas) y conejos (4 patas), y hay que averiguar cuántas hay de cada una. Un truco sencillo es suponer que todos son del tipo con menos patas y ver cuántas patas \"sobran\". Cada animal que cambies de gallina a conejo agrega 2 patas. Así se resuelve sin ecuaciones complicadas.",
+    "steps": [
+      "Si los 10 animales fueran gallinas, habría 10 × 2 = 20 patas.",
+      "Faltan 32 − 20 = 12 patas; cada conejo aporta 2 patas más que una gallina, así que hay 12 ÷ 2 = 6 conejos.",
+      "Comprobación: 6 conejos × 4 = 24 patas, más 4 gallinas × 2 = 8 patas, total 32."
+    ],
+    "distractors": [
+      {"option": "4", "why": "4 es el número de gallinas, no de conejos."},
+      {"option": "5", "why": "Con 5 conejos y 5 gallinas habría 20 + 10 = 30 patas, no 32."},
+      {"option": "7", "why": "Con 7 conejos y 3 gallinas habría 28 + 6 = 34 patas, demasiadas."}
+    ],
+    "remember": "Supón que todos tienen 2 patas y reparte las patas que sobran de a 2."
+  },
+  {
+    "id": "LOGIC_M_004",
+    "title": "Posiciones en una fila",
+    "basics": "En una fila, \"justo delante\" significa inmediatamente antes y \"justo detrás\" significa inmediatamente después. Si numeras las posiciones desde el inicio (1, 2, 3...), estar detrás de alguien suma 1 a su posición. La mejor estrategia es dibujar casillas numeradas y colocar a cada persona según las pistas. Así se evitan las confusiones entre delante y detrás.",
+    "steps": [
+      "Luis está en la posición 3.",
+      "Pedro está justo detrás de Luis: posición 4.",
+      "Sofía está justo detrás de Pedro (Pedro está justo delante de ella): posición 5, quinta."
+    ],
+    "distractors": [
+      {"option": "Cuarta", "why": "La cuarta posición es la de Pedro, no la de Sofía."},
+      {"option": "Tercera", "why": "La tercera posición es la de Luis."},
+      {"option": "Segunda", "why": "Resulta de confundir delante con detrás; Sofía está más atrás que Luis."}
+    ],
+    "remember": "Dibuja casillas numeradas: \"justo detrás\" es la casilla siguiente."
+  },
+  {
+    "id": "LOGIC_M_005",
+    "title": "Saltos crecientes en letras",
+    "basics": "Para trabajar con letras, conviértelas en su posición en el alfabeto: A = 1, B = 2, C = 3... Luego calcula cuánto avanza la secuencia en cada paso. A veces el salto no es fijo, sino que crece (+2, +3, +4...). En ese caso, el siguiente salto continúa ese crecimiento y luego vuelves a convertir el número en letra.",
+    "steps": [
+      "Posiciones: B = 2, D = 4, G = 7, K = 11.",
+      "Saltos: +2, +3, +4, así que el siguiente salto es +5.",
+      "11 + 5 = 16, y la letra número 16 es la P."
+    ],
+    "distractors": [
+      {"option": "N", "why": "La N es la posición 14 (+3), un salto que ya se usó antes."},
+      {"option": "O", "why": "La O es la posición 15 (+4): repite el último salto en vez de aumentarlo."},
+      {"option": "Q", "why": "La Q es la posición 17 (+6), un salto de más."}
+    ],
+    "remember": "Letras a números, busca el salto y vuelve a convertir: A = 1, B = 2..."
+  },
+  {
+    "id": "LOGIC_M_006",
+    "title": "Parentescos encadenados",
+    "basics": "Los acertijos de parentesco se resuelven reemplazando cada frase por la persona a la que se refiere, de a una. Por ejemplo, \"el hijo de mi padre\" puede ser yo mismo o un hermano. Si se aclara que no tengo hermanos, entonces \"el hijo de mi padre\" solo puede ser yo. Después de cada reemplazo, la frase se hace más simple hasta que la respuesta queda clara.",
+    "steps": [
+      "\"El hijo de mi padre\", sin tener hermanos, es él mismo.",
+      "La frase queda: \"el padre de ese hombre soy yo\".",
+      "Si él es el padre del hombre de la foto, el hombre de la foto es su hijo."
+    ],
+    "distractors": [
+      {"option": "Su padre", "why": "Invierte la relación: él es el padre del de la foto, no al revés."},
+      {"option": "Él mismo", "why": "Él mismo es el padre del hombre de la foto, no el hombre de la foto."},
+      {"option": "Su primo", "why": "Para que hubiera un primo tendría que haber tíos; sin hermanos, la cadena no lleva ahí."}
+    ],
+    "remember": "Reemplaza cada \"el hijo de...\" o \"el padre de...\" por la persona concreta, paso a paso."
+  },
+  {
+    "id": "LOGIC_M_007",
+    "title": "Verdades y mentiras",
+    "basics": "En estos acertijos algunas personas dicen la verdad y otras mienten, y hay que descubrir quién es quién. El método es probar cada posibilidad: supón que una persona dice la verdad y revisa si todo lo demás encaja sin contradicciones. Si aparece una contradicción, esa suposición es falsa y pasas a la siguiente. La única suposición que no produce contradicciones es la respuesta.",
+    "steps": [
+      "Si A dice la verdad, B miente; entonces C dice la verdad, y habría dos personas sinceras: no puede ser.",
+      "Si C dice la verdad, A miente; pero si A miente, B dice la verdad, lo que contradice a C: no puede ser.",
+      "Si B dice la verdad, C miente y A miente (porque B no miente); solo hay una persona sincera y todo encaja: es B."
+    ],
+    "distractors": [
+      {"option": "A", "why": "Si A fuera sincero, C también resultaría sincero, y solo podía haber uno."},
+      {"option": "C", "why": "Si C fuera sincero, A mentiría, lo que haría sincero a B y contradiría a C."},
+      {"option": "Ninguno", "why": "Si todos mintieran, A mentiría al decir \"B miente\", y entonces B diría la verdad: contradicción."}
+    ],
+    "remember": "Supón que uno dice la verdad y busca contradicciones; la opción sin contradicciones es la correcta."
+  },
+  {
+    "id": "LOGIC_M_008",
+    "title": "Diferencias que crecen",
+    "basics": "En algunas secuencias la cantidad que se suma no es fija, sino que aumenta de manera ordenada: +1, +2, +3, +4... Para detectarlo, escribe las diferencias entre cada número y el siguiente debajo de la secuencia. Si esas diferencias forman su propio patrón simple, úsalo para calcular el próximo salto. Es como una escalera cuyos escalones son cada vez un poco más altos.",
+    "steps": [
+      "Diferencias: 2 − 1 = 1, 4 − 2 = 2, 7 − 4 = 3, 11 − 7 = 4.",
+      "Las diferencias aumentan de 1 en 1, así que la próxima es 5.",
+      "11 + 5 = 16."
+    ],
+    "distractors": [
+      {"option": "14", "why": "Sale sumando 3, pero el salto debía ser 5."},
+      {"option": "15", "why": "Repite el último salto (+4) en vez de aumentarlo a +5."},
+      {"option": "18", "why": "Sale sumando 7, un salto demasiado grande."}
+    ],
+    "remember": "Escribe las diferencias debajo: si crecen de a 1, el próximo salto es uno más."
+  },
+  {
+    "id": "LOGIC_M_009",
+    "title": "Representaciones geográficas",
+    "basics": "Una representación muestra algo sin ser ese algo: un dibujo de un río no tiene agua. En geografía hay varias formas de representar el mundo: el mapa (una hoja plana), el atlas (un libro que reúne muchos mapas) y el globo terráqueo (una esfera con el mapa del planeta). Todos muestran ciudades, montañas y ríos, pero solo como dibujos. Cuando un acertijo ofrece varias de estas opciones, conviene revisar si las pistas le sirven a todas.",
+    "steps": [
+      "Las pistas describen algo con ciudades sin habitantes, montañas sin piedras y ríos sin agua: una representación geográfica.",
+      "Un mapa, un globo terráqueo y un atlas muestran todos esos elementos solo como dibujos.",
+      "Como las pistas se cumplen para los tres, la respuesta marcada es que las tres opciones son correctas."
+    ],
+    "distractors": [
+      {"option": "Un mapa", "why": "El mapa cumple las pistas, pero no es la única opción que las cumple."},
+      {"option": "Un globo terráqueo", "why": "El globo cumple las pistas, pero el mapa y el atlas también, así que elegir solo uno queda incompleto."},
+      {"option": "Un atlas", "why": "El atlas cumple las pistas, pero no es el único: el mapa y el globo también."}
+    ],
+    "remember": "Antes de elegir una respuesta, revisa si las pistas también calzan con las demás opciones."
+  },
+  {
+    "id": "LOGIC_M_010",
+    "title": "Acertijos de conteo",
+    "basics": "Algunos acertijos dan datos que parecen sumar mucho, pero en realidad describen lo mismo desde distintos puntos de vista. La trampa es contar varias veces a la misma persona o cosa. Por eso conviene dibujar la situación con pocos elementos y comprobar si cumple todas las pistas. Si un dibujo sencillo ya las cumple, no hace falta agregar nada.",
+    "steps": [
+      "Dibuja una habitación con 4 esquinas y un gato en cada una: son 4 gatos.",
+      "Cada gato mira a los gatos de las otras 3 esquinas: ve a 3 gatos.",
+      "Con 4 gatos ya se cumplen todas las pistas, así que hay 4 gatos en total."
+    ],
+    "distractors": [
+      {"option": "3", "why": "Cuenta solo a los gatos que ve uno de ellos y olvida al gato que está mirando."},
+      {"option": "7", "why": "Suma los 4 gatos más los 3 que se ven, pero esos 3 ya estaban contados."},
+      {"option": "12", "why": "Multiplica 4 × 3 contando cada mirada como un gato distinto."}
+    ],
+    "remember": "Cuidado con contar dos veces lo mismo: dibuja y verifica."
+  },
+  {
+    "id": "LOGIC_M_011",
+    "title": "Ayer, anteayer y mañana",
+    "basics": "Para resolver problemas con días, lo más seguro es fijar primero qué día es hoy. \"Ayer\" es un día antes de hoy y \"anteayer\" (el día antes de ayer) es dos días antes. \"Mañana\" es un día después de hoy. Si te dan un día del pasado, avanza hasta hoy y luego desde hoy calcula lo que te piden.",
+    "steps": [
+      "El día antes de ayer (anteayer) fue miércoles.",
+      "Entonces ayer fue jueves y hoy es viernes.",
+      "Mañana será sábado."
+    ],
+    "distractors": [
+      {"option": "Domingo", "why": "Avanza un día de más; domingo sería pasado mañana."},
+      {"option": "Viernes", "why": "Viernes es hoy, no mañana."},
+      {"option": "Lunes", "why": "Lunes está a tres días de hoy, no a uno."}
+    ],
+    "remember": "Primero calcula qué día es hoy; después responde lo que te piden."
+  },
+  {
+    "id": "LOGIC_M_012",
+    "title": "Ubicación en una fila",
+    "basics": "En los problemas de ubicación, dibuja los asientos numerados y coloca a cada persona según las pistas. \"Estar junto a\" alguien significa estar en el asiento inmediatamente al lado. Fíjate en la palabra \"justo\": \"justo a la izquierda\" significa en el asiento pegado, mientras que solo \"a la izquierda\" podría ser cualquier asiento más hacia ese lado.",
+    "steps": [
+      "Elena está en el centro: con 5 asientos, es el asiento 3.",
+      "Carlos está justo a su izquierda, así que ocupa el asiento 2; Diego, justo a su derecha, ocupa el asiento 4.",
+      "Por lo tanto, las personas junto a Elena son Carlos y Diego."
+    ],
+    "distractors": [
+      {"option": "Solo Carlos", "why": "Olvida a Diego, que está al otro lado de Elena."},
+      {"option": "Solo Diego", "why": "Olvida a Carlos, que está al otro lado de Elena."},
+      {"option": "Ninguno", "why": "Estando Elena en el centro, tiene personas sentadas a ambos lados."}
+    ],
+    "remember": "Dibuja los asientos y fíjate si \"a la izquierda\" significa \"justo al lado\"."
+  },
+  {
+    "id": "LOGIC_M_013",
+    "title": "Alfabeto al revés",
+    "basics": "Una secuencia de letras puede avanzar o retroceder por el alfabeto. Para ver qué hace, compara cada letra con su posición: A = 1, B = 2... hasta Z = 27 en el alfabeto español (contando la Ñ) o 26 en el inglés. Si las posiciones bajan de a una, la secuencia recorre el alfabeto hacia atrás. Recitar el alfabeto al revés despacio ayuda a no saltarse letras.",
+    "steps": [
+      "Z, Y, X, W retroceden una letra cada vez.",
+      "La letra anterior a la W en el alfabeto es la V.",
+      "Por lo tanto, el siguiente elemento es V."
+    ],
+    "distractors": [
+      {"option": "T", "why": "Retrocede tres letras desde la W, saltándose la V y la U."},
+      {"option": "U", "why": "Retrocede dos letras desde la W, saltándose la V."},
+      {"option": "S", "why": "Retrocede cuatro letras: se salta varias."}
+    ],
+    "remember": "Si retrocede de a una, solo di el alfabeto al revés: ...X, W, V, U..."
+  },
+  {
+    "id": "LOGIC_M_014",
+    "title": "Preguntas con trampa",
+    "basics": "Algunos acertijos te distraen con opciones llamativas para que no veas lo obvio. La clave es leer literalmente lo que se pregunta e imaginar la acción paso a paso. Aquí se pregunta qué se enciende primero, no qué se ilumina después. Muchas veces la respuesta es un paso previo que damos por sentado.",
+    "steps": [
+      "Para encender la vela o la lámpara necesitas fuego.",
+      "La única fuente de fuego es el fósforo, y hay que encenderlo antes que todo.",
+      "Por lo tanto, lo primero que enciende es el fósforo."
+    ],
+    "distractors": [
+      {"option": "La vela", "why": "Antes de encender la vela hay que encender el fósforo."},
+      {"option": "La lámpara", "why": "La lámpara también necesita que primero se encienda el fósforo."},
+      {"option": "La luz del cuarto", "why": "El cuarto está oscuro y no se menciona electricidad; además, el fósforo sigue siendo lo primero."}
+    ],
+    "remember": "Imagina la acción paso a paso: siempre hay un \"primer paso\" que se da por sentado."
+  },
+  {
+    "id": "LOGIC_M_015",
+    "title": "Trabajo en paralelo",
+    "basics": "Cuando varias máquinas o personas trabajan al mismo tiempo (en paralelo), cada una hace su parte simultáneamente. Lo importante es averiguar cuánto tarda una sola en hacer una unidad de trabajo. Si 3 hornos hornean 3 pasteles en 1 hora, cada horno hornea 1 pastel en 1 hora; con 10 hornos harías 10 pasteles en esa misma hora. Agregar máquinas aumenta la cantidad producida, no el tiempo, si cada una hace un producto.",
+    "steps": [
+      "5 máquinas hacen 5 productos en 5 minutos: cada máquina hace 1 producto en 5 minutos.",
+      "100 máquinas trabajando a la vez hacen 1 producto cada una en esos 5 minutos.",
+      "Es decir, 100 productos en 5 minutos."
+    ],
+    "distractors": [
+      {"option": "20 minutos", "why": "Sale de dividir 100 entre 5 sin una lógica válida; el tiempo por producto no cambia."},
+      {"option": "100 minutos", "why": "Supone que el tiempo crece igual que los productos, olvidando que las 100 máquinas trabajan a la vez."},
+      {"option": "500 minutos", "why": "Multiplica 100 × 5 como si una sola máquina hiciera todos los productos."}
+    ],
+    "remember": "Primero calcula cuánto tarda una máquina en hacer un producto."
+  },
+  {
+    "id": "LOGIC_M_016",
+    "title": "Etiquetas equivocadas",
+    "basics": "En este acertijo clásico, hay tres cajas y tres etiquetas, y se sabe que todas las etiquetas están mal. Esa información es muy valiosa: una caja nunca contiene lo que dice su etiqueta. Por eso, la caja que dice \"Mixto\" no puede tener una mezcla, así que tiene un solo tipo de fruta. Basta sacar una fruta de esa caja para saber qué tipo es.",
+    "steps": [
+      "Todas las etiquetas están mal, así que la caja \"Mixto\" no tiene mezcla: tiene solo un tipo de fruta.",
+      "Sacas una fruta y es una manzana.",
+      "Como la caja contiene un solo tipo, ese tipo es manzanas."
+    ],
+    "distractors": [
+      {"option": "Naranjas", "why": "Sacaste una manzana; una caja de solo naranjas no podría tenerla."},
+      {"option": "Mixto", "why": "Imposible: la etiqueta dice \"Mixto\" y todas las etiquetas están mal."},
+      {"option": "No se puede saber", "why": "Sí se puede: saber que la etiqueta está mal y ver una manzana basta."}
+    ],
+    "remember": "Si todas las etiquetas mienten, la caja \"Mixto\" tiene un solo tipo de fruta."
+  },
+  {
+    "id": "LOGIC_M_017",
+    "title": "Secuencias que se duplican",
+    "basics": "En algunas secuencias no se suma un número fijo, sino que se multiplica: a eso se le llama secuencia geométrica. Un caso muy común es duplicar: cada término es el doble del anterior. Para detectarlo, divide cada número por el anterior; si siempre da lo mismo, encontraste la regla. Es como un rumor que cada persona le cuenta a dos más: crece muy rápido.",
+    "steps": [
+      "Divide cada término por el anterior: 2 ÷ 1 = 2, 4 ÷ 2 = 2, 8 ÷ 4 = 2.",
+      "La regla es multiplicar por 2.",
+      "El siguiente es 8 × 2 = 16 triángulos."
+    ],
+    "distractors": [
+      {"option": "12 triángulos", "why": "Sale sumando 4, pero la regla es duplicar."},
+      {"option": "14 triángulos", "why": "Sale sumando 6, sin seguir ningún patrón de la secuencia."},
+      {"option": "10 triángulos", "why": "Sale sumando 2, como si la secuencia fuera aritmética."}
+    ],
+    "remember": "Si al dividir cada número por el anterior siempre da lo mismo, la secuencia multiplica."
+  },
+  {
+    "id": "LOGIC_H_001",
+    "title": "Medir tiempo con cuerdas",
+    "basics": "Si una cuerda tarda 60 minutos en quemarse pero arde de forma irregular, no puedes medir 30 minutos cortándola por la mitad: una mitad podría quemarse en 10 minutos y la otra en 50. Lo que sí es seguro es esto: si la enciendes por ambos extremos a la vez, las dos llamas se encuentran exactamente a los 30 minutos, porque juntas consumen la cuerda al doble de velocidad. Este truco funciona sin importar lo irregular que sea la cuerda. Combinando cuerdas encendidas por uno o dos extremos se pueden medir distintos tiempos.",
+    "steps": [
+      "Al mismo tiempo, enciende la cuerda 1 por ambos extremos y la cuerda 2 por un extremo.",
+      "La cuerda 1 se consume en 30 minutos; en ese momento, a la cuerda 2 le quedan exactamente 30 minutos de quemado.",
+      "Enciende entonces el otro extremo de la cuerda 2: sus 30 minutos restantes se consumen en 15.",
+      "Total: 30 + 15 = 45 minutos."
+    ],
+    "distractors": [
+      {"option": "Quema una cuerda completa y luego la mitad de la otra", "why": "Daría más de 60 minutos y, como arden irregularmente, la mitad de una cuerda no equivale a 30 minutos."},
+      {"option": "Quema ambas cuerdas al mismo tiempo por un extremo", "why": "Ambas terminarían a los 60 minutos, sin marcar los 45."},
+      {"option": "Divide cada cuerda en tres partes iguales", "why": "Partes de igual largo no tardan lo mismo en quemarse, porque las cuerdas arden de forma irregular."}
+    ],
+    "remember": "Encender una cuerda por ambos extremos divide su tiempo a la mitad, aunque arda irregularmente."
+  },
+  {
+    "id": "LOGIC_H_002",
+    "title": "Caballeros y villanos",
+    "basics": "En los acertijos de caballeros y villanos, los caballeros siempre dicen la verdad y los villanos siempre mienten. Para analizar una frase, prueba ambas posibilidades: ¿qué pasa si quien habla es caballero?, ¿y si es villano? Si en ambos casos aparece una contradicción, la frase no puede ser dicha por nadie de la isla. Este tipo de frase se parece a la paradoja del mentiroso.",
+    "steps": [
+      "Si fuera caballero, diría la verdad; pero entonces sería villano, lo cual es contradictorio.",
+      "Si fuera villano, mentiría; pero \"soy un villano\" sería verdad, y un villano no puede decir verdades.",
+      "Ambos casos llevan a contradicción, así que nadie de la isla podría decir esa frase."
+    ],
+    "distractors": [
+      {"option": "Es un caballero", "why": "Un caballero dice la verdad y no puede afirmar falsamente que es villano."},
+      {"option": "Es un villano", "why": "Un villano siempre miente, y decir \"soy un villano\" sería una verdad."},
+      {"option": "No se puede determinar", "why": "Sí se determina algo: ningún habitante puede decir esa frase, ni caballero ni villano."}
+    ],
+    "remember": "Prueba ambos casos; si los dos se contradicen, la frase es imposible."
+  },
+  {
+    "id": "LOGIC_H_003",
+    "title": "Restricciones de posición",
+    "basics": "En los problemas de ubicación, una pista como \"X está justo a la izquierda de Y\" obliga a que haya un lugar libre al lado de Y. Por eso algunas posiciones quedan descartadas desde el principio, especialmente en los extremos de la fila. Una técnica útil es revisar cada posición y preguntarte si la pista podría cumplirse ahí. Las que no lo permiten son imposibles.",
+    "steps": [
+      "La casa verde debe estar justo a la izquierda de la blanca: si la blanca está en la posición n, la verde está en n − 1.",
+      "Si la blanca estuviera en la posición 1, la verde tendría que estar en la posición 0, que no existe.",
+      "Por lo tanto, la posición 1 es imposible para la casa blanca."
+    ],
+    "distractors": [
+      {"option": "Posición 3", "why": "Es posible: la verde iría en la posición 2."},
+      {"option": "Posición 4", "why": "Es posible: la verde iría en la posición 3."},
+      {"option": "Posición 5", "why": "Es posible: la verde iría en la posición 4."}
+    ],
+    "remember": "Si alguien debe tener un vecino a su izquierda, no puede estar en el extremo izquierdo."
+  },
+  {
+    "id": "LOGIC_H_004",
+    "title": "Relojes que se atrasan",
+    "basics": "Un reloj que se atrasa avanza más lento que el tiempo real, y ese atraso se va acumulando. Si se atrasa una cantidad fija por hora, el atraso total es esa cantidad multiplicada por las horas transcurridas. Luego se resta el atraso total a la hora real para saber qué marca el reloj. Es como un corredor que pierde 3 metros cada vuelta: tras 6 vueltas, va 18 metros atrás.",
+    "steps": [
+      "De 12:00 a 6:00 pm pasan 6 horas reales.",
+      "Atraso total: 3 minutos × 6 = 18 minutos.",
+      "El reloj marca 6:00 pm − 18 minutos = 5:42 pm."
+    ],
+    "distractors": [
+      {"option": "5:48 pm", "why": "Equivale a un atraso de 12 minutos, como si se atrasara solo 2 minutos por hora."},
+      {"option": "5:54 pm", "why": "Equivale a un atraso de 6 minutos: no multiplica bien el atraso por las 6 horas."},
+      {"option": "6:00 pm", "why": "Ignora el atraso acumulado del reloj."}
+    ],
+    "remember": "Atraso total = atraso por hora × horas; luego réstalo a la hora real."
+  },
+  {
+    "id": "LOGIC_H_005",
+    "title": "Pesadas con balanza",
+    "basics": "Una balanza de dos platos tiene tres resultados posibles: se inclina a la izquierda, a la derecha o queda equilibrada. Por eso, cada pesada permite separar las posibilidades en tres grupos, no en dos. Con 1 pesada puedes distinguir entre 3 casos; con 2 pesadas, entre 3 × 3 = 9 casos. Si la moneda falsa pesa menos, el plato que sube es el que la tiene, y si hay equilibrio, está en el grupo que no se pesó.",
+    "steps": [
+      "Divide las 9 monedas en 3 grupos de 3 y pesa dos grupos: el más liviano tiene la falsa; si hay equilibrio, está en el tercer grupo.",
+      "Del grupo sospechoso, pesa 1 moneda contra otra: la más liviana es la falsa; si hay equilibrio, es la que quedó fuera.",
+      "Así se encuentra en 2 pesadas, que es lo mínimo, porque 1 pesada solo distingue 3 casos y hay 9 monedas."
+    ],
+    "distractors": [
+      {"option": "1", "why": "Una pesada solo tiene 3 resultados posibles, insuficientes para distinguir entre 9 monedas."},
+      {"option": "3", "why": "Con 3 pesadas se puede, pero no es el mínimo: bastan 2 dividiendo en grupos de 3."},
+      {"option": "4", "why": "Es más de lo necesario; dividir en tercios resuelve el problema en 2."}
+    ],
+    "remember": "Cada pesada tiene 3 resultados: divide siempre en tres grupos."
+  },
+  {
+    "id": "LOGIC_H_006",
+    "title": "El problema del puente",
+    "basics": "En este acertijo, la gente cruza en parejas a la velocidad del más lento, y alguien debe volver con la linterna después de cada cruce. La idea intuitiva es que el más rápido acompañe a todos, pero no es lo mejor. El truco es hacer que los dos más lentos crucen juntos, para que sus tiempos largos se \"paguen\" una sola vez. Los rápidos se encargan de llevar y traer la linterna.",
+    "steps": [
+      "1 y 2 cruzan: 2 minutos. Vuelve 1 con la linterna: 1 minuto (van 3).",
+      "5 y 10 cruzan juntos: 10 minutos (van 13).",
+      "Vuelve 2: 2 minutos (van 15). Cruzan 1 y 2: 2 minutos.",
+      "Total: 2 + 1 + 10 + 2 + 2 = 17 minutos."
+    ],
+    "distractors": [
+      {"option": "19 minutos", "why": "Es lo que se obtiene si el más rápido acompaña a cada uno: 10 + 1 + 5 + 1 + 2 = 19."},
+      {"option": "15 minutos", "why": "No alcanza: alguien siempre debe regresar con la linterna, y eso suma tiempo."},
+      {"option": "21 minutos", "why": "Es más que el mínimo; existe una estrategia de 17 minutos."}
+    ],
+    "remember": "Haz cruzar juntos a los dos más lentos para pagar su tiempo una sola vez."
+  },
+  {
+    "id": "LOGIC_H_007",
+    "title": "Duplicar y restar",
+    "basics": "Algunas secuencias combinan dos operaciones: por ejemplo, multiplicar por 2 y luego restar 1. Cuando las diferencias no son constantes, prueba relacionar cada término con el doble del anterior. Compara el doble con el número que viene y mira qué falta o sobra. Si ese ajuste es siempre el mismo, encontraste la regla.",
+    "steps": [
+      "Compara con el doble: 3 × 2 = 6 y viene 5 (−1); 5 × 2 = 10 y viene 9 (−1); 9 × 2 = 18 y viene 17 (−1).",
+      "La regla es: siguiente = anterior × 2 − 1.",
+      "17 × 2 − 1 = 33 (también se ve en las diferencias: +1, +2, +4, +8, y ahora +16)."
+    ],
+    "distractors": [
+      {"option": "29", "why": "Sale sumando 12; no cumple la regla de duplicar y restar 1."},
+      {"option": "31", "why": "Sale sumando 14 o restando 3 al doble, pero el ajuste siempre es −1."},
+      {"option": "35", "why": "Sale de duplicar y sumar 1, en vez de restar 1."}
+    ],
+    "remember": "Si las diferencias no se repiten, compara cada término con el doble del anterior."
+  },
+  {
+    "id": "LOGIC_H_008",
+    "title": "Saludos entre todos",
+    "basics": "Si en un grupo cada persona saluda una vez a cada una de las demás, se puede calcular el total de saludos. Cada una de las n personas saluda a las otras n − 1, lo que da n × (n − 1). Pero así cada apretón se cuenta dos veces (el de Ana con Beto y el de Beto con Ana son el mismo), por lo que se divide por 2. La fórmula es n × (n − 1) ÷ 2.",
+    "steps": [
+      "Buscamos n tal que n × (n − 1) ÷ 2 = 21, es decir, n × (n − 1) = 42.",
+      "Dos números consecutivos que multiplicados dan 42 son 7 y 6.",
+      "Por lo tanto, había 7 personas (7 × 6 ÷ 2 = 21)."
+    ],
+    "distractors": [
+      {"option": "6", "why": "Con 6 personas hay 6 × 5 ÷ 2 = 15 apretones, no 21."},
+      {"option": "8", "why": "Con 8 personas hay 8 × 7 ÷ 2 = 28 apretones."},
+      {"option": "9", "why": "Con 9 personas hay 9 × 8 ÷ 2 = 36 apretones."}
+    ],
+    "remember": "Saludos entre todos = n × (n − 1) ÷ 2."
+  },
+  {
+    "id": "LOGIC_H_009",
+    "title": "Pensamiento lateral",
+    "basics": "El pensamiento lateral consiste en buscar explicaciones que no son las obvias, considerando detalles que se nos pasan por alto. En estos acertijos, una conducta extraña tiene una razón simple que el enunciado no dice directamente. La estrategia es preguntarse qué cambia entre los casos (aquí, los días de lluvia) y qué podría explicar exactamente esa diferencia. La explicación correcta debe encajar con todos los detalles.",
+    "steps": [
+      "Los días normales sube en ascensor solo hasta el 7; los días de lluvia, hasta el 10.",
+      "¿Qué tiene de distinto un día de lluvia? Que lleva paraguas.",
+      "Si es muy bajo y no alcanza el botón del 10, con el paraguas sí puede presionarlo: eso explica todo."
+    ],
+    "distractors": [
+      {"option": "Le gusta hacer ejercicio solo cuando no llueve", "why": "Subir escaleras dentro del edificio no depende de la lluvia de afuera; no explica la diferencia."},
+      {"option": "El ascensor se descompone después del piso 7", "why": "Si fuera así, tampoco podría subir hasta el 10 los días de lluvia."},
+      {"option": "Vive en el piso 7 y visita a alguien en el piso 10", "why": "La pregunta dice que vive en el piso 10."}
+    ],
+    "remember": "Busca qué cambia entre los casos: ese detalle suele explicar el misterio."
+  },
+  {
+    "id": "LOGIC_H_010",
+    "title": "Estados distinguibles",
+    "basics": "Una ampolleta encendida o apagada solo da dos estados para mirar, pero tres interruptores requieren distinguir tres casos. El truco es usar otra propiedad: las ampolletas incandescentes se calientan cuando están encendidas y siguen tibias un rato después de apagarse. Así cada ampolleta puede estar en tres situaciones distinguibles: encendida, apagada pero caliente, o apagada y fría. Cuando la vista no alcanza, el tacto aporta la información que falta.",
+    "steps": [
+      "Enciende el interruptor 1 y espera unos minutos para que su ampolleta se caliente.",
+      "Apaga el 1, enciende el 2 y sube de inmediato.",
+      "La encendida es del 2, la apagada pero caliente es del 1, y la apagada y fría es del 3."
+    ],
+    "distractors": [
+      {"option": "Es imposible determinarlo con una sola subida", "why": "Sí es posible usando el calor de las ampolletas como información extra."},
+      {"option": "Enciende los tres interruptores y sube inmediatamente", "why": "Verías las tres encendidas y no sabrías cuál corresponde a cada interruptor."},
+      {"option": "Usa un multímetro para medir la corriente de cada interruptor", "why": "Medir en el primer piso no te dice qué ampolleta del segundo piso controla cada interruptor."}
+    ],
+    "remember": "Encendida, caliente o fría: tres estados para tres interruptores."
+  },
+  {
+    "id": "LOGIC_H_011",
+    "title": "Modus tollens",
+    "basics": "Una implicación \"A implica B\" significa: \"si A es verdad, entonces B también es verdad\". Por ejemplo: \"si llueve, el suelo se moja\". Si observas que el suelo NO está mojado, puedes concluir que no llovió; esa regla se llama modus tollens. Ojo: si el suelo está mojado, no puedes concluir que llovió (alguien pudo regarlo).",
+    "steps": [
+      "Sabemos que si A es verdad, B también lo es.",
+      "Sabemos que B es falso.",
+      "Si A fuera verdad, B sería verdad, lo que contradice lo que sabemos; por lo tanto, A es falso."
+    ],
+    "distractors": [
+      {"option": "A es verdadero", "why": "Si A fuera verdadero, B tendría que ser verdadero, pero B es falso."},
+      {"option": "No se puede determinar nada sobre A", "why": "Sí se puede: con B falso, el modus tollens obliga a que A sea falso."},
+      {"option": "A implica que B es verdadero", "why": "Solo repite la premisa y además contradice el dato de que B es falso; no es una conclusión sobre A."}
+    ],
+    "remember": "Si A implica B y B es falso, entonces A es falso (si el suelo no está mojado, no llovió)."
+  },
+  {
+    "id": "LOGIC_H_012",
+    "title": "Flotación",
+    "basics": "Un objeto flota cuando el agua que desplaza pesa lo mismo que él; por eso los barcos se mantienen a flote. Si el nivel del agua sube, un objeto que flota sube junto con ella, porque sigue desplazando la misma cantidad de agua. Es como un pato de goma en una tina: aunque agregues agua, el pato sigue sumergido la misma cantidad. Este acertijo invita a hacer una cuenta, pero la clave es entender la física.",
+    "steps": [
+      "El barco flota, así que sube exactamente lo mismo que sube la marea.",
+      "La escalera está unida al barco, por lo que también sube 90 cm.",
+      "La distancia entre el agua y cada peldaño no cambia: siguen quedando 10 peldaños sobre el agua."
+    ],
+    "distractors": [
+      {"option": "4", "why": "Resulta de un cálculo erróneo y además supone que el barco no sube con la marea."},
+      {"option": "7", "why": "Sale de restar 90 ÷ 30 = 3 peldaños, olvidando que el barco flota y sube con el agua."},
+      {"option": "13", "why": "Suma peldaños como si el barco subiera más que el agua, lo que no ocurre."}
+    ],
+    "remember": "Lo que flota sube con el agua: la marea no cubre la escalera de un barco."
+  },
+  {
+    "id": "LOGIC_H_013",
+    "title": "El problema del cumpleaños",
+    "basics": "La probabilidad mide qué tan posible es que algo ocurra, de 0% (imposible) a 100% (seguro). En el problema del cumpleaños, lo que importa no es que alguien cumpla años el mismo día que tú, sino que coincidan dos personas cualesquiera del grupo. Con 23 personas hay 253 parejas posibles (23 × 22 ÷ 2), y cada pareja es una oportunidad de coincidencia. Por eso la probabilidad crece mucho más rápido de lo que la intuición sugiere.",
+    "steps": [
+      "Calcula la probabilidad de que nadie coincida: 365/365 × 364/365 × 363/365 × ... para las 23 personas.",
+      "Ese producto da aproximadamente 49,3%.",
+      "Entonces la probabilidad de que al menos dos coincidan es 100% − 49,3% ≈ 50,7%: es más probable que sí coincidan."
+    ],
+    "distractors": [
+      {"option": "Es más probable que no coincidan", "why": "Es la respuesta intuitiva, pero el cálculo da algo más de 50% a favor de que sí coincidan."},
+      {"option": "Es imposible calcular esa probabilidad", "why": "Se puede calcular multiplicando las probabilidades de que nadie coincida."},
+      {"option": "La probabilidad es exactamente 0%", "why": "Dos personas siempre pueden compartir cumpleaños; la probabilidad nunca es 0% con 2 o más personas."}
+    ],
+    "remember": "Con 23 personas ya hay 253 parejas: más de 50% de que dos compartan cumpleaños."
+  },
+  {
+    "id": "LOGIC_H_014",
+    "title": "Las 12 monedas",
+    "basics": "Una balanza de dos platos da 3 resultados por pesada: izquierda baja, derecha baja o equilibrio. Con k pesadas se pueden distinguir como máximo 3^k situaciones distintas. Aquí cada una de las 12 monedas podría ser la falsa y ser más pesada o más liviana, así que hay 12 × 2 = 24 situaciones posibles. Para resolver el problema necesitamos suficientes pesadas para separar las 24.",
+    "steps": [
+      "Hay 24 situaciones posibles (12 monedas × 2 opciones: más pesada o más liviana).",
+      "Con 2 pesadas solo se distinguen 3 × 3 = 9 situaciones: no alcanza.",
+      "Con 3 pesadas se distinguen hasta 27 y existe una estrategia (empezando con 4 contra 4) que lo logra: el mínimo es 3."
+    ],
+    "distractors": [
+      {"option": "2", "why": "Dos pesadas solo dan 9 resultados posibles, menos que las 24 situaciones."},
+      {"option": "4", "why": "Funciona, pero no es el mínimo: con 3 pesadas basta."},
+      {"option": "5", "why": "Es más de lo necesario; una buena estrategia lo resuelve en 3."}
+    ],
+    "remember": "Cuenta las situaciones posibles y compáralas con 3^pesadas."
+  },
+  {
+    "id": "LOGIC_H_015",
+    "title": "Secuencia mira y di",
+    "basics": "En la secuencia \"mira y di\", cada término se obtiene leyendo en voz alta el anterior, agrupando los dígitos iguales que están seguidos. Se dice cuántos hay y de qué dígito: por ejemplo, \"1\" se lee \"un uno\" y se escribe 11; \"11\" se lee \"dos unos\" y se escribe 21. No hay operaciones matemáticas, solo descripción. La clave es agrupar bien los dígitos consecutivos iguales.",
+    "steps": [
+      "Toma 111221 y agrupa dígitos iguales seguidos: 111 | 22 | 1.",
+      "Léelo: tres 1, dos 2, un 1.",
+      "Escríbelo: 31 22 11 = 312211."
+    ],
+    "distractors": [
+      {"option": "211211", "why": "No corresponde a ninguna lectura correcta de los grupos 111, 22 y 1."},
+      {"option": "1221121", "why": "Agrupa mal los dígitos y produce una descripción que no corresponde a 111221."},
+      {"option": "122111", "why": "Solo reordena los dígitos de 111221 en vez de describirlos."}
+    ],
+    "remember": "Agrupa dígitos iguales seguidos y di \"cuántos\" y \"cuál\"."
+  },
+  {
+    "id": "LOGIC_H_016",
+    "title": "Cruce del río",
+    "basics": "En este acertijo clásico hay que transportar todo sin dejar juntos a dos elementos incompatibles cuando el granjero no está. Primero identifica los conflictos: el lobo se come a la oveja y la oveja se come la col. Fíjate en qué elemento aparece en todos los conflictos: ese es el más problemático. El primer viaje debe sacar justamente a ese elemento, porque los otros dos pueden quedarse juntos sin problema.",
+    "steps": [
+      "Conflictos: lobo con oveja, y oveja con col; lobo con col no tiene problema.",
+      "Si lleva al lobo, la oveja se come la col; si lleva la col, el lobo se come la oveja.",
+      "Si lleva a la oveja, el lobo y la col se quedan juntos sin problema: debe llevar primero a la oveja."
+    ],
+    "distractors": [
+      {"option": "El lobo", "why": "Dejaría a la oveja sola con la col, y la oveja se la comería."},
+      {"option": "La col", "why": "Dejaría al lobo solo con la oveja, y el lobo se la comería."},
+      {"option": "Puede llevar cualquiera excepto la oveja", "why": "Es justo al revés: la oveja es la única que puede llevar primero sin causar un problema."}
+    ],
+    "remember": "Saca primero al elemento que está en todos los conflictos."
+  }
+]

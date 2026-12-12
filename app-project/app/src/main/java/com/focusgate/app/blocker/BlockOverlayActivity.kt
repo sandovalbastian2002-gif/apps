@@ -35,6 +35,7 @@ class BlockOverlayActivity : ComponentActivity() {
                     container.questionRepository,
                     container.statsRepository,
                     container.settingsDataStore,
+                    container.lessonRepository,
                     triggeredByInstagram = true
                 )
             )

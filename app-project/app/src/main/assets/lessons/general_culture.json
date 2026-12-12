@@ -1,0 +1,802 @@
+[
+{
+  "id": "GENERAL_CULTURE_E_001",
+  "title": "Capitales de Europa",
+  "basics": "Una capital es la ciudad donde un país tiene su gobierno: allí trabajan el presidente o primer ministro, el parlamento y los ministerios. Cada país tiene una sola capital oficial, que muchas veces es también su ciudad más grande e importante. Francia es un país de Europa occidental, y su capital es París, ciudad atravesada por el río Sena. París es famosa en todo el mundo por la Torre Eiffel y el museo del Louvre.",
+  "steps": [
+    "La pregunta pide la capital de Francia, es decir, la ciudad donde está su gobierno.",
+    "El gobierno francés, con el Palacio del Elíseo y la Asamblea Nacional, funciona en París.",
+    "Por lo tanto, la respuesta correcta es París."
+  ],
+  "distractors": [
+    {"option": "Londres", "why": "Londres es la capital del Reino Unido, no de Francia."},
+    {"option": "Berlín", "why": "Berlín es la capital de Alemania."},
+    {"option": "Roma", "why": "Roma es la capital de Italia."}
+  ],
+  "remember": "París = Francia, Londres = Reino Unido, Berlín = Alemania, Roma = Italia."
+},
+{
+  "id": "GENERAL_CULTURE_E_002",
+  "title": "Continentes y países",
+  "basics": "Los continentes son las grandes masas de tierra del planeta, como África, América, Asia, Europa y Oceanía, y cada país pertenece a uno de ellos según su ubicación. Egipto es un país que está en la esquina noreste de África, a orillas del mar Mediterráneo y del mar Rojo. Allí corre el río Nilo y se encuentran las famosas pirámides de Guiza. Una pequeña parte de Egipto, la península del Sinaí, queda al otro lado del canal de Suez y se considera parte de Asia, pero casi todo su territorio y su capital, El Cairo, están en África.",
+  "steps": [
+    "La pregunta pide el continente donde se ubica Egipto.",
+    "Casi todo Egipto, incluida su capital El Cairo, está en el noreste de África.",
+    "Aunque el Sinaí toca Asia, Egipto se clasifica como país africano, así que la respuesta es África."
+  ],
+  "distractors": [
+    {"option": "Asia", "why": "Solo la península del Sinaí está en Asia; el resto del país, la gran mayoría, está en África."},
+    {"option": "Europa", "why": "Europa queda al norte, al otro lado del mar Mediterráneo, y Egipto no tiene territorio allí."},
+    {"option": "América", "why": "América está al otro lado del océano Atlántico, muy lejos de Egipto."}
+  ],
+  "remember": "Pirámides y Nilo = Egipto = noreste de África."
+},
+{
+  "id": "GENERAL_CULTURE_E_003",
+  "title": "Leonardo da Vinci",
+  "basics": "El Renacimiento fue una época, entre los siglos XV y XVI, en que Europa, sobre todo Italia, vivió un gran florecimiento del arte y la ciencia. Uno de sus personajes más famosos fue Leonardo da Vinci, un italiano que fue pintor, inventor, ingeniero y estudioso del cuerpo humano. Su cuadro más conocido es la Mona Lisa, también llamada La Gioconda: el retrato de una mujer con una sonrisa misteriosa, pintado a comienzos del siglo XVI. Hoy se exhibe en el museo del Louvre, en París, y lo visitan millones de personas cada año.",
+  "steps": [
+    "La pregunta pide el autor de la Mona Lisa.",
+    "La Mona Lisa fue pintada por Leonardo da Vinci a comienzos del siglo XVI, en pleno Renacimiento.",
+    "Por eso la respuesta correcta es Leonardo da Vinci."
+  ],
+  "distractors": [
+    {"option": "Pablo Picasso", "why": "Picasso fue un pintor español del siglo XX, creador del cubismo y autor del Guernica."},
+    {"option": "Vincent van Gogh", "why": "Van Gogh fue un pintor neerlandés del siglo XIX, autor de La noche estrellada."},
+    {"option": "Miguel Ángel", "why": "Miguel Ángel fue contemporáneo de Leonardo, pero es famoso por la Capilla Sixtina y la escultura del David."}
+  ],
+  "remember": "Mona Lisa = Leonardo = Renacimiento = Louvre."
+},
+{
+  "id": "GENERAL_CULTURE_E_004",
+  "title": "Llegada de Colón",
+  "basics": "Cristóbal Colón fue un navegante que quería llegar a Asia navegando hacia el oeste por el océano Atlántico. Los Reyes Católicos de Castilla y Aragón financiaron su viaje, y partió con tres barcos: la Pinta, la Niña y la Santa María. El 12 de octubre de 1492 llegó a una isla del Caribe, en las actuales Bahamas, sin saber que había encontrado un continente que los europeos no conocían. Ese hecho marcó el inicio del contacto permanente entre Europa y América.",
+  "steps": [
+    "La pregunta pide el año en que Colón llegó a América.",
+    "Su primer viaje terminó con la llegada al Caribe el 12 de octubre de 1492.",
+    "Por lo tanto, la respuesta es 1492."
+  ],
+  "distractors": [
+    {"option": "1500", "why": "En 1500 el portugués Pedro Álvares Cabral llegó a Brasil, ocho años después de Colón."},
+    {"option": "1485", "why": "En 1485 Colón todavía buscaba apoyo para su proyecto y no había viajado a América."},
+    {"option": "1510", "why": "Para 1510 los españoles ya llevaban casi dos décadas explorando y colonizando el Caribe."}
+  ],
+  "remember": "En 1492, Colón navegó el mar azul: 12 de octubre de 1492."
+},
+{
+  "id": "GENERAL_CULTURE_E_005",
+  "title": "Monedas de Asia",
+  "basics": "La moneda oficial de un país es el dinero que se usa legalmente para comprar y vender dentro de él, y cada una tiene su nombre y su símbolo. En Asia hay varias monedas con nombres parecidos que conviene no confundir. Japón usa el yen (símbolo ¥) desde 1871; por ejemplo, un pasaje de metro en Tokio se paga en yenes. China usa el yuan, Corea del Sur el won y la India la rupia.",
+  "steps": [
+    "La pregunta pide la moneda oficial de Japón.",
+    "Japón adoptó el yen en 1871 y sigue usándolo hasta hoy.",
+    "La respuesta correcta es Yen."
+  ],
+  "distractors": [
+    {"option": "Won", "why": "El won es la moneda de Corea del Sur (y también de Corea del Norte)."},
+    {"option": "Yuan", "why": "El yuan, también llamado renminbi, es la moneda de China."},
+    {"option": "Rupia", "why": "La rupia es la moneda de la India y de otros países como Indonesia o Pakistán."}
+  ],
+  "remember": "Yen = Japón, yuan = China, won = Corea, rupia = India."
+},
+{
+  "id": "GENERAL_CULTURE_E_006",
+  "title": "Los océanos",
+  "basics": "Los océanos son las enormes masas de agua salada que cubren la mayor parte de la Tierra, y los principales son cinco: Pacífico, Atlántico, Índico, Ártico y Antártico (o Austral). Cada uno se ubica entre ciertos continentes. El Atlántico, el segundo más grande, se extiende entre América por el oeste y Europa y África por el este. Por eso, cuando un avión vuela de Buenos Aires a Madrid, cruza el océano Atlántico.",
+  "steps": [
+    "La pregunta busca el océano que queda entre América y Europa-África.",
+    "Al este de América y al oeste de Europa y África está el océano Atlántico.",
+    "Por lo tanto, la respuesta es el océano Atlántico."
+  ],
+  "distractors": [
+    {"option": "El océano Pacífico", "why": "El Pacífico separa América de Asia y Oceanía, por el lado oeste de América."},
+    {"option": "El océano Índico", "why": "El Índico está entre África, Asia y Australia, sin tocar América."},
+    {"option": "El océano Ártico", "why": "El Ártico rodea el Polo Norte, en el extremo norte del planeta."}
+  ],
+  "remember": "Atlántico: el océano que cruzó Colón entre Europa y América."
+},
+{
+  "id": "GENERAL_CULTURE_E_007",
+  "title": "Población mundial",
+  "basics": "La población de un país es la cantidad de personas que viven en él. Durante décadas China fue el país más poblado del mundo, pero su número de habitantes dejó de crecer. La India siguió creciendo y, según estimaciones de la ONU de 2023, superó a China, con más de 1.400 millones de personas. Para hacerse una idea, eso es cerca de setenta veces la población de Chile.",
+  "steps": [
+    "La pregunta pide el país más poblado según datos recientes.",
+    "En 2023 la ONU estimó que la India había superado a China en número de habitantes.",
+    "Por eso la respuesta correcta es India."
+  ],
+  "distractors": [
+    {"option": "China", "why": "China fue el país más poblado por mucho tiempo, pero en 2023 quedó en segundo lugar."},
+    {"option": "Estados Unidos", "why": "Estados Unidos es el tercer país más poblado, con unos 340 millones de habitantes."},
+    {"option": "Indonesia", "why": "Indonesia ocupa el cuarto lugar, con cerca de 280 millones de habitantes."}
+  ],
+  "remember": "Desde 2023: 1.º India, 2.º China."
+},
+{
+  "id": "GENERAL_CULTURE_E_008",
+  "title": "Monumentos famosos",
+  "basics": "Algunos monumentos son tan conocidos que identifican a su país al instante. La Torre de Pisa es el campanario de la catedral de Pisa, en Italia, cuya construcción comenzó en 1173. Como se levantó sobre un suelo blando e inestable, empezó a inclinarse mientras la construían. Hoy está asegurada para no caer y es famosa justamente por esa inclinación, que los turistas imitan en sus fotos simulando sostenerla.",
+  "steps": [
+    "La pregunta pide una torre famosa por estar inclinada y que esté en Italia.",
+    "La Torre de Pisa cumple ambas condiciones: está en Italia y se inclinó por el suelo blando.",
+    "La respuesta correcta es la Torre de Pisa."
+  ],
+  "distractors": [
+    {"option": "Torre Eiffel", "why": "La Torre Eiffel está en París, Francia, y es recta."},
+    {"option": "Big Ben", "why": "El Big Ben es la campana del reloj del Parlamento en Londres, Reino Unido."},
+    {"option": "Torre de Londres", "why": "La Torre de Londres es un antiguo castillo y fortaleza en Inglaterra, no una torre inclinada."}
+  ],
+  "remember": "Pisa se inclina; Eiffel está derecha en París."
+},
+{
+  "id": "GENERAL_CULTURE_E_009",
+  "title": "Penínsulas de Europa",
+  "basics": "Una península es un territorio rodeado de agua por casi todos sus lados, unido al continente por una sola parte. Europa tiene varias penínsulas grandes. Italia ocupa una península larga y estrecha que se mete en el mar Mediterráneo, y su forma recuerda a una bota de caña alta, con el «tacón» y la «punta» en el sur. Incluso la isla de Sicilia parece una pelota que la bota está a punto de patear.",
+  "steps": [
+    "La pregunta busca el país europeo cuya forma en el mapa se parece a una bota.",
+    "La península itálica es alargada y termina en una punta y un tacón, como una bota.",
+    "Por eso la respuesta es Italia."
+  ],
+  "distractors": [
+    {"option": "España", "why": "España comparte con Portugal la península ibérica, de forma más bien cuadrada."},
+    {"option": "Grecia", "why": "Grecia está en el sureste de Europa y tiene una costa muy recortada con muchas islas, no forma de bota."},
+    {"option": "Portugal", "why": "Portugal es una franja en el oeste de la península ibérica, sin forma de bota."}
+  ],
+  "remember": "Italia es la bota que patea a Sicilia."
+},
+{
+  "id": "GENERAL_CULTURE_E_010",
+  "title": "Capitales sudamericanas",
+  "basics": "Cada país de Sudamérica tiene su capital, la ciudad donde funciona su gobierno. Perú es un país de la costa del Pacífico, vecino de Chile, Bolivia, Brasil, Colombia y Ecuador. Su capital es Lima, fundada en 1535 por el conquistador Francisco Pizarro con el nombre de Ciudad de los Reyes. Hoy es la ciudad más poblada de Perú y es conocida por su gastronomía, como el cebiche.",
+  "steps": [
+    "La pregunta pide la capital de Perú.",
+    "El gobierno peruano funciona en Lima, que además es su ciudad más grande.",
+    "La respuesta correcta es Lima."
+  ],
+  "distractors": [
+    {"option": "Bogotá", "why": "Bogotá es la capital de Colombia."},
+    {"option": "Quito", "why": "Quito es la capital de Ecuador."},
+    {"option": "Santiago", "why": "Santiago es la capital de Chile."}
+  ],
+  "remember": "Lima = Perú, Bogotá = Colombia, Quito = Ecuador, Santiago = Chile."
+},
+{
+  "id": "GENERAL_CULTURE_E_011",
+  "title": "La llegada a la Luna",
+  "basics": "En los años sesenta, Estados Unidos y la Unión Soviética competían por llegar primero a distintos hitos en el espacio, lo que se llamó la carrera espacial. Estados Unidos creó el programa Apolo para llevar personas a la Luna. El 20 de julio de 1969, la misión Apolo 11 alunizó, y el astronauta Neil Armstrong fue el primero en pisar la superficie lunar. Allí dijo su famosa frase: «Es un pequeño paso para el hombre, pero un gran salto para la humanidad».",
+  "steps": [
+    "La pregunta pide quién fue el primero en caminar sobre la Luna.",
+    "En la misión Apolo 11, en 1969, Neil Armstrong bajó primero del módulo lunar.",
+    "Por lo tanto, la respuesta es Neil Armstrong."
+  ],
+  "distractors": [
+    {"option": "Buzz Aldrin", "why": "Buzz Aldrin viajó en el Apolo 11 y pisó la Luna minutos después, siendo el segundo."},
+    {"option": "Yuri Gagarin", "why": "Yuri Gagarin, soviético, fue el primer ser humano en viajar al espacio en 1961, pero nunca fue a la Luna."},
+    {"option": "John Glenn", "why": "John Glenn fue el primer estadounidense en orbitar la Tierra en 1962, no fue a la Luna."}
+  ],
+  "remember": "Gagarin: primero en el espacio; Armstrong: primero en la Luna."
+},
+{
+  "id": "GENERAL_CULTURE_E_012",
+  "title": "La Gran Muralla",
+  "basics": "La Gran Muralla es un conjunto enorme de murallas, torres y fortificaciones que suma miles de kilómetros. Fue construida y reconstruida durante muchos siglos por distintas dinastías chinas para proteger su territorio de los pueblos nómadas del norte. La mayor parte de lo que se ve hoy fue levantado durante la dinastía Ming. Se encuentra en el norte de China y es uno de los monumentos más visitados del mundo.",
+  "steps": [
+    "La pregunta pide el país donde se ubica la Gran Muralla.",
+    "Fue construida por dinastías chinas, en el norte de China.",
+    "La respuesta correcta es China."
+  ],
+  "distractors": [
+    {"option": "Japón", "why": "Japón es un país formado por islas al este de China y no tiene la Gran Muralla."},
+    {"option": "Corea del Sur", "why": "Corea del Sur está en la península coreana y la muralla no pasa por su territorio."},
+    {"option": "Mongolia", "why": "Mongolia está al norte de China; la muralla se construyó justamente para frenar a pueblos del norte como los mongoles."}
+  ],
+  "remember": "Gran Muralla = China, construida para defenderse del norte."
+},
+{
+  "id": "GENERAL_CULTURE_E_013",
+  "title": "Idiomas por colonización",
+  "basics": "Muchos países de América hablan el idioma del país europeo que los colonizó. España colonizó la mayor parte de Latinoamérica, por eso allí se habla español. Brasil, en cambio, fue colonizado por Portugal desde 1500, cuando llegó Pedro Álvares Cabral. Por eso el idioma oficial de Brasil es el portugués, y es el país con más hablantes de portugués en el mundo.",
+  "steps": [
+    "La pregunta pide el idioma oficial de Brasil.",
+    "Brasil fue una colonia de Portugal y heredó su lengua.",
+    "Por lo tanto, la respuesta es Portugués."
+  ],
+  "distractors": [
+    {"option": "Español", "why": "El español se habla en los países vecinos colonizados por España, pero no es el idioma oficial de Brasil."},
+    {"option": "Inglés", "why": "El inglés es el idioma de países colonizados por Inglaterra, como Estados Unidos."},
+    {"option": "Francés", "why": "El francés se habla en Francia y en algunos territorios como la Guayana Francesa, vecina de Brasil, pero no en Brasil."}
+  ],
+  "remember": "Brasil fue colonia de Portugal, por eso habla portugués."
+},
+{
+  "id": "GENERAL_CULTURE_E_014",
+  "title": "Vincent van Gogh",
+  "basics": "Vincent van Gogh fue un pintor neerlandés del siglo XIX famoso por sus colores intensos y sus pinceladas gruesas y en remolino. Vivió con problemas de salud mental y vendió muy pocos cuadros en vida, aunque hoy es uno de los artistas más admirados. En 1889, mientras estaba internado en un sanatorio en Saint-Rémy-de-Provence, Francia, pintó La noche estrellada, que muestra un cielo nocturno lleno de espirales sobre un pueblo. Otras obras suyas muy conocidas son Los girasoles.",
+  "steps": [
+    "La pregunta pide el autor de La noche estrellada.",
+    "Ese cuadro, con su cielo de remolinos, lo pintó Vincent van Gogh en 1889.",
+    "La respuesta correcta es Vincent van Gogh."
+  ],
+  "distractors": [
+    {"option": "Claude Monet", "why": "Monet fue el gran pintor impresionista francés, conocido por sus Nenúfares."},
+    {"option": "Salvador Dalí", "why": "Dalí fue un pintor surrealista español, autor de La persistencia de la memoria, con sus relojes blandos."},
+    {"option": "Pablo Picasso", "why": "Picasso fue el pionero del cubismo y autor del Guernica."}
+  ],
+  "remember": "Cielo en remolinos y girasoles = Van Gogh."
+},
+{
+  "id": "GENERAL_CULTURE_E_015",
+  "title": "Tamaño de los continentes",
+  "basics": "Los continentes se pueden comparar por su superficie, es decir, por cuánto terreno ocupan, medido en kilómetros cuadrados (km²). Asia es el continente más grande: mide más de 44 millones de km², cerca de un tercio de toda la tierra firme del planeta. Allí están países enormes como Rusia (en su parte asiática), China e India. Le siguen América, contada como un solo continente, con unos 42 millones de km², y África, con unos 30 millones.",
+  "steps": [
+    "La pregunta pide el continente con mayor superficie.",
+    "Asia supera los 44 millones de km², más que cualquier otro continente.",
+    "Por lo tanto, la respuesta es Asia."
+  ],
+  "distractors": [
+    {"option": "África", "why": "África es muy grande, con unos 30 millones de km², pero bastante menor que Asia."},
+    {"option": "América", "why": "América, aun contada como un solo continente, mide unos 42 millones de km², algo menos que Asia."},
+    {"option": "Europa", "why": "Europa es uno de los continentes más pequeños, con unos 10 millones de km²."}
+  ],
+  "remember": "Asia es el gigante: casi un tercio de la tierra firme."
+},
+{
+  "id": "GENERAL_CULTURE_E_016",
+  "title": "Juegos Olímpicos",
+  "basics": "Los Juegos Olímpicos son la competencia deportiva más grande del mundo y se realizan cada cuatro años en una ciudad distinta, llamada ciudad sede. Atletas de casi todos los países compiten en deportes como atletismo, natación y fútbol. En 2016, por primera vez, los Juegos se realizaron en Sudamérica: la sede fue Río de Janeiro, en Brasil. La ceremonia de inauguración se hizo en el famoso estadio Maracaná.",
+  "steps": [
+    "La pregunta pide el país sudamericano que organizó los Juegos Olímpicos de 2016.",
+    "La ciudad sede de 2016 fue Río de Janeiro, que está en Brasil.",
+    "La respuesta correcta es Brasil."
+  ],
+  "distractors": [
+    {"option": "Argentina", "why": "Argentina organizó los Juegos Olímpicos de la Juventud de 2018 en Buenos Aires, no los de 2016."},
+    {"option": "Chile", "why": "Chile organizó los Juegos Panamericanos de 2023 en Santiago, pero nunca unos Juegos Olímpicos."},
+    {"option": "Colombia", "why": "Colombia nunca ha sido sede de unos Juegos Olímpicos."}
+  ],
+  "remember": "Río 2016: los primeros Juegos Olímpicos en Sudamérica."
+},
+{
+  "id": "GENERAL_CULTURE_E_017",
+  "title": "Capital de México",
+  "basics": "México es un país de América del Norte dividido en estados, cada uno con sus propias ciudades importantes. Su capital es Ciudad de México, donde funcionan el gobierno federal y el Congreso. Fue construida sobre las ruinas de Tenochtitlan, la antigua capital de los aztecas. Hoy es una de las ciudades más pobladas del continente, con más de 20 millones de personas en su área metropolitana.",
+  "steps": [
+    "La pregunta pide la capital de México.",
+    "El gobierno mexicano tiene su sede en Ciudad de México, la ciudad más poblada del país.",
+    "Por lo tanto, la respuesta es Ciudad de México."
+  ],
+  "distractors": [
+    {"option": "Guadalajara", "why": "Guadalajara es la capital del estado de Jalisco y la segunda gran ciudad del país, pero no la capital nacional."},
+    {"option": "Monterrey", "why": "Monterrey es la capital del estado de Nuevo León, un gran centro industrial del norte."},
+    {"option": "Cancún", "why": "Cancún es una ciudad turística del estado de Quintana Roo, en el Caribe mexicano."}
+  ],
+  "remember": "La capital de México está donde estuvo Tenochtitlan: Ciudad de México."
+},
+{
+  "id": "GENERAL_CULTURE_M_001",
+  "title": "El imperio azteca",
+  "basics": "Antes de la llegada de los europeos, en América existían grandes civilizaciones, como los aztecas, los mayas y los incas. Los aztecas, también llamados mexicas, dominaban el centro de México desde su capital, Tenochtitlan, construida en un lago donde hoy está Ciudad de México. Su gobernante recibía el título de tlatoani. En 1519, cuando llegó el conquistador español Hernán Cortés, el tlatoani era Moctezuma II.",
+  "steps": [
+    "La pregunta pide qué imperio gobernaba Moctezuma II cuando llegaron los españoles a México.",
+    "Moctezuma II era el tlatoani de los mexicas, en Tenochtitlan, al llegar Cortés en 1519.",
+    "Los mexicas son los aztecas, así que la respuesta es el imperio azteca."
+  ],
+  "distractors": [
+    {"option": "El imperio inca", "why": "Los incas estaban en los Andes de Sudamérica y su gobernante, al llegar los españoles, era Atahualpa."},
+    {"option": "El imperio maya", "why": "Los mayas vivían en el sureste de México y Centroamérica, organizados en ciudades-estado, y su época de mayor esplendor había sido siglos antes."},
+    {"option": "El imperio tolteca", "why": "Los toltecas fueron una cultura anterior, con capital en Tula, que había decaído siglos antes de los aztecas."}
+  ],
+  "remember": "Moctezuma = aztecas en México; Atahualpa = incas en Perú."
+},
+{
+  "id": "GENERAL_CULTURE_M_002",
+  "title": "El Muro de Berlín",
+  "basics": "Después de la Segunda Guerra Mundial, el mundo vivió la Guerra Fría, una rivalidad entre Estados Unidos y sus aliados contra la Unión Soviética y los suyos. Alemania quedó dividida en dos países, y Berlín también. En 1961, el gobierno de Alemania Oriental construyó un muro que partía la ciudad para impedir que su gente huyera al lado occidental. El 9 de noviembre de 1989 se abrieron sus pasos fronterizos y la gente comenzó a derribarlo, lo que simbolizó el fin de la Guerra Fría en Europa.",
+  "steps": [
+    "La pregunta pide el año en que cayó el Muro de Berlín.",
+    "El muro se abrió y empezó a ser derribado el 9 de noviembre de 1989.",
+    "Por lo tanto, la respuesta es 1989."
+  ],
+  "distractors": [
+    {"option": "1991", "why": "En 1991 se disolvió la Unión Soviética, dos años después de la caída del muro."},
+    {"option": "1985", "why": "En 1985 llegó al poder soviético Mijaíl Gorbachov, cuyas reformas ayudaron después a la caída del muro."},
+    {"option": "1979", "why": "En 1979 la Unión Soviética invadió Afganistán; el muro seguía en pie."}
+  ],
+  "remember": "Muro: se levantó en 1961 y cayó en 1989."
+},
+{
+  "id": "GENERAL_CULTURE_M_003",
+  "title": "Gabriel García Márquez",
+  "basics": "El realismo mágico es un estilo literario en que cosas fantásticas ocurren en un mundo cotidiano y se cuentan como si fueran normales. Su máximo representante es el colombiano Gabriel García Márquez, llamado cariñosamente Gabo. En 1967 publicó Cien años de soledad, que narra la historia de varias generaciones de la familia Buendía en el pueblo ficticio de Macondo. García Márquez recibió el Premio Nobel de Literatura en 1982.",
+  "steps": [
+    "La pregunta pide el autor de Cien años de soledad.",
+    "Esa novela, sobre la familia Buendía en Macondo, la publicó Gabriel García Márquez en 1967.",
+    "La respuesta correcta es Gabriel García Márquez."
+  ],
+  "distractors": [
+    {"option": "Mario Vargas Llosa", "why": "Vargas Llosa fue un novelista peruano, autor de La ciudad y los perros y Premio Nobel en 2010."},
+    {"option": "Pablo Neruda", "why": "Neruda fue un poeta chileno, autor de Veinte poemas de amor y una canción desesperada y Premio Nobel en 1971."},
+    {"option": "Jorge Luis Borges", "why": "Borges fue un escritor argentino famoso por sus cuentos, como los de Ficciones, y no escribió esta novela."}
+  ],
+  "remember": "Macondo y los Buendía = Gabo, el colombiano del realismo mágico."
+},
+{
+  "id": "GENERAL_CULTURE_M_004",
+  "title": "Machu Picchu",
+  "basics": "Los incas formaron el imperio más grande de la América precolombina, a lo largo de la cordillera de los Andes, con capital en Cuzco. Eran grandes constructores: levantaban muros con piedras talladas que encajan sin necesidad de mezcla. Machu Picchu es una ciudadela construida en el siglo XV, probablemente por orden del gobernante Pachacútec, en lo alto de una montaña en Perú. Permaneció poco conocida para el mundo hasta que el explorador Hiram Bingham la difundió en 1911.",
+  "steps": [
+    "La pregunta pide qué civilización construyó Machu Picchu.",
+    "Machu Picchu está en los Andes peruanos y fue levantada en el siglo XV por los incas.",
+    "Por lo tanto, la respuesta es los incas."
+  ],
+  "distractors": [
+    {"option": "Los aztecas", "why": "Los aztecas vivían en el centro de México, muy lejos de los Andes."},
+    {"option": "Los mayas", "why": "Los mayas habitaban el sureste de México y Centroamérica, donde construyeron ciudades como Tikal o Chichén Itzá."},
+    {"option": "Los olmecas", "why": "Los olmecas fueron una cultura muy antigua de la costa del golfo de México, conocida por sus cabezas colosales de piedra."}
+  ],
+  "remember": "Andes + piedras perfectas = incas = Machu Picchu."
+},
+{
+  "id": "GENERAL_CULTURE_M_005",
+  "title": "Las dos Alemanias",
+  "basics": "Al terminar la Segunda Guerra Mundial, los vencedores ocuparon Alemania por zonas. En 1949 se formaron dos países: al oeste, la República Federal de Alemania (RFA), aliada de Estados Unidos, y al este, la República Democrática Alemana (RDA), un estado socialista bajo influencia de la Unión Soviética. La RDA, también llamada Alemania Oriental, existió hasta 1990. El 3 de octubre de 1990 ambos países se reunificaron en la Alemania actual.",
+  "steps": [
+    "La pregunta pide cómo se conocía a Alemania Oriental durante la Guerra Fría.",
+    "El estado del este alemán, entre 1949 y 1990, se llamaba República Democrática Alemana.",
+    "Su sigla era RDA, así que esa es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "Prusia", "why": "Prusia fue un antiguo reino y estado alemán, disuelto oficialmente en 1947, antes de la división en dos Alemanias."},
+    {"option": "Austria", "why": "Austria es un país independiente, vecino de Alemania, que no formó parte de la división alemana."},
+    {"option": "Checoslovaquia", "why": "Checoslovaquia era otro país del bloque soviético, que en 1993 se separó en República Checa y Eslovaquia."}
+  ],
+  "remember": "RDA = este socialista; RFA = oeste capitalista."
+},
+{
+  "id": "GENERAL_CULTURE_M_006",
+  "title": "El cubismo",
+  "basics": "El cubismo es un movimiento artístico de comienzos del siglo XX que rompió con la idea de pintar las cosas tal como se ven. Los cubistas descomponían los objetos en formas geométricas, como cubos y planos, y mostraban varios ángulos de una misma cosa al mismo tiempo. Por ejemplo, un rostro podía aparecer de frente y de perfil a la vez. Sus creadores fueron Pablo Picasso y Georges Braque, alrededor de 1907 y 1908.",
+  "steps": [
+    "La pregunta pide qué artista es pionero del cubismo.",
+    "El cubismo fue creado por Pablo Picasso junto a Georges Braque a inicios del siglo XX.",
+    "Por eso la respuesta es Pablo Picasso."
+  ],
+  "distractors": [
+    {"option": "Claude Monet", "why": "Monet fue el gran referente del impresionismo, un movimiento del siglo XIX centrado en la luz."},
+    {"option": "Rembrandt", "why": "Rembrandt fue un pintor neerlandés del siglo XVII, del barroco, muy anterior al cubismo."},
+    {"option": "Johannes Vermeer", "why": "Vermeer fue un pintor neerlandés del siglo XVII, autor de La joven de la perla."}
+  ],
+  "remember": "Cubismo = cubos y ángulos múltiples = Picasso y Braque."
+},
+{
+  "id": "GENERAL_CULTURE_M_007",
+  "title": "Tratado de Versalles",
+  "basics": "Un tratado es un acuerdo formal y por escrito entre países, que muchas veces pone fin a una guerra. La Primera Guerra Mundial (1914-1918) enfrentó a potencias como Francia, Reino Unido y luego Estados Unidos contra Alemania y sus aliados. Los combates se detuvieron con un armisticio en noviembre de 1918, pero la paz formal con Alemania se firmó el 28 de junio de 1919 en el Palacio de Versalles, cerca de París. El tratado impuso a Alemania duras condiciones, como perder territorios y pagar reparaciones de guerra.",
+  "steps": [
+    "La pregunta pide el tratado que terminó formalmente la Primera Guerra Mundial.",
+    "La paz con Alemania se firmó en 1919 en el Palacio de Versalles.",
+    "Por lo tanto, la respuesta es el Tratado de Versalles."
+  ],
+  "distractors": [
+    {"option": "El Tratado de Tordesillas", "why": "Fue firmado en 1494 por España y Portugal para repartirse las tierras del Nuevo Mundo."},
+    {"option": "El Tratado de Westfalia", "why": "La Paz de Westfalia, de 1648, puso fin a la guerra de los Treinta Años en Europa."},
+    {"option": "El Tratado de Utrecht", "why": "Fue firmado en 1713 y puso fin a la guerra de Sucesión española."}
+  ],
+  "remember": "Primera Guerra Mundial: 1914-1918, paz en Versalles en 1919."
+},
+{
+  "id": "GENERAL_CULTURE_M_008",
+  "title": "Brasil, el gigante",
+  "basics": "La extensión de un país es la superficie de su territorio, medida en kilómetros cuadrados. En Sudamérica, Brasil es por lejos el más grande: mide unos 8,5 millones de km², casi la mitad de todo el subcontinente. Es tan extenso que limita con casi todos los países sudamericanos, excepto Chile y Ecuador. Además, es el quinto país más grande del mundo.",
+  "steps": [
+    "La pregunta pide el país más extenso de América del Sur.",
+    "Brasil, con unos 8,5 millones de km², ocupa casi la mitad del subcontinente.",
+    "La respuesta correcta es Brasil."
+  ],
+  "distractors": [
+    {"option": "Argentina", "why": "Argentina es el segundo país más grande de Sudamérica, con unos 2,8 millones de km²."},
+    {"option": "Perú", "why": "Perú mide alrededor de 1,3 millones de km², muy por debajo de Brasil."},
+    {"option": "Colombia", "why": "Colombia mide algo más de 1,1 millones de km²."}
+  ],
+  "remember": "Brasil ocupa casi la mitad de Sudamérica y limita con todos menos Chile y Ecuador."
+},
+{
+  "id": "GENERAL_CULTURE_M_009",
+  "title": "Gandhi y la no violencia",
+  "basics": "La resistencia no violenta es una forma de luchar por un cambio político sin usar armas, mediante protestas pacíficas, huelgas y desobediencia civil, que significa negarse a cumplir leyes consideradas injustas. India estuvo bajo dominio británico por mucho tiempo, y Mahatma Gandhi lideró su lucha por la independencia usando este método. Un ejemplo famoso es la Marcha de la Sal de 1930, en la que caminó cientos de kilómetros para producir sal desafiando un impuesto británico. India logró su independencia el 15 de agosto de 1947.",
+  "steps": [
+    "La pregunta pide quién lideró la independencia de la India con resistencia no violenta.",
+    "Ese líder fue Mahatma Gandhi, con campañas pacíficas como la Marcha de la Sal.",
+    "Por lo tanto, la respuesta es Mahatma Gandhi."
+  ],
+  "distractors": [
+    {"option": "Nelson Mandela", "why": "Mandela luchó contra el apartheid en Sudáfrica y fue su presidente, pero no tuvo relación con la independencia india."},
+    {"option": "Martin Luther King", "why": "Martin Luther King lideró el movimiento por los derechos civiles en Estados Unidos, inspirado en Gandhi."},
+    {"option": "Jawaharlal Nehru", "why": "Nehru fue un líder independentista y el primer ministro de la India independiente, pero el guía de la lucha no violenta fue Gandhi."}
+  ],
+  "remember": "Gandhi: independencia de la India en 1947, sin armas."
+},
+{
+  "id": "GENERAL_CULTURE_M_010",
+  "title": "El Renacimiento",
+  "basics": "El Renacimiento fue un período de la historia europea en que se volvió a valorar el arte y el pensamiento de la antigua Grecia y Roma, poniendo al ser humano en el centro. Comenzó en Italia, sobre todo en Florencia, con el apoyo de familias ricas como los Médici. Floreció principalmente en los siglos XV y XVI, es decir, aproximadamente entre los años 1400 y 1600, y luego se extendió por Europa. Sus grandes artistas fueron Leonardo da Vinci, Miguel Ángel y Rafael.",
+  "steps": [
+    "La pregunta pide en qué siglos se desarrolló principalmente el Renacimiento.",
+    "El Renacimiento floreció entre los años 1400 y 1600, que corresponden a los siglos XV y XVI.",
+    "La respuesta correcta es Siglos XV y XVI."
+  ],
+  "distractors": [
+    {"option": "Siglos XVIII y XIX", "why": "Esos siglos corresponden a la Ilustración, la Revolución Industrial y el Romanticismo."},
+    {"option": "Siglo XII", "why": "El siglo XII está en plena Edad Media, época del arte románico y el inicio del gótico."},
+    {"option": "Siglo XX", "why": "El siglo XX es la época de las vanguardias artísticas, como el cubismo y el surrealismo."}
+  ],
+  "remember": "Renacimiento = siglos XV y XVI = 1400 a 1600."
+},
+{
+  "id": "GENERAL_CULTURE_M_011",
+  "title": "El río Nilo",
+  "basics": "Un río es una corriente de agua dulce que fluye hacia el mar, un lago u otro río. El Nilo es uno de los ríos más largos del mundo, con unos 6.600 km, y recorre el noreste de África de sur a norte hasta desembocar en el mar Mediterráneo. Atraviesa Egipto, un país casi completamente desértico, y por eso la vida egipcia se concentró siempre en sus orillas. Sus crecidas anuales dejaban tierra fértil que permitió el desarrollo de la civilización del antiguo Egipto.",
+  "steps": [
+    "La pregunta pide qué río atraviesa Egipto.",
+    "El Nilo cruza Egipto de sur a norte y fue la base de su civilización.",
+    "Por lo tanto, la respuesta es el Nilo."
+  ],
+  "distractors": [
+    {"option": "El Éufrates", "why": "El Éufrates recorre Turquía, Siria e Irak, y junto al Tigris formó la antigua Mesopotamia."},
+    {"option": "El Tigris", "why": "El Tigris corre por Turquía e Irak, en Mesopotamia, no por Egipto."},
+    {"option": "El Jordán", "why": "El Jordán corre entre Israel y Jordania y desemboca en el mar Muerto."}
+  ],
+  "remember": "Egipto es un regalo del Nilo; Mesopotamia, del Tigris y el Éufrates."
+},
+{
+  "id": "GENERAL_CULTURE_M_012",
+  "title": "La Ciudad Prohibida",
+  "basics": "Una dinastía es una serie de gobernantes de una misma familia que se suceden en el poder, y China fue gobernada por muchas a lo largo de su historia. La Ciudad Prohibida es un inmenso complejo de palacios en Pekín, que fue la residencia de los emperadores chinos. Se construyó entre 1406 y 1420, durante la dinastía Ming, por orden del emperador Yongle. Se llama así porque la gente común tenía prohibido entrar sin permiso del emperador.",
+  "steps": [
+    "La pregunta pide durante qué dinastía se construyó originalmente la Ciudad Prohibida.",
+    "Fue levantada a inicios del siglo XV, entre 1406 y 1420, bajo el emperador Yongle.",
+    "Ese emperador pertenecía a la dinastía Ming, que es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "La dinastía Qing", "why": "Los Qing (1644-1912) vivieron después en la Ciudad Prohibida, pero no la construyeron."},
+    {"option": "La dinastía Tang", "why": "Los Tang gobernaron entre los años 618 y 907, siglos antes de la construcción del palacio."},
+    {"option": "La dinastía Han", "why": "Los Han gobernaron hace unos dos mil años, entre el 206 a. C. y el 220 d. C."}
+  ],
+  "remember": "Ming la construyó (siglo XV); Qing la heredó."
+},
+{
+  "id": "GENERAL_CULTURE_M_013",
+  "title": "Diego Velázquez",
+  "basics": "El barroco fue un estilo artístico del siglo XVII caracterizado por el realismo, el dramatismo y el uso intenso de la luz y la sombra. En España, su gran pintor fue Diego Velázquez, pintor de la corte del rey Felipe IV. En 1656 pintó Las Meninas, donde aparece la infanta Margarita rodeada de sus damas de compañía, llamadas meninas, y el propio Velázquez pintándose a sí mismo con su pincel. El cuadro se exhibe en el Museo del Prado, en Madrid.",
+  "steps": [
+    "La pregunta pide el autor de Las Meninas.",
+    "Ese cuadro, en que el pintor se retrata junto a la infanta Margarita, lo pintó Diego Velázquez en 1656.",
+    "La respuesta correcta es Diego Velázquez."
+  ],
+  "distractors": [
+    {"option": "Francisco de Goya", "why": "Goya fue un pintor español posterior (siglos XVIII y XIX), autor de Los fusilamientos del 3 de mayo."},
+    {"option": "El Greco", "why": "El Greco, nacido en Creta y activo en Toledo en el siglo XVI, pintó El entierro del conde de Orgaz."},
+    {"option": "Diego Rivera", "why": "Diego Rivera fue un muralista mexicano del siglo XX."}
+  ],
+  "remember": "Las Meninas: Velázquez se pintó a sí mismo dentro del cuadro."
+},
+{
+  "id": "GENERAL_CULTURE_M_014",
+  "title": "Cuzco, capital inca",
+  "basics": "El Imperio inca, llamado Tahuantinsuyo, se extendía por los Andes desde el actual Ecuador hasta el centro de Chile. Su capital política y religiosa era Cuzco (también escrito Cusco), en el sur del actual Perú. En quechua, la lengua de los incas, su nombre se asocia a la idea de «ombligo del mundo», porque era el centro del imperio. Desde Cuzco salían los caminos que unían las cuatro regiones del Tahuantinsuyo.",
+  "steps": [
+    "La pregunta pide la capital del Imperio inca.",
+    "El centro político y religioso del Tahuantinsuyo era Cuzco.",
+    "Por lo tanto, la respuesta es Cuzco."
+  ],
+  "distractors": [
+    {"option": "Lima", "why": "Lima fue fundada por los españoles en 1535 y fue la capital del virreinato, no del imperio inca."},
+    {"option": "Quito", "why": "Quito fue una ciudad importante del norte del imperio, pero no su capital."},
+    {"option": "La Paz", "why": "La Paz fue fundada por los españoles en 1548, después de la conquista."}
+  ],
+  "remember": "Cuzco, el «ombligo del mundo», era la capital inca."
+},
+{
+  "id": "GENERAL_CULTURE_M_015",
+  "title": "La Revolución Francesa",
+  "basics": "Una revolución es un cambio profundo y rápido en la forma de gobernar un país. A fines del siglo XVIII, Francia era una monarquía absoluta con mucha desigualdad, y el pueblo estaba descontento. El 14 de julio de 1789, una multitud de París asaltó la Bastilla, una fortaleza-prisión que simbolizaba el poder del rey. Ese hecho se considera el inicio simbólico de la Revolución Francesa, y hoy el 14 de julio es el día nacional de Francia.",
+  "steps": [
+    "La pregunta pide qué revolución comenzó con la toma de la Bastilla en 1789.",
+    "La Bastilla era una prisión de París, y su toma inició la revolución contra la monarquía francesa.",
+    "La respuesta correcta es la Revolución Francesa."
+  ],
+  "distractors": [
+    {"option": "La Revolución Rusa", "why": "La Revolución Rusa ocurrió en 1917 y derrocó al zar."},
+    {"option": "La Revolución Industrial", "why": "La Revolución Industrial fue un cambio económico y tecnológico gradual que comenzó en Inglaterra en el siglo XVIII, sin un asalto como inicio."},
+    {"option": "La Revolución Mexicana", "why": "La Revolución Mexicana comenzó en 1910 contra el gobierno de Porfirio Díaz."}
+  ],
+  "remember": "14 de julio de 1789: cae la Bastilla, empieza la Revolución Francesa."
+},
+{
+  "id": "GENERAL_CULTURE_M_016",
+  "title": "Estrechos del mundo",
+  "basics": "Un estrecho es un paso de mar angosto entre dos territorios que une dos masas de agua. El estrecho de Gibraltar separa el sur de España, en Europa, del norte de Marruecos, en África, y en su parte más angosta mide solo unos 14 km. Además, conecta el mar Mediterráneo con el océano Atlántico. En días despejados, desde la costa española se puede ver África al otro lado.",
+  "steps": [
+    "La pregunta pide el estrecho entre España y Marruecos.",
+    "Entre el sur de España y el norte de Marruecos está el estrecho de Gibraltar.",
+    "Por lo tanto, la respuesta es el estrecho de Gibraltar."
+  ],
+  "distractors": [
+    {"option": "El estrecho de Magallanes", "why": "El estrecho de Magallanes está en el extremo sur de Chile y une los océanos Atlántico y Pacífico."},
+    {"option": "El estrecho de Bering", "why": "El estrecho de Bering separa Rusia (Asia) de Alaska (América)."},
+    {"option": "El canal de la Mancha", "why": "El canal de la Mancha separa Francia del Reino Unido."}
+  ],
+  "remember": "Gibraltar: 14 km entre Europa y África."
+},
+{
+  "id": "GENERAL_CULTURE_M_017",
+  "title": "El impresionismo",
+  "basics": "El impresionismo es un movimiento artístico que nació en Francia en la segunda mitad del siglo XIX. Sus pintores salían a pintar al aire libre y buscaban captar la luz y cómo cambian los colores según la hora o el clima, usando pinceladas rápidas y sueltas. Por ejemplo, Claude Monet pintó la misma catedral muchas veces a distintas horas del día. El nombre viene de su cuadro Impresión, sol naciente, de 1872.",
+  "steps": [
+    "La pregunta pide el movimiento que busca captar la luz y tiene a Monet como referente.",
+    "El impresionismo se centró en los efectos de luz y color, y su nombre viene de un cuadro de Monet.",
+    "La respuesta correcta es el impresionismo."
+  ],
+  "distractors": [
+    {"option": "El cubismo", "why": "El cubismo, de Picasso y Braque, descompone las figuras en formas geométricas en vez de estudiar la luz."},
+    {"option": "El surrealismo", "why": "El surrealismo, de artistas como Dalí, representa sueños e imágenes del inconsciente."},
+    {"option": "El expresionismo", "why": "El expresionismo deforma figuras y colores para expresar emociones intensas, como en El grito de Munch."}
+  ],
+  "remember": "Impresionismo = luz + pincelada suelta = Monet."
+},
+{
+  "id": "GENERAL_CULTURE_H_001",
+  "title": "Tratado de Tordesillas",
+  "basics": "Tras el primer viaje de Colón en 1492, España y Portugal, las dos grandes potencias navegantes, discutieron quién tenía derecho a las nuevas tierras. Para evitar una guerra, en 1494 firmaron el Tratado de Tordesillas, en esa ciudad de Castilla. El acuerdo trazó una línea imaginaria de norte a sur a 370 leguas al oeste de las islas de Cabo Verde. Las tierras al oeste serían para España y las del este para Portugal, por eso Brasil terminó siendo portugués.",
+  "steps": [
+    "La pregunta pide el año del Tratado de Tordesillas.",
+    "Se firmó dos años después del primer viaje de Colón, en 1494.",
+    "Por lo tanto, la respuesta es 1494."
+  ],
+  "distractors": [
+    {"option": "1500", "why": "En 1500 Pedro Álvares Cabral llegó a Brasil, en la zona que el tratado ya había asignado a Portugal."},
+    {"option": "1488", "why": "En 1488 el portugués Bartolomeu Dias rodeó el cabo de Buena Esperanza, antes del viaje de Colón."},
+    {"option": "1512", "why": "En 1512 se dictaron las Leyes de Burgos sobre el trato a los indígenas, no el reparto de tierras."}
+  ],
+  "remember": "1492 Colón llega; 1494 Tordesillas reparte."
+},
+{
+  "id": "GENERAL_CULTURE_H_002",
+  "title": "Filósofos griegos",
+  "basics": "La filosofía es la búsqueda del conocimiento mediante la razón, y la antigua Grecia tuvo grandes filósofos que se enseñaron unos a otros. Sócrates fue maestro de Platón, y Platón fue maestro de Aristóteles. Hacia el año 343 a. C., el rey Filipo II de Macedonia contrató a Aristóteles para educar a su hijo Alejandro. Ese joven se convirtió en Alejandro Magno, quien conquistó un enorme imperio hasta la India.",
+  "steps": [
+    "La pregunta pide qué filósofo fue maestro de Alejandro Magno.",
+    "Filipo II eligió a Aristóteles como tutor de su hijo Alejandro.",
+    "Por lo tanto, la respuesta es Aristóteles."
+  ],
+  "distractors": [
+    {"option": "Platón", "why": "Platón fue maestro de Aristóteles, pero murió antes de que Alejandro comenzara su educación."},
+    {"option": "Sócrates", "why": "Sócrates fue maestro de Platón y murió en el 399 a. C., décadas antes del nacimiento de Alejandro."},
+    {"option": "Pitágoras", "why": "Pitágoras fue un filósofo y matemático del siglo VI a. C., famoso por su teorema."}
+  ],
+  "remember": "Sócrates → Platón → Aristóteles → Alejandro Magno."
+},
+{
+  "id": "GENERAL_CULTURE_H_003",
+  "title": "Historia del metro",
+  "basics": "Un metro es un tren urbano que circula principalmente por túneles bajo la ciudad, para mover a mucha gente sin el tráfico de las calles. El primero del mundo se inauguró en Londres el 10 de enero de 1863, con la línea Metropolitan Railway. Al principio sus trenes eran a vapor, y los túneles se ventilaban para sacar el humo. Hoy el metro de Londres se conoce como «the Tube» y décadas después lo imitaron muchas ciudades del mundo.",
+  "steps": [
+    "La pregunta pide la primera ciudad con un metro subterráneo.",
+    "El metro de Londres se inauguró en 1863, antes que cualquier otro.",
+    "Por lo tanto, la respuesta es Londres."
+  ],
+  "distractors": [
+    {"option": "París", "why": "El metro de París se inauguró en 1900, casi cuarenta años después que el de Londres."},
+    {"option": "Nueva York", "why": "El metro de Nueva York abrió en 1904."},
+    {"option": "Boston", "why": "Boston abrió en 1897 el primer metro de Estados Unidos, pero mucho después que Londres."}
+  ],
+  "remember": "Londres 1863: el primer metro, todavía a vapor."
+},
+{
+  "id": "GENERAL_CULTURE_H_004",
+  "title": "Caída de Napoleón",
+  "basics": "Napoleón Bonaparte fue un militar francés que se coronó emperador en 1804 y conquistó gran parte de Europa. En 1814, tras varias derrotas, fue obligado a abdicar y desterrado a la isla de Elba, pero escapó en 1815 y volvió al poder durante unos cien días. El 18 de junio de 1815 fue derrotado en la batalla de Waterloo, en la actual Bélgica, por los británicos del duque de Wellington y los prusianos de Blücher. Después fue enviado a la isla de Santa Elena, donde murió en 1821.",
+  "steps": [
+    "La pregunta pide la batalla que terminó definitivamente con el dominio de Napoleón.",
+    "Tras su regreso de Elba, Napoleón fue derrotado para siempre en Waterloo, en 1815.",
+    "La respuesta correcta es la batalla de Waterloo."
+  ],
+  "distractors": [
+    {"option": "La batalla de Austerlitz", "why": "Austerlitz (1805) fue una de las mayores victorias de Napoleón, no su derrota."},
+    {"option": "La batalla de Trafalgar", "why": "Trafalgar (1805) fue una batalla naval en que los británicos de Nelson vencieron a Francia y España, pero Napoleón siguió dominando el continente."},
+    {"option": "La batalla de Leipzig", "why": "Leipzig (1813) fue una gran derrota que llevó a su primer exilio en Elba, pero no fue definitiva porque volvió en 1815."}
+  ],
+  "remember": "Waterloo 1815: el final de Napoleón."
+},
+{
+  "id": "GENERAL_CULTURE_H_005",
+  "title": "Imperio austrohúngaro",
+  "basics": "El Imperio austrohúngaro fue un gran estado de Europa central que existió entre 1867 y 1918, formado por dos partes unidas bajo el mismo monarca: Austria y Hungría. Incluía muchos pueblos distintos, como checos, eslovacos, croatas, polacos y otros. Croacia y Eslovaquia formaban parte del reino de Hungría dentro del imperio. Serbia, en cambio, era un reino independiente, y la guerra que Austria-Hungría le declaró en 1914 dio inicio a la Primera Guerra Mundial.",
+  "steps": [
+    "La pregunta pide cuál de los países NO formó parte del Imperio austrohúngaro.",
+    "Hungría era una de sus dos mitades, y Croacia y Eslovaquia estaban dentro del reino de Hungría.",
+    "Serbia era un reino independiente, así que la respuesta es Serbia."
+  ],
+  "distractors": [
+    {"option": "Hungría", "why": "Hungría era una de las dos partes principales del imperio, como indica su propio nombre."},
+    {"option": "Croacia", "why": "Croacia formaba parte del imperio, asociada al reino de Hungría."},
+    {"option": "Eslovaquia", "why": "El territorio eslovaco pertenecía al reino de Hungría, dentro del imperio."}
+  ],
+  "remember": "Austria-Hungría atacó a la Serbia independiente en 1914."
+},
+{
+  "id": "GENERAL_CULTURE_H_006",
+  "title": "Rembrandt",
+  "basics": "En el siglo XVII, los Países Bajos vivieron una época de prosperidad llamada Siglo de Oro neerlandés, con grandes pintores. El más famoso fue Rembrandt van Rijn, maestro en el uso de la luz y la sombra para dar dramatismo a sus escenas. En 1642 terminó La ronda de noche, un enorme retrato de grupo de una compañía de milicianos de Ámsterdam en movimiento. Hoy se exhibe en el Rijksmuseum de Ámsterdam.",
+  "steps": [
+    "La pregunta pide el pintor neerlandés autor de La ronda de noche.",
+    "Esa obra fue pintada por Rembrandt en 1642, en pleno Siglo de Oro neerlandés.",
+    "La respuesta correcta es Rembrandt."
+  ],
+  "distractors": [
+    {"option": "Vermeer", "why": "Vermeer fue otro pintor neerlandés del siglo XVII, conocido por La joven de la perla y sus escenas domésticas."},
+    {"option": "Van Gogh", "why": "Van Gogh vivió en el siglo XIX y es famoso por La noche estrellada."},
+    {"option": "Jheronimus Bosch", "why": "El Bosco vivió alrededor del año 1500 y pintó El jardín de las delicias, más de un siglo antes."}
+  ],
+  "remember": "La ronda de noche = Rembrandt, maestro de la luz y la sombra."
+},
+{
+  "id": "GENERAL_CULTURE_H_007",
+  "title": "Independencia argentina",
+  "basics": "La independencia de los países latinoamericanos fue un proceso de varios años, no un solo momento. En Buenos Aires, el 25 de mayo de 1810 ocurrió la Revolución de Mayo, que formó un primer gobierno local, aunque todavía no declaraba la independencia de España. Seis años después, el 9 de julio de 1816, el Congreso de Tucumán declaró formalmente la independencia. Por eso en Argentina se celebran dos fechas patrias: el 25 de mayo y el 9 de julio.",
+  "steps": [
+    "La pregunta pide el año de la declaración formal de independencia argentina.",
+    "En 1810 hubo un primer gobierno propio, pero la declaración formal fue en el Congreso de Tucumán.",
+    "Ese congreso la declaró el 9 de julio de 1816, así que la respuesta es 1816."
+  ],
+  "distractors": [
+    {"option": "1810", "why": "En 1810 ocurrió la Revolución de Mayo, que formó un gobierno propio pero sin declarar aún la independencia."},
+    {"option": "1824", "why": "En 1824 se libró la batalla de Ayacucho, que selló la independencia de Sudamérica."},
+    {"option": "1822", "why": "En 1822 se independizó Brasil y se reunieron San Martín y Bolívar en Guayaquil."}
+  ],
+  "remember": "Argentina: revolución el 25 de mayo de 1810, independencia el 9 de julio de 1816."
+},
+{
+  "id": "GENERAL_CULTURE_H_008",
+  "title": "Los quipus",
+  "basics": "Para administrar un gran imperio se necesita registrar información, como cuánta gente hay o cuánto se cosechó. Los incas no tenían escritura alfabética, pero usaban los quipus: conjuntos de cuerdas de colores con nudos colgando de una cuerda principal. El tipo de nudo, su posición y el color indicaban números y datos, usando un sistema decimal. Los encargados de hacerlos y leerlos se llamaban quipucamayoc.",
+  "steps": [
+    "La pregunta pide qué imperio usaba cuerdas con nudos llamadas quipus.",
+    "Los quipus eran la herramienta de registro de la administración inca.",
+    "Por lo tanto, la respuesta es el imperio inca."
+  ],
+  "distractors": [
+    {"option": "El imperio azteca", "why": "Los aztecas registraban información en códices con dibujos y pictogramas, no en quipus."},
+    {"option": "El imperio maya", "why": "Los mayas tenían una escritura jeroglífica que grababan en piedra y en códices de papel."},
+    {"option": "El imperio chibcha", "why": "Los chibchas o muiscas, de la actual Colombia, son famosos por su orfebrería en oro, no por los quipus."}
+  ],
+  "remember": "Quipu = nudo en quechua = registro inca."
+},
+{
+  "id": "GENERAL_CULTURE_H_009",
+  "title": "Línea de Tordesillas",
+  "basics": "Una línea de demarcación es un límite que se fija en un mapa para separar territorios. En 1494, España y Portugal firmaron el Tratado de Tordesillas, que trazó una línea de norte a sur a 370 leguas al oeste de las islas de Cabo Verde. Lo que quedaba al oeste sería para España y lo del este para Portugal. Esa fue la línea original; siglos después, otros tratados la modificaron porque los portugueses habían avanzado mucho más allá en Brasil.",
+  "steps": [
+    "La pregunta pide el tratado que fijó originalmente la línea entre territorios españoles y portugueses en América.",
+    "La primera línea de reparto fue la del Tratado de Tordesillas, en 1494.",
+    "Por lo tanto, la respuesta es el Tratado de Tordesillas."
+  ],
+  "distractors": [
+    {"option": "El Tratado de Madrid", "why": "El Tratado de Madrid de 1750 reemplazó la línea de Tordesillas, reconociendo los territorios que cada uno ocupaba."},
+    {"option": "El Tratado de San Ildefonso", "why": "El Tratado de San Ildefonso de 1777 volvió a ajustar los límites en Sudamérica, mucho después del original."},
+    {"option": "El Tratado de Utrecht", "why": "El Tratado de Utrecht de 1713 puso fin a la guerra de Sucesión española y no fijó la línea original."}
+  ],
+  "remember": "Tordesillas trazó la primera línea; Madrid y San Ildefonso la corrigieron."
+},
+{
+  "id": "GENERAL_CULTURE_H_010",
+  "title": "Cordillera de los Andes",
+  "basics": "Una cordillera es una cadena de montañas unidas entre sí. La cordillera de los Andes recorre el borde occidental de Sudamérica, desde Venezuela hasta el sur de Chile y Argentina, a lo largo de unos 7.000 km o más. Es la cordillera continental más larga del mundo, es decir, la más larga sobre tierra firme. Su cumbre más alta es el Aconcagua, de unos 6.960 metros, la montaña más alta fuera de Asia.",
+  "steps": [
+    "La pregunta pide la cordillera continental más larga del mundo.",
+    "Los Andes recorren unos 7.000 km a lo largo de Sudamérica, más que cualquier otra cordillera en tierra firme.",
+    "La respuesta correcta es los Andes."
+  ],
+  "distractors": [
+    {"option": "El Himalaya", "why": "El Himalaya tiene las montañas más altas del mundo, como el Everest, pero mide unos 2.400 km de largo."},
+    {"option": "Las Montañas Rocosas", "why": "Las Montañas Rocosas, en Norteamérica, miden alrededor de 4.800 km, menos que los Andes."},
+    {"option": "Los Alpes", "why": "Los Alpes, en Europa, miden unos 1.200 km de largo."}
+  ],
+  "remember": "Los Andes: la más larga; el Himalaya: la más alta."
+},
+{
+  "id": "GENERAL_CULTURE_H_011",
+  "title": "Gaudí y la Sagrada Familia",
+  "basics": "El modernismo catalán fue un estilo arquitectónico de fines del siglo XIX e inicios del XX, con formas curvas inspiradas en la naturaleza y mucha decoración. Su figura más famosa fue Antoni Gaudí, arquitecto de Barcelona. En 1883 tomó la dirección de la basílica de la Sagrada Familia, iniciada un año antes por otro arquitecto, y le dio su diseño característico. Trabajó en ella hasta su muerte en 1926, y la obra todavía sigue en construcción.",
+  "steps": [
+    "La pregunta pide el arquitecto principal de la Sagrada Familia.",
+    "Antoni Gaudí la diseñó y dirigió desde 1883 hasta su muerte en 1926.",
+    "Por lo tanto, la respuesta es Antoni Gaudí."
+  ],
+  "distractors": [
+    {"option": "Rafael Guastavino", "why": "Guastavino fue un arquitecto valenciano famoso por sus bóvedas de ladrillo, que trabajó sobre todo en Estados Unidos."},
+    {"option": "Santiago Calatrava", "why": "Calatrava es un arquitecto contemporáneo valenciano, autor de la Ciudad de las Artes y las Ciencias de Valencia."},
+    {"option": "Lluís Domènech", "why": "Lluís Domènech i Montaner fue otro gran modernista catalán, autor del Palau de la Música Catalana, pero no de la Sagrada Familia."}
+  ],
+  "remember": "Sagrada Familia = Gaudí, la obra de toda su vida."
+},
+{
+  "id": "GENERAL_CULTURE_H_012",
+  "title": "Batalla de Ayacucho",
+  "basics": "A comienzos del siglo XIX, las colonias españolas de América lucharon por su independencia en lo que se llama las guerras de independencia hispanoamericanas. Líderes como Simón Bolívar, José de San Martín y Antonio José de Sucre comandaron ejércitos libertadores. El último gran reducto español en Sudamérica estaba en Perú. El 9 de diciembre de 1824, en la batalla de Ayacucho, Sucre derrotó al ejército del virrey, lo que selló la independencia sudamericana.",
+  "steps": [
+    "La pregunta pide en qué contexto ocurrió la batalla de Ayacucho.",
+    "La batalla fue en 1824 entre patriotas y realistas españoles, en Perú.",
+    "Ese conflicto corresponde a las guerras de independencia hispanoamericanas, que es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "La Guerra del Pacífico", "why": "La Guerra del Pacífico (1879-1884) enfrentó a Chile contra Perú y Bolivia, más de cincuenta años después."},
+    {"option": "La Guerra de la Triple Alianza", "why": "Esa guerra (1864-1870) enfrentó a Paraguay contra Brasil, Argentina y Uruguay."},
+    {"option": "La Guerra Hispano-estadounidense", "why": "Esa guerra, en 1898, enfrentó a España y Estados Unidos por Cuba, Puerto Rico y Filipinas."}
+  ],
+  "remember": "Ayacucho 1824: Sucre cierra la independencia de Sudamérica."
+},
+{
+  "id": "GENERAL_CULTURE_H_013",
+  "title": "Escritura cuneiforme",
+  "basics": "La escritura es un sistema de signos para registrar el lenguaje de forma permanente, y su invención marca para muchos el paso de la prehistoria a la historia. Uno de los primeros sistemas conocidos fue la escritura cuneiforme, creada por los sumerios en Mesopotamia, la región entre los ríos Tigris y Éufrates, alrededor del 3200 a. C. Se hacía presionando un palito de caña sobre tablillas de arcilla húmeda, lo que dejaba marcas con forma de cuña. De ahí su nombre: «cuneiforme» significa «en forma de cuña».",
+  "steps": [
+    "La pregunta pide qué civilización creó la escritura cuneiforme.",
+    "Esa escritura nació en Sumer, en el sur de Mesopotamia, hacia el 3200 a. C.",
+    "Por lo tanto, la respuesta es los sumerios."
+  ],
+  "distractors": [
+    {"option": "Los egipcios", "why": "Los egipcios crearon su propia escritura muy antigua, los jeroglíficos, que es un sistema distinto."},
+    {"option": "Los fenicios", "why": "Los fenicios desarrollaron mucho después, hacia el 1050 a. C., un alfabeto que dio origen al griego y al latino."},
+    {"option": "Los babilonios", "why": "Los babilonios usaron la escritura cuneiforme, por ejemplo en el Código de Hammurabi, pero la heredaron de los sumerios."}
+  ],
+  "remember": "Cuneiforme = cuñas en arcilla = sumerios."
+},
+{
+  "id": "GENERAL_CULTURE_H_014",
+  "title": "Concilio de Trento",
+  "basics": "Un concilio es una gran reunión de obispos de la Iglesia católica, convocada por el papa, para decidir asuntos de doctrina y organización. En 1517, Martín Lutero inició la Reforma protestante, que criticó a la Iglesia y dividió a los cristianos de Europa. Como respuesta, el papa Paulo III convocó el Concilio de Trento, que comenzó en 1545 en esa ciudad del norte de Italia y duró hasta 1563. Sus decisiones forman parte de la llamada Contrarreforma.",
+  "steps": [
+    "La pregunta pide qué papa convocó el Concilio de Trento.",
+    "El concilio se inauguró en 1545 como respuesta a la Reforma protestante.",
+    "Quien lo convocó fue el papa Paulo III, que es la respuesta correcta."
+  ],
+  "distractors": [
+    {"option": "León X", "why": "León X era papa cuando Lutero publicó sus tesis en 1517 y lo excomulgó, pero no convocó Trento."},
+    {"option": "Julio II", "why": "Julio II fue papa entre 1503 y 1513 y encargó a Miguel Ángel la bóveda de la Capilla Sixtina."},
+    {"option": "Pío V", "why": "Pío V fue papa después del concilio y se encargó de aplicar sus decretos."}
+  ],
+  "remember": "Lutero 1517 → Paulo III convoca Trento en 1545."
+},
+{
+  "id": "GENERAL_CULTURE_H_015",
+  "title": "Independencia de Haití",
+  "basics": "Haití ocupa la parte occidental de la isla La Española, en el Caribe, y fue una colonia francesa llamada Saint-Domingue, donde miles de personas esclavizadas trabajaban en plantaciones de azúcar. En 1791 comenzó una gran rebelión de esclavos, que tuvo como líder destacado a Toussaint Louverture. Tras años de lucha contra las tropas francesas, Jean-Jacques Dessalines proclamó la independencia el 1 de enero de 1804. Así, Haití fue el primer país latinoamericano independiente y la primera república fundada por antiguos esclavos.",
+  "steps": [
+    "La pregunta pide el año en que Haití se independizó.",
+    "La rebelión empezó en 1791, pero la independencia se proclamó al derrotar a Francia.",
+    "Eso ocurrió el 1 de enero de 1804, así que la respuesta es 1804."
+  ],
+  "distractors": [
+    {"option": "1810", "why": "En 1810 comenzaron los movimientos independentistas de muchos países hispanoamericanos, como México y Chile."},
+    {"option": "1821", "why": "En 1821 se independizaron México, Perú y Centroamérica, mucho después que Haití."},
+    {"option": "1791", "why": "En 1791 comenzó la rebelión de esclavos en Haití, pero la independencia llegó trece años después."}
+  ],
+  "remember": "Haití: rebelión en 1791, independencia en 1804, la primera de Latinoamérica."
+},
+{
+  "id": "GENERAL_CULTURE_H_016",
+  "title": "Arquitectura gótica",
+  "basics": "Los estilos arquitectónicos son maneras de construir típicas de una época, que se reconocen por sus formas. El gótico surgió en Francia en el siglo XII y se usó en catedrales medievales como Notre-Dame de París o Chartres. Sus rasgos son los arcos ojivales (en punta), las bóvedas de crucería (con nervios que se cruzan) y los grandes vitrales de colores. Estas técnicas permitieron levantar muros más altos y delgados, llenando el interior de luz.",
+  "steps": [
+    "La pregunta describe arcos ojivales, bóvedas de crucería y grandes vitrales en catedrales medievales.",
+    "Esos son precisamente los rasgos del estilo gótico, nacido en el siglo XII.",
+    "La respuesta correcta es el gótico."
+  ],
+  "distractors": [
+    {"option": "El románico", "why": "El románico, anterior al gótico, usa arcos de medio punto (redondos), muros gruesos y ventanas pequeñas."},
+    {"option": "El barroco", "why": "El barroco, del siglo XVII, se caracteriza por curvas, movimiento y decoración recargada."},
+    {"option": "El neoclásico", "why": "El neoclásico, del siglo XVIII, imita las columnas y frontones de los templos griegos y romanos."}
+  ],
+  "remember": "Gótico: arco en punta, todo hacia arriba y lleno de luz."
+}
+]

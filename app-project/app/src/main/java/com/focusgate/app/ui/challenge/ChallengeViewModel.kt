@@ -5,9 +5,11 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import com.focusgate.app.blocker.UnlockManager
 import com.focusgate.app.data.datastore.SettingsDataStore
+import com.focusgate.app.data.repository.LessonRepository
 import com.focusgate.app.data.repository.QuestionRepository
 import com.focusgate.app.data.repository.StatsRepository
 import com.focusgate.app.domain.model.ChallengeOutcome
+import com.focusgate.app.domain.model.Lesson
 import com.focusgate.app.domain.model.PresentedQuestion
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -20,18 +22,24 @@ class ChallengeViewModel(
     private val questionRepository: QuestionRepository,
     private val statsRepository: StatsRepository,
     private val settingsDataStore: SettingsDataStore,
+    private val lessonRepository: LessonRepository,
     private val triggeredByInstagram: Boolean
 ) : ViewModel() {
 
     data class UiState(
         val isLoading: Boolean = true,
         val questions: List<PresentedQuestion> = emptyList(),
+        val usedQuestionIds: Set<String> = emptySet(),
         val currentIndex: Int = 0,
         val selectedOptionIndex: Int? = null,
         val showFeedback: Boolean = false,
+        val isReplacing: Boolean = false,
         val firstTryCorrectCount: Int = 0,
         val mistakeCount: Int = 0,
         val missedCurrentQuestion: Boolean = false,
+        val lesson: Lesson? = null,
+        val showLesson: Boolean = false,
+        val lessonOpenedBeforeAnswer: Boolean = false,
         val isFinished: Boolean = false,
         val outcome: ChallengeOutcome? = null,
         val sessionId: Long = 0L,
@@ -56,6 +64,7 @@ class ChallengeViewModel(
         _uiState.value = UiState(
             isLoading = false,
             questions = questions,
+            usedQuestionIds = questions.map { it.question.id }.toSet(),
             sessionId = sessionId,
             startTimeMillis = System.currentTimeMillis()
         )
@@ -64,7 +73,7 @@ class ChallengeViewModel(
     fun selectOption(optionIndex: Int) {
         val state = _uiState.value
         val question = state.currentQuestion ?: return
-        if (state.showFeedback || state.isFinished) return
+        if (state.showFeedback || state.isFinished || state.isReplacing) return
 
         val wasCorrect = optionIndex == question.shuffledCorrectIndex
         _uiState.update {
@@ -82,16 +91,16 @@ class ChallengeViewModel(
         }
     }
 
-    /** Advances to the next question on a correct answer; on an incorrect one, clears the
-     *  feedback so the same question can be retried — a wrong answer never counts as "done". */
+    /** Advances on a correct answer. On a wrong one the slot gets a *different* question,
+     *  since retrying the same one after being shown the answer proves nothing. */
     fun continueAfterFeedback() {
         val state = _uiState.value
         val question = state.currentQuestion ?: return
-        if (!state.showFeedback) return
+        if (!state.showFeedback || state.isReplacing) return
 
         val wasCorrect = state.selectedOptionIndex == question.shuffledCorrectIndex
         if (!wasCorrect) {
-            _uiState.update { it.copy(selectedOptionIndex = null, showFeedback = false) }
+            replaceCurrentQuestion()
             return
         }
 
@@ -104,7 +113,61 @@ class ChallengeViewModel(
                     currentIndex = nextIndex,
                     selectedOptionIndex = null,
                     showFeedback = false,
-                    missedCurrentQuestion = false
+                    missedCurrentQuestion = false,
+                    lesson = null
+                )
+            }
+        }
+    }
+
+    fun openLesson() {
+        val state = _uiState.value
+        val question = state.currentQuestion ?: return
+        if (state.showLesson || state.isReplacing || state.isFinished) return
+        viewModelScope.launch {
+            val lesson = lessonRepository.lessonFor(question.question)
+            _uiState.update {
+                it.copy(lesson = lesson, showLesson = true, lessonOpenedBeforeAnswer = !it.showFeedback)
+            }
+        }
+    }
+
+    /** Opening the lesson before answering reveals the answer, so that question counts as not
+     *  known (a miss) and is swapped for another one, exactly like a wrong answer. */
+    fun closeLesson() {
+        val state = _uiState.value
+        if (!state.showLesson) return
+        _uiState.update { it.copy(showLesson = false) }
+        if (state.lessonOpenedBeforeAnswer) {
+            val question = state.currentQuestion ?: return
+            _uiState.update { it.copy(mistakeCount = it.mistakeCount + 1, missedCurrentQuestion = true) }
+            viewModelScope.launch { statsRepository.recordAnswer(state.sessionId, question, wasCorrect = false) }
+            replaceCurrentQuestion()
+        }
+    }
+
+    private fun replaceCurrentQuestion() {
+        val state = _uiState.value
+        val current = state.currentQuestion ?: return
+        _uiState.update { it.copy(isReplacing = true) }
+        viewModelScope.launch {
+            val settings = settingsDataStore.settingsFlow.first()
+            val replacement = questionRepository.replacementFor(current, state.usedQuestionIds, settings)
+            _uiState.update { s ->
+                val questions = if (replacement != null) {
+                    s.questions.toMutableList().also { it[s.currentIndex] = replacement }
+                } else {
+                    s.questions
+                }
+                s.copy(
+                    questions = questions,
+                    usedQuestionIds = s.usedQuestionIds + listOfNotNull(replacement?.question?.id),
+                    selectedOptionIndex = null,
+                    showFeedback = false,
+                    missedCurrentQuestion = true,
+                    lesson = null,
+                    lessonOpenedBeforeAnswer = false,
+                    isReplacing = false
                 )
             }
         }
@@ -135,11 +198,18 @@ class ChallengeViewModel(
         private val questionRepository: QuestionRepository,
         private val statsRepository: StatsRepository,
         private val settingsDataStore: SettingsDataStore,
+        private val lessonRepository: LessonRepository,
         private val triggeredByInstagram: Boolean
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
-            return ChallengeViewModel(questionRepository, statsRepository, settingsDataStore, triggeredByInstagram) as T
+            return ChallengeViewModel(
+                questionRepository,
+                statsRepository,
+                settingsDataStore,
+                lessonRepository,
+                triggeredByInstagram
+            ) as T
         }
     }
 }

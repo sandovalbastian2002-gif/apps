@@ -1,0 +1,804 @@
+[
+{
+  "id": "PROGRAMMING_E_001",
+  "title": "Pila (LIFO)",
+  "basics": "Una estructura de datos es una forma ordenada de guardar información dentro de un programa. La pila (stack) funciona como una torre de platos: cada plato nuevo se pone encima y, cuando necesitas uno, sacas el de arriba. Por eso se dice que sigue el principio LIFO (Last In, First Out): el último en entrar es el primero en salir. Sus dos operaciones básicas se llaman push (apilar) y pop (desapilar).",
+  "steps": [
+    "La pregunta describe 'el último en entrar es el primero en salir', que es exactamente LIFO.",
+    "En una pila solo se agrega y se quita por la parte de arriba, así que el último elemento agregado es el primero que sale.",
+    "Por lo tanto, la respuesta es la Pila (Stack)."
+  ],
+  "distractors": [
+    {"option": "Cola (Queue)", "why": "La cola funciona al revés: el primero en entrar es el primero en salir (FIFO), como una fila en el banco."},
+    {"option": "Árbol (Tree)", "why": "Un árbol organiza datos en niveles jerárquicos (padre e hijos) y no define un orden de entrada y salida."},
+    {"option": "Lista enlazada", "why": "Una lista enlazada permite insertar y quitar en cualquier posición; no impone por sí misma la regla LIFO."}
+  ],
+  "remember": "Pila = torre de platos: lo último que pones es lo primero que sacas."
+},
+{
+  "id": "PROGRAMMING_E_002",
+  "title": "Cola (FIFO)",
+  "basics": "Una estructura de datos es una manera de organizar información en un programa. La cola (queue) funciona igual que la fila de un supermercado: la persona que llega primero es la primera en ser atendida, y los nuevos se ponen al final. A esto se le llama FIFO (First In, First Out): el primero en entrar es el primero en salir. Se usa mucho para procesar tareas en orden de llegada, como los documentos que esperan en una impresora.",
+  "steps": [
+    "La pregunta habla de 'el primero en entrar es el primero en salir', o sea, FIFO.",
+    "En una cola los elementos entran por el final y salen por el frente, respetando el orden de llegada.",
+    "Por eso la respuesta correcta es la Cola (Queue)."
+  ],
+  "distractors": [
+    {"option": "Pila (Stack)", "why": "La pila sigue LIFO: sale primero el último que entró, lo contrario de lo que pide la pregunta."},
+    {"option": "Árbol (Tree)", "why": "Un árbol organiza los datos de forma jerárquica y no tiene un orden de llegada y salida."},
+    {"option": "Grafo (Graph)", "why": "Un grafo representa conexiones entre nodos (como una red de ciudades) y no define un orden FIFO."}
+  ],
+  "remember": "Cola = fila del supermercado: el primero que llega es el primero que se va."
+},
+{
+  "id": "PROGRAMMING_E_003",
+  "title": "Comentarios en Python",
+  "basics": "Un comentario es un texto dentro del código que la computadora ignora: sirve solo para que las personas entiendan qué hace el programa, como una nota adhesiva pegada en una receta. Cada lenguaje de programación usa un símbolo distinto para marcar dónde empieza un comentario. En Python, todo lo que aparece después del símbolo # en una línea se considera comentario y no se ejecuta.",
+  "steps": [
+    "La pregunta pide el símbolo de comentario de una sola línea en Python.",
+    "Si escribes por ejemplo # esto es una nota, Python ignora todo desde el # hasta el final de la línea.",
+    "Por lo tanto, el símbolo correcto es #."
+  ],
+  "distractors": [
+    {"option": "//", "why": "Es el comentario de una línea en lenguajes como JavaScript, Java o C, pero no en Python."},
+    {"option": "/* */", "why": "Es el comentario de varias líneas de C, Java o JavaScript; Python no lo reconoce."},
+    {"option": "--", "why": "Se usa para comentarios en SQL y en Lua, no en Python."}
+  ],
+  "remember": "En Python, el gato # convierte el resto de la línea en una nota."
+},
+{
+  "id": "PROGRAMMING_E_004",
+  "title": "Lenguajes de programación",
+  "basics": "Un lenguaje de programación sirve para dar instrucciones a la computadora: puede hacer cálculos, tomar decisiones (si pasa esto, haz aquello) y repetir acciones. En cambio, un lenguaje de marcado solo describe cómo está organizado o cómo se ve un contenido, sin 'pensar' ni tomar decisiones. Es como la diferencia entre una receta con pasos a seguir (programación) y una etiqueta que dice 'esto es un título' (marcado). También existen formatos de datos, que solo guardan información.",
+  "steps": [
+    "HTML marca la estructura de una página web, CSS define su estilo visual y JSON guarda datos.",
+    "Ninguno de esos tres puede, por sí solo, tomar decisiones o repetir instrucciones.",
+    "Python sí permite variables, condiciones, bucles y funciones: es un lenguaje de programación."
+  ],
+  "distractors": [
+    {"option": "HTML", "why": "HTML es un lenguaje de marcado: indica qué es un título, un párrafo o un enlace, pero no ejecuta lógica."},
+    {"option": "CSS", "why": "CSS es un lenguaje de estilos: dice colores, tamaños y posiciones, pero no es un lenguaje de programación de propósito general."},
+    {"option": "JSON", "why": "JSON es un formato para guardar e intercambiar datos; no contiene instrucciones que se ejecuten."}
+  ],
+  "remember": "Si puede decidir y repetir (if, bucles), es programación; si solo describe o guarda, no lo es."
+},
+{
+  "id": "PROGRAMMING_E_005",
+  "title": "Variables con const",
+  "basics": "Una variable es como una caja con etiqueta donde el programa guarda un valor para usarlo después. Reasignar significa cambiar lo que hay en la caja por otro valor. En JavaScript hay tres formas de declarar variables: var y let permiten reasignar, mientras que const crea una variable que no se puede reasignar después de crearla. Ojo: si una const guarda un objeto o un arreglo, su contenido interno sí puede modificarse; lo que no cambia es a qué apunta.",
+  "steps": [
+    "La pregunta pide una variable que no pueda ser reasignada.",
+    "Si escribes const PI = 3.14; y luego PI = 3; JavaScript lanza un error.",
+    "Con let o var esa reasignación sí se permitiría, así que la respuesta es const."
+  ],
+  "distractors": [
+    {"option": "var", "why": "var es la forma antigua de declarar variables y permite reasignarlas sin problema."},
+    {"option": "let", "why": "let declara variables de bloque que sí se pueden reasignar."},
+    {"option": "static", "why": "static se usa dentro de clases para miembros que pertenecen a la clase, no para declarar variables no reasignables."}
+  ],
+  "remember": "const viene de 'constante': una vez asignada, no se le cambia el valor."
+},
+{
+  "id": "PROGRAMMING_E_006",
+  "title": "Tipo booleano",
+  "basics": "En programación, cada valor tiene un 'tipo de dato' que indica qué clase de información es: números, texto, etc. El tipo booleano es el más simple: solo puede valer verdadero (true) o falso (false), como un interruptor de luz que está encendido o apagado. Se usa para responder preguntas de sí o no, por ejemplo '¿la edad es mayor que 18?'. Su nombre viene del matemático George Boole.",
+  "steps": [
+    "La pregunta busca un tipo que solo tenga dos valores posibles: verdadero o falso.",
+    "Una comparación como 5 > 3 da como resultado true, que es un valor booleano.",
+    "Por eso la respuesta es Booleano."
+  ],
+  "distractors": [
+    {"option": "Entero", "why": "Un entero representa números sin decimales (como -2, 0 o 15), que son infinitos valores posibles."},
+    {"option": "Cadena de texto", "why": "Una cadena guarda texto, como 'hola'; aunque pueda contener la palabra 'true', sigue siendo texto."},
+    {"option": "Flotante", "why": "Un flotante representa números con decimales, como 3.14, no valores de verdad."}
+  ],
+  "remember": "Booleano = interruptor: solo encendido (true) o apagado (false)."
+},
+{
+  "id": "PROGRAMMING_E_007",
+  "title": "Operador módulo",
+  "basics": "El operador módulo, escrito %, no calcula un porcentaje: devuelve el resto (lo que sobra) de una división entera. Imagina que repartes 7 caramelos entre 3 niños: cada uno recibe 2 y sobra 1; entonces 7 % 3 = 1. Es muy útil para saber si un número es par (n % 2 da 0) o impar (n % 2 da 1).",
+  "steps": [
+    "Dividimos 5 entre 2 de forma entera: 2 cabe 2 veces en 5, porque 2 × 2 = 4.",
+    "Lo que sobra es 5 − 4 = 1.",
+    "Por lo tanto, 5 % 2 = 1."
+  ],
+  "distractors": [
+    {"option": "2", "why": "2 es el cociente de la división entera (cuántas veces cabe), no el resto."},
+    {"option": "2.5", "why": "2.5 es el resultado de la división normal 5 / 2, no el resto."},
+    {"option": "0", "why": "El resto sería 0 solo si 5 fuera divisible exactamente entre 2, pero 5 es impar."}
+  ],
+  "remember": "% = lo que sobra al repartir; un número impar % 2 siempre da 1."
+},
+{
+  "id": "PROGRAMMING_E_008",
+  "title": "Bucle while",
+  "basics": "Un bucle es una instrucción que hace que el programa repita un bloque de código varias veces. El bucle while (que en inglés significa 'mientras') revisa una condición antes de cada repetición: si es verdadera, ejecuta el bloque; si es falsa, se detiene. Es como decir 'mientras haya platos sucios, sigue lavando'. Si la condición nunca se vuelve falsa, el bucle no termina nunca.",
+  "steps": [
+    "La pregunta describe repetir un bloque mientras una condición siga siendo verdadera.",
+    "Por ejemplo, while (x < 5) { x++; } repite hasta que x deja de ser menor que 5.",
+    "Esa es justamente la definición del bucle while."
+  ],
+  "distractors": [
+    {"option": "if", "why": "if evalúa una condición una sola vez y ejecuta el bloque como máximo una vez; no repite."},
+    {"option": "for each", "why": "for each recorre los elementos de una colección uno por uno; se detiene al acabarse los elementos, no según una condición."},
+    {"option": "switch", "why": "switch elige un camino entre varios casos según un valor, pero no repite nada."}
+  ],
+  "remember": "while = 'mientras': repite mientras la condición sea verdadera."
+},
+{
+  "id": "PROGRAMMING_E_009",
+  "title": "Bugs o errores",
+  "basics": "Un programa es una lista de instrucciones escrita por personas, y las personas a veces se equivocan. Un 'bug' (bicho, en inglés) es un error en el código que hace que el programa se comporte de forma incorrecta o inesperada: que se cierre, calcule mal o muestre algo raro. Es como una receta con un paso mal escrito: el pastel sale mal aunque sigas las instrucciones al pie de la letra. El proceso de encontrar y corregir bugs se llama depuración (debugging).",
+  "steps": [
+    "La pregunta pide qué significa 'bug' en programación.",
+    "Si una calculadora muestra que 2 + 2 = 5, hay un defecto en su código: eso es un bug.",
+    "Por lo tanto, un bug es un error que provoca un comportamiento incorrecto."
+  ],
+  "distractors": [
+    {"option": "Una nueva función del programa", "why": "Una función nueva se llama 'feature' o característica; un bug es lo contrario, algo que falla."},
+    {"option": "Un comentario en el código", "why": "Un comentario es una nota que la computadora ignora y no causa errores."},
+    {"option": "Una variable global", "why": "Una variable global es una variable accesible desde todo el programa; no es un error en sí misma."}
+  ],
+  "remember": "Bug = bicho escondido en el código que hace fallar el programa."
+},
+{
+  "id": "PROGRAMMING_E_010",
+  "title": "Diccionario clave-valor",
+  "basics": "Un diccionario (o hash map) guarda la información en pares: una clave y su valor asociado. Funciona como una agenda de contactos: buscas por el nombre (la clave) y obtienes el teléfono (el valor). Cada clave es única, y gracias a una técnica llamada hashing se puede encontrar el valor muy rápido sin revisar todos los datos. En Python se escribe así: {'Ana': 123, 'Luis': 456}.",
+  "steps": [
+    "La pregunta pide una estructura que guarde pares clave-valor.",
+    "En un diccionario, edades['Ana'] devuelve directamente el valor asociado a la clave 'Ana'.",
+    "Por eso la respuesta es Diccionario (Hash map)."
+  ],
+  "distractors": [
+    {"option": "Pila (Stack)", "why": "La pila guarda elementos sueltos en orden LIFO, sin claves asociadas."},
+    {"option": "Cola (Queue)", "why": "La cola guarda elementos en orden de llegada (FIFO), sin pares clave-valor."},
+    {"option": "Arreglo (Array)", "why": "Un arreglo accede a sus elementos por posición numérica (0, 1, 2...), no por una clave elegida libremente."}
+  ],
+  "remember": "Diccionario = agenda: buscas por nombre (clave) y obtienes el dato (valor)."
+},
+{
+  "id": "PROGRAMMING_E_011",
+  "title": "Índices desde cero",
+  "basics": "Un arreglo (o lista) es una fila de cajas numeradas donde se guardan valores. El número de cada caja se llama índice y sirve para acceder a ella. En la mayoría de los lenguajes modernos, como Python, JavaScript, Java o C, la numeración empieza en 0, no en 1. Puedes pensarlo como la distancia desde el inicio: el primer elemento está a 0 pasos del comienzo.",
+  "steps": [
+    "Si tenemos lista = ['a', 'b', 'c'], los índices son 0, 1 y 2.",
+    "lista[0] devuelve 'a', que es el primer elemento.",
+    "Por lo tanto, el índice del primer elemento es 0."
+  ],
+  "distractors": [
+    {"option": "1", "why": "Empezar en 1 es la forma de contar habitual de las personas y de algunos lenguajes como Lua o MATLAB, pero no de Python ni JavaScript."},
+    {"option": "-1", "why": "En Python, el índice -1 apunta al último elemento, no al primero."},
+    {"option": "Depende del tamaño del arreglo", "why": "El índice inicial siempre es 0 sin importar cuántos elementos tenga el arreglo."}
+  ],
+  "remember": "Se cuenta desde 0: el primero está a cero pasos del inicio."
+},
+{
+  "id": "PROGRAMMING_E_012",
+  "title": "Función print()",
+  "basics": "Una función es una instrucción con nombre que realiza una tarea cuando la llamas escribiendo su nombre seguido de paréntesis. En Python, print() es una función incorporada que muestra en la pantalla (la consola) lo que pongas dentro de los paréntesis. Es como un altavoz del programa: le permite 'decir' resultados o mensajes a quien lo usa. Por ejemplo, print('Hola') escribe Hola en la consola.",
+  "steps": [
+    "La pregunta pide qué hace print() en Python.",
+    "Al ejecutar print(2 + 3), Python calcula 5 y lo muestra en la consola.",
+    "Por lo tanto, print() muestra texto o valores en la consola."
+  ],
+  "distractors": [
+    {"option": "Guarda una variable en un archivo", "why": "Para guardar en archivos se usan funciones como open() y write(), no print() por sí sola."},
+    {"option": "Elimina una variable de la memoria", "why": "Para eliminar una variable en Python se usa la instrucción del."},
+    {"option": "Crea una nueva función", "why": "Las funciones nuevas se crean con la palabra clave def."}
+  ],
+  "remember": "print() = el altavoz de Python: muestra en pantalla lo que le pases."
+},
+{
+  "id": "PROGRAMMING_E_013",
+  "title": "Operadores de comparación",
+  "basics": "Un operador es un símbolo que realiza una operación con valores, como + para sumar. Los operadores de comparación preguntan algo sobre dos valores y responden verdadero o falso; por ejemplo, '¿son iguales?' o '¿uno es mayor que el otro?'. En muchos lenguajes, == compara si dos valores son iguales, mientras que un solo = sirve para guardar un valor en una variable. Es como la diferencia entre preguntar '¿pesa esto 1 kilo?' y poner 1 kilo en la balanza.",
+  "steps": [
+    "Buscamos el operador que compara dos valores y devuelve verdadero o falso.",
+    "La expresión 3 == 3 devuelve true y 3 == 4 devuelve false.",
+    "Por lo tanto, el operador de comparación es ==."
+  ],
+  "distractors": [
+    {"option": "=", "why": "Un solo = es el operador de asignación: guarda un valor en una variable, no compara."},
+    {"option": "+=", "why": "+= es una asignación compuesta: suma un valor a la variable y guarda el resultado (x += 2 equivale a x = x + 2)."},
+    {"option": "&&", "why": "&& es el operador lógico Y: combina dos condiciones, pero no compara valores entre sí."}
+  ],
+  "remember": "Un = guarda, dos == preguntan si son iguales."
+},
+{
+  "id": "PROGRAMMING_E_014",
+  "title": "Algoritmo",
+  "basics": "Un algoritmo es una secuencia ordenada y bien definida de pasos para resolver un problema o realizar una tarea. Una receta de cocina es un algoritmo: indica qué hacer, en qué orden y cuándo terminar. En programación, primero se piensa el algoritmo y luego se escribe en un lenguaje que la computadora entienda. Un mismo algoritmo puede escribirse en Python, Java o cualquier otro lenguaje.",
+  "steps": [
+    "La pregunta pide la mejor definición de algoritmo.",
+    "Por ejemplo, 'para encontrar el número mayor de una lista, recórrela y guarda el más grande que hayas visto' es una secuencia de pasos definida.",
+    "Por lo tanto, un algoritmo es una secuencia de pasos definidos para resolver un problema."
+  ],
+  "distractors": [
+    {"option": "Un lenguaje de programación específico", "why": "Un algoritmo es la idea de los pasos; el lenguaje es solo la herramienta para escribirlo."},
+    {"option": "Un tipo de error en el código", "why": "Los errores en el código se llaman bugs, no algoritmos."},
+    {"option": "Un programa que solo funciona en internet", "why": "Los algoritmos existen incluso sin computadoras, como una receta o el método para dividir a mano."}
+  ],
+  "remember": "Algoritmo = receta: pasos claros, en orden, que llevan a un resultado."
+},
+{
+  "id": "PROGRAMMING_E_015",
+  "title": "Estructuras lineales",
+  "basics": "Una estructura de datos es lineal cuando sus elementos están organizados uno detrás de otro, como los vagones de un tren: cada uno tiene, como mucho, un anterior y un siguiente. Ejemplos son los arreglos, las listas enlazadas, las pilas y las colas. En cambio, las estructuras no lineales permiten que un elemento se conecte con varios otros, como las ramas de un árbol o una red de caminos.",
+  "steps": [
+    "En una lista enlazada cada nodo guarda un dato y una referencia al siguiente nodo.",
+    "Así se forma una cadena en línea: primero, segundo, tercero... sin ramificaciones.",
+    "Por eso la lista enlazada es una estructura lineal."
+  ],
+  "distractors": [
+    {"option": "Árbol binario", "why": "En un árbol binario cada nodo puede tener dos hijos, formando ramas: es jerárquico, no lineal."},
+    {"option": "Grafo", "why": "En un grafo cada nodo puede conectarse con muchos otros, como una red; no sigue una sola línea."},
+    {"option": "Tabla hash", "why": "Una tabla hash reparte los datos en posiciones según una función hash, sin una secuencia de anterior y siguiente entre ellos."}
+  ],
+  "remember": "Lineal = tren de vagones: cada elemento tiene un solo anterior y un solo siguiente."
+},
+{
+  "id": "PROGRAMMING_E_016",
+  "title": "Extensiones de archivo",
+  "basics": "La extensión es la parte final del nombre de un archivo, después del punto, como .txt o .jpg. Indica qué tipo de contenido tiene el archivo y qué programa debe abrirlo, igual que la etiqueta de un frasco dice qué hay dentro. Cada lenguaje de programación suele tener su propia extensión para los archivos de código. Los archivos de Python usan .py, por ejemplo programa.py.",
+  "steps": [
+    "La pregunta pide la extensión típica de un script de Python.",
+    "Al crear un archivo llamado hola.py, puedes ejecutarlo con el comando python hola.py.",
+    "Por lo tanto, la extensión es .py."
+  ],
+  "distractors": [
+    {"option": ".java", "why": ".java es la extensión de los archivos de código en Java."},
+    {"option": ".exe", "why": ".exe es un programa ejecutable de Windows ya compilado, no un script de Python."},
+    {"option": ".js", "why": ".js es la extensión de los archivos de JavaScript."}
+  ],
+  "remember": ".py = PYthon."
+},
+{
+  "id": "PROGRAMMING_E_017",
+  "title": "Funciones",
+  "basics": "Una función es un bloque de código con nombre que realiza una tarea específica y que puedes usar (llamar) todas las veces que quieras. Es como un electrodoméstico: una licuadora siempre licúa; no necesitas construir una nueva cada vez, solo la enciendes con distintos ingredientes. Las funciones pueden recibir datos de entrada (parámetros) y devolver un resultado. Así se evita repetir código y el programa queda más ordenado.",
+  "steps": [
+    "Si necesitas calcular el área de varios rectángulos, puedes definir una función area(base, altura).",
+    "Luego la llamas con distintos valores, como area(2, 3) o area(5, 4), sin reescribir la fórmula.",
+    "Por eso el propósito principal de una función es agrupar código reutilizable que realiza una tarea específica."
+  ],
+  "distractors": [
+    {"option": "Almacenar datos permanentemente en disco", "why": "Guardar datos en disco se hace con archivos o bases de datos; una función puede hacerlo, pero ese no es su propósito general."},
+    {"option": "Definir el diseño visual de una aplicación", "why": "El diseño visual se define con herramientas como CSS o archivos de interfaz, no es el propósito de una función."},
+    {"option": "Conectarse automáticamente a internet", "why": "Una función no se conecta a nada por sí sola; solo hace lo que su código indica."}
+  ],
+  "remember": "Función = herramienta reutilizable: la defines una vez y la usas muchas veces."
+},
+{
+  "id": "PROGRAMMING_M_001",
+  "title": "Búsqueda binaria",
+  "basics": "Buscar en una lista ordenada es como buscar una palabra en un diccionario: no lees página por página, abres por la mitad y decides si seguir hacia adelante o hacia atrás. La búsqueda binaria compara el valor buscado con el elemento del medio y descarta la mitad donde seguro no está. La 'complejidad temporal' mide cuántos pasos necesita un algoritmo a medida que crece la cantidad de datos n, y se escribe con la notación O( ). Cuando cada paso reduce el problema a la mitad, el número de pasos crece como el logaritmo de n.",
+  "steps": [
+    "Con 1.000 elementos, el primer paso deja 500, el segundo 250, y así sucesivamente.",
+    "Llegar a 1 elemento toma unos 10 pasos, porque 2^10 = 1.024 ≈ 1.000: eso es log₂(n).",
+    "Incluso en el peor caso (el elemento no está o está al final de la búsqueda) se hacen unos log₂(n) pasos, así que la complejidad es O(log n)."
+  ],
+  "distractors": [
+    {"option": "O(n)", "why": "Es la búsqueda lineal, que revisa elemento por elemento sin aprovechar el orden."},
+    {"option": "O(n log n)", "why": "Es la complejidad de buenos algoritmos de ordenamiento como merge sort, no de una búsqueda."},
+    {"option": "O(1)", "why": "Significaría encontrar el elemento en un número fijo de pasos sin importar n, lo que la búsqueda binaria no logra."}
+  ],
+  "remember": "Si en cada paso descartas la mitad, el costo es logarítmico."
+},
+{
+  "id": "PROGRAMMING_M_002",
+  "title": "Referencias en Python",
+  "basics": "En Python, una variable no es una caja que contiene la lista, sino una etiqueta que apunta a ella. Si escribes y = x, no se crea una copia: simplemente pegas una segunda etiqueta al mismo objeto. Las listas son mutables, es decir, se pueden modificar sin crear una lista nueva. Por eso, cualquier cambio hecho a través de una etiqueta se ve también desde la otra.",
+  "steps": [
+    "x = [1, 2, 3] crea una lista y la etiqueta x apunta a ella.",
+    "y = x hace que y apunte a esa misma lista; no se copia nada.",
+    "y.append(4) agrega 4 a la lista compartida, que queda [1, 2, 3, 4].",
+    "print(x) muestra la misma lista: [1, 2, 3, 4]."
+  ],
+  "distractors": [
+    {"option": "[1, 2, 3]", "why": "Supone que y = x hizo una copia; para copiar habría que usar x.copy() o x[:]."},
+    {"option": "Error de ejecución", "why": "Todas las instrucciones son válidas: append existe para listas y no hay ningún error."},
+    {"option": "[4]", "why": "append agrega al final de la lista existente; no reemplaza su contenido."}
+  ],
+  "remember": "y = x no copia una lista: solo le pone otra etiqueta al mismo objeto."
+},
+{
+  "id": "PROGRAMMING_M_003",
+  "title": "Pila para deshacer",
+  "basics": "Una pila (stack) es una estructura de datos donde el último elemento que entra es el primero que sale (LIFO), como una torre de platos. La función 'deshacer' (Ctrl+Z) de un editor necesita revertir primero la acción más reciente, luego la anterior, y así hacia atrás. Cada acción que haces se apila encima de las anteriores, y al deshacer se saca la de arriba. Por eso la pila encaja perfectamente con este comportamiento.",
+  "steps": [
+    "Escribes 'Hola', luego pones negrita y después borras una palabra: las tres acciones se apilan en ese orden.",
+    "Al presionar deshacer, se saca la última (borrar la palabra) y se revierte.",
+    "Al presionar otra vez, se revierte la negrita: se sigue el orden LIFO, por lo que la estructura ideal es la Pila (Stack)."
+  ],
+  "distractors": [
+    {"option": "Cola (Queue)", "why": "Una cola sacaría primero la acción más antigua (FIFO), deshaciendo en el orden equivocado."},
+    {"option": "Tabla hash", "why": "Una tabla hash busca rápido por clave, pero no mantiene el orden de las acciones."},
+    {"option": "Árbol binario", "why": "Un árbol binario organiza datos jerárquicamente, sin la noción natural de 'la última acción'."}
+  ],
+  "remember": "Deshacer revierte lo último que hiciste: eso es LIFO, eso es una pila."
+},
+{
+  "id": "PROGRAMMING_M_004",
+  "title": "Recursión",
+  "basics": "La recursión ocurre cuando una función se llama a sí misma para resolver una versión más pequeña del mismo problema. Es como las muñecas rusas: abres una y dentro hay otra igual pero más chica, hasta llegar a la más pequeña, que ya no se abre. Esa última muñeca es el 'caso base', la condición que detiene las llamadas. Sin un caso base, la función se llamaría infinitamente hasta agotar la memoria.",
+  "steps": [
+    "Para calcular el factorial de 4, se puede decir que factorial(4) = 4 × factorial(3).",
+    "A su vez factorial(3) = 3 × factorial(2), y así hasta factorial(1) = 1, que es el caso base.",
+    "La función se llama a sí misma con problemas cada vez más pequeños: eso es recursión."
+  ],
+  "distractors": [
+    {"option": "Un bucle que nunca termina", "why": "Eso es un bucle infinito; una recursión bien escrita termina gracias a su caso base."},
+    {"option": "Una variable que cambia de tipo dinámicamente", "why": "Eso describe el tipado dinámico, no la recursión."},
+    {"option": "Un método exclusivo de la programación orientada a objetos", "why": "La recursión existe en casi todos los paradigmas y lenguajes, y es especialmente común en la programación funcional."}
+  ],
+  "remember": "Recursión = muñecas rusas: cada una contiene una más pequeña hasta llegar al caso base."
+},
+{
+  "id": "PROGRAMMING_M_005",
+  "title": "Igualdad en JavaScript",
+  "basics": "En JavaScript cada valor tiene un tipo: número, texto (string), booleano, etc. El operador == compara dos valores, pero antes intenta convertirlos al mismo tipo si son distintos; a esto se le llama coerción de tipos. El operador === es la igualdad estricta: exige que el valor y el tipo sean iguales, sin convertir nada. Es como comparar un billete de 1.000 pesos con una moneda de 1.000: == diría que valen lo mismo, === diría que no son la misma cosa.",
+  "steps": [
+    "5 == '5' da true, porque JavaScript convierte el texto '5' en el número 5 antes de comparar.",
+    "5 === '5' da false, porque uno es número y el otro es string.",
+    "Por lo tanto, '===' compara también el tipo de dato, mientras que '==' realiza conversión de tipos."
+  ],
+  "distractors": [
+    {"option": "No hay ninguna diferencia", "why": "Sí la hay: 0 == '' da true, pero 0 === '' da false."},
+    {"option": "'==' solo funciona con números", "why": "== funciona con cualquier tipo de valor: textos, booleanos, objetos, etc."},
+    {"option": "'===' es más lento pero nunca se usa", "why": "=== no es más lento y, de hecho, es el operador recomendado en la práctica para evitar sorpresas."}
+  ],
+  "remember": "Tres iguales === = igual valor Y igual tipo; dos == = convierte y luego compara."
+},
+{
+  "id": "PROGRAMMING_M_006",
+  "title": "Ordenamiento burbuja",
+  "basics": "Ordenar es poner los elementos de una lista en orden, por ejemplo de menor a mayor. El ordenamiento burbuja recorre la lista comparando cada par de vecinos y los intercambia si están al revés; así, en cada pasada, el más grande 'sube' al final como una burbuja. La complejidad temporal, escrita con la notación O( ), indica cuánto crece el trabajo cuando crece la cantidad de elementos n. Como hay que hacer muchas pasadas y cada una recorre casi toda la lista, el trabajo crece muy rápido.",
+  "steps": [
+    "En el peor caso (lista ordenada al revés) se necesitan unas n pasadas.",
+    "Cada pasada compara hasta n − 1 pares de vecinos.",
+    "En total son cerca de n × n / 2 comparaciones, y al ignorar constantes queda O(n²)."
+  ],
+  "distractors": [
+    {"option": "O(n)", "why": "Es el mejor caso del burbuja optimizado cuando la lista ya está ordenada, no el peor caso."},
+    {"option": "O(n log n)", "why": "Es la complejidad de algoritmos más eficientes como merge sort, no del burbuja."},
+    {"option": "O(log n)", "why": "Es menos trabajo que mirar cada elemento una vez; ningún ordenamiento por comparación puede ser tan rápido."}
+  ],
+  "remember": "Pasadas dentro de pasadas (dos bucles anidados) = O(n²)."
+},
+{
+  "id": "PROGRAMMING_M_007",
+  "title": "Clausuras (closures)",
+  "basics": "En JavaScript, una función puede definirse dentro de otra función. Normalmente, cuando una función termina, sus variables locales desaparecen. Pero si la función interna usa esas variables y sigue existiendo, las 'recuerda' aunque la función externa ya haya terminado: a eso se le llama clausura (closure). Es como una mochila que la función interna lleva consigo con las variables del lugar donde nació, que se llama su entorno léxico.",
+  "steps": [
+    "Imagina function contador() { let n = 0; return function() { n++; return n; }; }.",
+    "Al hacer const c = contador(); la función contador ya terminó, pero c sigue teniendo acceso a n.",
+    "Cada llamada c() devuelve 1, luego 2, luego 3: la función interna recuerda n. Eso es una función que recuerda las variables de su entorno léxico."
+  ],
+  "distractors": [
+    {"option": "Un error que detiene la ejecución del programa", "why": "Eso sería una excepción no capturada; una clausura no es un error, es una característica del lenguaje."},
+    {"option": "Un tipo de bucle infinito", "why": "Una clausura no repite nada; se trata de que una función recuerda variables."},
+    {"option": "Una forma de declarar constantes globales", "why": "Las constantes se declaran con const; las clausuras justamente suelen usarse para mantener variables privadas, no globales."}
+  ],
+  "remember": "Closure = función con mochila: lleva consigo las variables del lugar donde nació."
+},
+{
+  "id": "PROGRAMMING_M_008",
+  "title": "Listas y tuplas",
+  "basics": "En Python, tanto las listas como las tuplas guardan varios valores en orden. La diferencia está en si se pueden modificar después de creadas. Algo mutable se puede cambiar (agregar, quitar o reemplazar elementos), y algo inmutable no. Las listas, escritas con corchetes [1, 2, 3], son mutables; las tuplas, escritas con paréntesis (1, 2, 3), son inmutables, como un texto grabado en piedra.",
+  "steps": [
+    "Con una lista l = [1, 2, 3], la instrucción l[0] = 9 funciona y la lista queda [9, 2, 3].",
+    "Con una tupla t = (1, 2, 3), la instrucción t[0] = 9 lanza un TypeError.",
+    "Por lo tanto, las tuplas son inmutables y las listas son mutables."
+  ],
+  "distractors": [
+    {"option": "Las tuplas solo pueden contener números", "why": "Las tuplas pueden contener cualquier tipo de dato, como ('Ana', 30, True)."},
+    {"option": "Las listas son inmutables y las tuplas son mutables", "why": "Está invertido: las listas se pueden modificar y las tuplas no."},
+    {"option": "No existe ninguna diferencia real", "why": "La mutabilidad es una diferencia real: por ejemplo, una tupla puede usarse como clave de diccionario y una lista no."}
+  ],
+  "remember": "Tupla = grabada en piedra (inmutable); lista = escrita con lápiz (mutable)."
+},
+{
+  "id": "PROGRAMMING_M_009",
+  "title": "Herencia en POO",
+  "basics": "La programación orientada a objetos (POO) organiza el código en 'clases', que son como moldes para crear objetos con datos (atributos) y acciones (métodos). La herencia permite crear una clase nueva a partir de otra existente, recibiendo automáticamente sus atributos y métodos. Es como los hijos que heredan rasgos de sus padres, pero además pueden tener características propias. Así se reutiliza código y se evita repetirlo.",
+  "steps": [
+    "Supón una clase Animal con el atributo nombre y el método comer().",
+    "Si creas class Perro(Animal), Perro hereda nombre y comer() sin volver a escribirlos.",
+    "Además, Perro puede agregar su propio método ladrar(): una clase adquiere atributos y métodos de otra."
+  ],
+  "distractors": [
+    {"option": "Un objeto solo puede existir dentro de una función", "why": "Los objetos pueden existir en cualquier parte del programa; esto no tiene relación con la herencia."},
+    {"option": "Dos clases no pueden compartir ningún método", "why": "Es justo lo contrario: con la herencia, la clase hija comparte los métodos de la clase padre."},
+    {"option": "Una variable puede cambiar de tipo libremente", "why": "Eso describe el tipado dinámico, no la herencia."}
+  ],
+  "remember": "Herencia = la clase hija recibe lo que tiene la clase padre y puede agregar más."
+},
+{
+  "id": "PROGRAMMING_M_010",
+  "title": "Cola (FIFO)",
+  "basics": "Una cola (queue) es una estructura de datos que funciona como la fila de un banco: quien llega primero es atendido primero. Los elementos nuevos entran por el final y salen por el frente. Esta regla se llama FIFO, por First In, First Out (primero en entrar, primero en salir). Se usa, por ejemplo, para atender peticiones a un servidor en orden de llegada.",
+  "steps": [
+    "La pregunta pide la estructura que sigue FIFO.",
+    "Si encolas A, luego B y luego C, al desencolar sale primero A, después B y al final C.",
+    "Ese comportamiento corresponde a la Cola (Queue)."
+  ],
+  "distractors": [
+    {"option": "Pila (Stack)", "why": "La pila sigue LIFO: el último en entrar es el primero en salir."},
+    {"option": "Árbol AVL", "why": "Un árbol AVL es un árbol de búsqueda balanceado para buscar rápido, no para atender en orden de llegada."},
+    {"option": "Tabla hash", "why": "Una tabla hash accede a los datos por clave y no conserva el orden de llegada."}
+  ],
+  "remember": "FIFO = fila del banco: primero en llegar, primero en salir."
+},
+{
+  "id": "PROGRAMMING_M_011",
+  "title": "Operador spread",
+  "basics": "Un arreglo en JavaScript es una lista de valores, como [1, 2, 3]. El operador de propagación o spread se escribe con tres puntos (...) delante del arreglo y 'desarma' la lista en sus elementos individuales. Es como vaciar una bolsa de manzanas sobre la mesa: ya no tienes una bolsa, sino manzanas sueltas. Sirve para copiar arreglos, unirlos o pasar sus elementos como argumentos separados a una función.",
+  "steps": [
+    "Si a = [1, 2, 3], escribir [...a, 4] produce [1, 2, 3, 4], porque ...a se reemplaza por 1, 2, 3.",
+    "Math.max(...a) equivale a Math.max(1, 2, 3) y devuelve 3.",
+    "Por lo tanto, spread expande los elementos del arreglo en elementos individuales."
+  ],
+  "distractors": [
+    {"option": "Elimina todos los elementos del arreglo", "why": "Spread no modifica el arreglo original; solo lee sus elementos."},
+    {"option": "Convierte el arreglo en una cadena de texto", "why": "Para convertir en texto se usan métodos como join() o toString()."},
+    {"option": "Ordena el arreglo de forma ascendente", "why": "Para ordenar se usa el método sort(); spread no cambia el orden."}
+  ],
+  "remember": "Los tres puntos ... vacían la bolsa: el arreglo se convierte en elementos sueltos."
+},
+{
+  "id": "PROGRAMMING_M_012",
+  "title": "Árbol binario de búsqueda",
+  "basics": "Un árbol binario de búsqueda (BST) organiza números como un árbol genealógico invertido: cada nodo tiene, como máximo, dos hijos; los valores menores van a la izquierda y los mayores a la derecha. Para buscar, comparas con el nodo actual y bajas hacia un solo lado, como en el juego de 'adivina el número' donde te dicen 'más alto' o 'más bajo'. Un árbol está balanceado cuando sus ramas tienen alturas parecidas. La altura es el número de niveles, y determina cuántas comparaciones haces como máximo.",
+  "steps": [
+    "En un árbol balanceado, cada nivel tiene el doble de nodos que el anterior: 1, 2, 4, 8...",
+    "Con n nodos, la altura es aproximadamente log₂(n); por ejemplo, 1.000 nodos caben en unos 10 niveles.",
+    "Como la búsqueda baja un nivel por comparación, hace como máximo unas log₂(n) comparaciones: O(log n)."
+  ],
+  "distractors": [
+    {"option": "O(n)", "why": "Es el peor caso de un BST desbalanceado, que degenera en una lista; la pregunta dice que está balanceado."},
+    {"option": "O(n²)", "why": "Sería revisar cada nodo n veces, mucho más trabajo del necesario para buscar un valor."},
+    {"option": "O(1)", "why": "Significaría encontrar el valor en pasos fijos sin importar el tamaño, lo que un árbol no permite."}
+  ],
+  "remember": "Árbol balanceado: altura ≈ log n, y buscar cuesta lo que mide la altura."
+},
+{
+  "id": "PROGRAMMING_M_013",
+  "title": "Programación funcional",
+  "basics": "Un paradigma de programación es un estilo o forma de pensar cómo organizar un programa. La programación funcional construye los programas combinando funciones puras: funciones que, con la misma entrada, siempre devuelven la misma salida y no cambian nada fuera de ellas. Es como una calculadora: 2 + 3 siempre da 5 y no modifica nada más. En este estilo se evita mutar variables y generar 'efectos secundarios', como cambiar datos globales.",
+  "steps": [
+    "La pregunta describe funciones puras, sin mutar variables ni producir efectos secundarios.",
+    "Por ejemplo, en vez de modificar una lista, se crea una nueva con map: [1, 2, 3].map(x => x * 2) da [2, 4, 6] sin tocar la original.",
+    "Ese estilo es la Programación funcional."
+  ],
+  "distractors": [
+    {"option": "Programación orientada a objetos", "why": "La POO organiza el código en objetos que suelen guardar y modificar su propio estado."},
+    {"option": "Programación estructurada", "why": "La programación estructurada organiza el código con secuencias, condiciones y bucles, pero permite modificar variables libremente."},
+    {"option": "Programación orientada a eventos", "why": "Este estilo reacciona a eventos, como clics o mensajes; no exige funciones puras."}
+  ],
+  "remember": "Funcional = funciones como calculadoras: misma entrada, misma salida, sin tocar nada más."
+},
+{
+  "id": "PROGRAMMING_M_014",
+  "title": "Argumentos por defecto mutables",
+  "basics": "En Python, una función puede tener parámetros con un valor por defecto, que se usa cuando no le pasas ese argumento. Lo importante es que ese valor por defecto se crea una sola vez, cuando se define la función, y no cada vez que se llama. Si el valor por defecto es algo mutable, como una lista, todas las llamadas comparten esa misma lista. Es como una libreta que queda en la mesa: cada persona que la usa escribe encima de lo que dejó la anterior.",
+  "steps": [
+    "Al definir f, Python crea una única lista vacía [] como valor por defecto de lista.",
+    "f(1) agrega 1 a esa lista y devuelve [1], que se imprime.",
+    "f(2) usa la misma lista, que ya contiene 1; le agrega 2 y devuelve [1, 2].",
+    "Se imprime primero [1] y luego [1, 2]."
+  ],
+  "distractors": [
+    {"option": "[1] y [2]", "why": "Supone que se crea una lista vacía nueva en cada llamada, pero el valor por defecto se crea una sola vez."},
+    {"option": "[1, 2] y [1, 2]", "why": "El primer print se ejecuta antes de la segunda llamada, cuando la lista solo contiene 1, y print muestra el contenido en ese momento."},
+    {"option": "Error de ejecución", "why": "El código es válido; usar una lista como valor por defecto está permitido, aunque se considera una mala práctica."}
+  ],
+  "remember": "Valor por defecto mutable = libreta compartida; usa lista=None y crea la lista dentro de la función."
+},
+{
+  "id": "PROGRAMMING_M_015",
+  "title": "Hashing",
+  "basics": "Una función hash toma un dato de cualquier tamaño (un nombre, un texto, un número) y lo transforma en un valor de tamaño fijo, llamado hash. Ese valor se usa como 'dirección' para guardar y encontrar el dato rápidamente, como el número de casillero que te dan en un guardarropía: no buscas tu abrigo entre todos, vas directo a tu número. Las tablas hash y los diccionarios funcionan gracias a esta idea. Si dos datos producen el mismo hash, ocurre una colisión, que la estructura debe resolver.",
+  "steps": [
+    "Supón que hash('Ana') da 7: el dato de Ana se guarda en la posición 7 de la tabla.",
+    "Para buscar a Ana después, se vuelve a calcular hash('Ana') = 7 y se va directo a esa posición.",
+    "Así, hashing es convertir una entrada en un valor de tamaño fijo para permitir un acceso rápido."
+  ],
+  "distractors": [
+    {"option": "Ordenar una lista de forma descendente", "why": "Eso es ordenamiento; el hashing de hecho no guarda los datos en ningún orden particular."},
+    {"option": "Eliminar duplicados de un arreglo", "why": "El hashing puede ayudar a detectar duplicados, pero no es su definición."},
+    {"option": "Dividir un programa en varios hilos", "why": "Eso es concurrencia o multihilo, un tema distinto."}
+  ],
+  "remember": "Hash = número de casillero: transforma el dato en una dirección para encontrarlo al tiro."
+},
+{
+  "id": "PROGRAMMING_M_016",
+  "title": "Listas enlazadas",
+  "basics": "Un arreglo estático guarda sus elementos uno junto al otro en la memoria, como asientos numerados en una fila de cine. Una lista enlazada, en cambio, guarda cada elemento en un 'nodo' que contiene el dato y un enlace (puntero) al siguiente nodo, como una búsqueda del tesoro donde cada pista dice dónde está la siguiente. Como los nodos no necesitan estar contiguos, agregar o quitar uno solo requiere cambiar enlaces. La desventaja es que para llegar al elemento número 50 hay que recorrer los 49 anteriores.",
+  "steps": [
+    "En un arreglo, para insertar al inicio hay que correr todos los elementos una posición: eso cuesta O(n).",
+    "En una lista enlazada, para insertar después de un nodo conocido basta con redirigir dos enlaces: O(1).",
+    "Por eso su ventaja es permitir inserciones y eliminaciones eficientes sin desplazar otros elementos."
+  ],
+  "distractors": [
+    {"option": "Permite acceso directo a cualquier elemento en O(1)", "why": "Esa es la ventaja del arreglo; en una lista enlazada acceder al elemento i requiere recorrer la lista, O(n)."},
+    {"option": "Ocupa siempre menos memoria que un arreglo", "why": "Suele ocupar más, porque cada nodo guarda además el puntero al siguiente."},
+    {"option": "Sus elementos están garantizados a estar ordenados", "why": "Los elementos quedan en el orden en que se insertan; nada los ordena automáticamente."}
+  ],
+  "remember": "Lista enlazada = cadena de pistas: insertar es fácil, llegar lejos es lento."
+},
+{
+  "id": "PROGRAMMING_M_017",
+  "title": "Ordenamiento estable",
+  "basics": "Un algoritmo de ordenamiento pone una lista en orden según un criterio, llamado clave, por ejemplo la edad. A veces dos elementos tienen la misma clave: dos personas de 30 años. Un algoritmo es estable si esos elementos empatados quedan en el mismo orden relativo que tenían antes de ordenar. Es como una fila donde se ordena por estatura y, entre dos personas igual de altas, la que estaba primero sigue primero.",
+  "steps": [
+    "Supón la lista [(Ana, 30), (Luis, 25), (Eva, 30)] y la ordenamos por edad.",
+    "Un algoritmo estable da [(Luis, 25), (Ana, 30), (Eva, 30)]: Ana sigue antes que Eva, como al inicio.",
+    "Por lo tanto, estable significa que mantiene el orden relativo original de los elementos con claves iguales."
+  ],
+  "distractors": [
+    {"option": "Que nunca falla ni lanza errores", "why": "En ordenamiento, 'estable' es un término técnico sobre el orden de los empates, no sobre la ausencia de errores."},
+    {"option": "Que siempre tiene complejidad O(n log n)", "why": "La estabilidad no depende de la velocidad: el burbuja es estable y es O(n²)."},
+    {"option": "Que no requiere memoria adicional", "why": "Eso se llama ordenamiento 'in-place'; merge sort, por ejemplo, es estable y usa memoria extra."}
+  ],
+  "remember": "Estable = los empatados conservan su orden de llegada."
+},
+{
+  "id": "PROGRAMMING_H_001",
+  "title": "Peor caso de Quicksort",
+  "basics": "Quicksort es un algoritmo de ordenamiento que elige un elemento llamado pivote y separa la lista en dos grupos: los menores y los mayores que él; luego repite lo mismo en cada grupo. Funciona como repartir a un curso en 'más bajos' y 'más altos' que una persona, y luego hacer lo mismo dentro de cada grupo. Si el pivote divide la lista en mitades parecidas, es muy rápido: O(n log n). Pero si el pivote siempre queda en un extremo, un grupo queda vacío y el otro casi igual de grande.",
+  "steps": [
+    "Si el arreglo ya está ordenado y siempre se elige el primer elemento como pivote, cada partición deja 0 elementos de un lado y n − 1 del otro.",
+    "Entonces se procesan n, luego n − 1, luego n − 2... elementos, hasta 1.",
+    "La suma n + (n − 1) + ... + 1 = n(n + 1)/2, que crece como O(n²)."
+  ],
+  "distractors": [
+    {"option": "O(n log n)", "why": "Es el caso promedio y el mejor caso de Quicksort, no el peor."},
+    {"option": "O(n)", "why": "Ningún ordenamiento por comparaciones puede garantizar orden en tiempo lineal; además, Quicksort hace más trabajo."},
+    {"option": "O(log n)", "why": "Es menos de lo necesario incluso para mirar cada elemento una vez, así que es imposible para ordenar."}
+  ],
+  "remember": "Quicksort con pivotes malos (lista ya ordenada) se vuelve O(n²)."
+},
+{
+  "id": "PROGRAMMING_H_002",
+  "title": "Problemas NP-completos",
+  "basics": "En computación, los problemas se clasifican según qué tan difícil es resolverlos. P son los problemas que se pueden resolver en tiempo polinomial, es decir, 'razonablemente rápido'. NP son los problemas cuya solución, si alguien te la da, se puede verificar rápido, como comprobar un sudoku ya resuelto. Un problema es NP-completo si está en NP y cualquier otro problema de NP puede transformarse en él de forma eficiente: es de los más difíciles de NP, y hasta hoy no se conoce ningún algoritmo polinomial para ellos.",
+  "steps": [
+    "Un ejemplo clásico es SAT: decidir si una fórmula lógica puede volverse verdadera.",
+    "Verificar una asignación propuesta es rápido, por eso está en NP, y todo problema de NP se puede reducir a SAT.",
+    "Así, NP-completo significa pertenecer a NP y ser al menos tan difícil como cualquier otro problema de NP, sin algoritmo polinomial conocido."
+  ],
+  "distractors": [
+    {"option": "Que puede resolverse en tiempo constante", "why": "Es justo lo contrario: son de los problemas más difíciles y no se conocen algoritmos ni siquiera polinomiales para ellos."},
+    {"option": "Que no tiene solución conocida bajo ninguna circunstancia", "why": "Sí se pueden resolver, por ejemplo probando todas las opciones; el problema es que hacerlo tarda un tiempo enorme."},
+    {"option": "Que solo puede resolverse con computación cuántica", "why": "Se resuelven con computadoras normales, y no se sabe que las cuánticas los resuelvan eficientemente."}
+  ],
+  "remember": "NP-completo = fácil de verificar, (aparentemente) difícil de resolver, y el más difícil de su clase."
+},
+{
+  "id": "PROGRAMMING_H_003",
+  "title": "Memoización",
+  "basics": "Muchos problemas se resuelven dividiéndolos en subproblemas más pequeños, y a veces el mismo subproblema aparece una y otra vez. La memoización consiste en guardar el resultado de cada subproblema la primera vez que se calcula, por ejemplo en un diccionario, y reutilizarlo cuando se vuelve a necesitar. Es como anotar en un cuaderno el resultado de una suma larga para no tener que hacerla de nuevo. Es una de las técnicas centrales de la programación dinámica.",
+  "steps": [
+    "Fibonacci recursivo calcula fib(5) = fib(4) + fib(3), y fib(4) vuelve a calcular fib(3).",
+    "Sin memoria, los mismos valores se recalculan muchísimas veces y el tiempo crece exponencialmente.",
+    "Guardando cada fib(k) ya calculado, cada valor se computa una sola vez: eso es Memoización."
+  ],
+  "distractors": [
+    {"option": "Recursión de cola", "why": "Es una recursión donde la llamada recursiva es la última operación; ahorra pila, pero no guarda resultados."},
+    {"option": "Backtracking", "why": "El backtracking prueba opciones y retrocede cuando una no sirve; no se basa en almacenar resultados."},
+    {"option": "Poda alfa-beta", "why": "Es una técnica para recortar ramas en la búsqueda de juegos como el ajedrez, no para reutilizar subproblemas."}
+  ],
+  "remember": "Memoización = memorizar: lo calculado una vez se anota y no se vuelve a calcular."
+},
+{
+  "id": "PROGRAMMING_H_004",
+  "title": "Heap binario",
+  "basics": "Una cola de prioridad es una estructura donde siempre se atiende primero al elemento más importante, como la urgencia de un hospital: pasa primero el paciente más grave, no el que llegó primero. Un heap binario es un árbol donde cada padre es mayor (o menor) que sus hijos, y que se guarda en un arreglo. No está totalmente ordenado, pero el más importante siempre está en la raíz. Como el árbol está balanceado, su altura es aproximadamente log n.",
+  "steps": [
+    "Para insertar en un heap, el elemento se pone al final y 'sube' intercambiándose con su padre: como máximo recorre la altura, O(log n).",
+    "En una lista ordenada, hay que encontrar la posición y desplazar los elementos siguientes, lo que puede costar O(n).",
+    "Por eso la ventaja es que la inserción en el heap es O(log n), mientras que mantener una lista ordenada requiere O(n)."
+  ],
+  "distractors": [
+    {"option": "El heap usa menos memoria en todos los casos", "why": "Ambos pueden guardarse en un arreglo de tamaño similar; la ventaja del heap es de tiempo, no de memoria."},
+    {"option": "El heap garantiza que todos los elementos estén completamente ordenados en todo momento", "why": "El heap solo garantiza que cada padre supera a sus hijos; el resto no está completamente ordenado."},
+    {"option": "La lista ordenada siempre es más rápida para insertar", "why": "Es al revés: insertar en una lista ordenada cuesta O(n), más que el O(log n) del heap."}
+  ],
+  "remember": "Heap = el más importante siempre arriba, e insertar solo cuesta subir la altura del árbol."
+},
+{
+  "id": "PROGRAMMING_H_005",
+  "title": "Notaciones Theta y O",
+  "basics": "Para comparar algoritmos se describe cómo crece su tiempo de ejecución cuando crece el tamaño de la entrada n. La notación O (Big O) da una cota superior: dice 'no crece más rápido que esto', como decir 'el viaje dura como máximo 2 horas'. La notación Θ (Theta) da una cota ajustada: crece exactamente a ese ritmo, acotado por arriba y por abajo, como decir 'el viaje dura alrededor de 2 horas'. Por eso Θ es más precisa que O.",
+  "steps": [
+    "Recorrer una lista de n elementos toma tiempo proporcional a n, así que es Θ(n).",
+    "Ese mismo algoritmo también es técnicamente O(n²), porque n no crece más rápido que n², aunque esa cota sea poco ajustada.",
+    "En cambio, no es Θ(n²): Theta exige acotar por arriba y por abajo, mientras que Big O solo da una cota superior."
+  ],
+  "distractors": [
+    {"option": "Theta solo se usa para algoritmos recursivos", "why": "Θ se usa para describir el crecimiento de cualquier función o algoritmo, sea recursivo o no."},
+    {"option": "No existe ninguna diferencia, son sinónimos", "why": "No lo son: un algoritmo Θ(n) es también O(n²), pero no Θ(n²)."},
+    {"option": "Big O siempre es más precisa que Theta", "why": "Es al revés: Θ es más precisa porque fija el crecimiento por ambos lados."}
+  ],
+  "remember": "O = techo; Θ = techo y piso a la vez."
+},
+{
+  "id": "PROGRAMMING_H_006",
+  "title": "Algoritmo de Dijkstra",
+  "basics": "Un grafo es un conjunto de puntos (nodos) unidos por líneas (aristas), como ciudades conectadas por carreteras. Si cada arista tiene un peso, por ejemplo los kilómetros de cada carretera, se puede preguntar cuál es el camino más corto entre dos ciudades. El algoritmo de Dijkstra calcula la distancia mínima desde una ciudad de origen hasta todas las demás. Avanza siempre por el nodo pendiente más cercano y va actualizando las distancias, como una mancha de agua que se expande desde el origen.",
+  "steps": [
+    "Se parte del nodo origen con distancia 0 y los demás con distancia infinita.",
+    "En cada paso se toma el nodo no visitado con menor distancia y se revisa si pasar por él acorta el camino a sus vecinos.",
+    "Esto funciona solo si los pesos no son negativos; al terminar se tiene el camino más corto desde el origen a todos los demás nodos."
+  ],
+  "distractors": [
+    {"option": "Encontrar el árbol de expansión mínima de un grafo", "why": "Eso lo resuelven los algoritmos de Kruskal o Prim."},
+    {"option": "Ordenar los nodos de un grafo topológicamente", "why": "El orden topológico se obtiene con un recorrido en profundidad (DFS) o con el algoritmo de Kahn."},
+    {"option": "Detectar ciclos negativos en un grafo", "why": "Eso lo hace Bellman-Ford; Dijkstra justamente no funciona con pesos negativos."}
+  ],
+  "remember": "Dijkstra = GPS desde un origen, siempre que no haya distancias negativas."
+},
+{
+  "id": "PROGRAMMING_H_007",
+  "title": "Condición de carrera",
+  "basics": "Un hilo es como un trabajador dentro de un programa; con varios hilos, el programa puede hacer varias cosas a la vez. El problema aparece cuando dos hilos leen y modifican el mismo dato al mismo tiempo sin coordinarse. Como el orden en que se ejecutan es impredecible, el resultado puede cambiar de una ejecución a otra: eso es una condición de carrera. Es como dos personas que retiran dinero de la misma cuenta a la vez y ambas ven el mismo saldo inicial.",
+  "steps": [
+    "Dos hilos quieren sumar 1 a un contador que vale 5.",
+    "Ambos leen 5 al mismo tiempo, cada uno calcula 6 y cada uno guarda 6.",
+    "El resultado es 6 en vez de 7: el error depende del orden impredecible en que los hilos accedieron al dato compartido."
+  ],
+  "distractors": [
+    {"option": "Un algoritmo diseñado para ejecutarse lo más rápido posible", "why": "El nombre 'carrera' engaña: no se trata de velocidad, sino de un error de coordinación."},
+    {"option": "Un tipo de bucle que se ejecuta en paralelo intencionalmente", "why": "Eso describe paralelismo deliberado; una condición de carrera es un error no deseado."},
+    {"option": "Un mecanismo de sincronización entre procesos", "why": "Los mecanismos de sincronización, como los mutex, sirven precisamente para evitar las condiciones de carrera."}
+  ],
+  "remember": "Race condition = dos hilos 'compiten' por el mismo dato y gana el que llega último."
+},
+{
+  "id": "PROGRAMMING_H_008",
+  "title": "Factor de carga hash",
+  "basics": "Una tabla hash guarda datos en casilleros elegidos por una función hash. A veces dos datos quieren el mismo casillero: eso es una colisión. En el direccionamiento abierto, si el casillero está ocupado, se busca otro libre dentro de la misma tabla, como buscar estacionamiento recorriendo la calle. El factor de carga es la fracción de casilleros ocupados: 0,5 significa la mitad llena y 1 significa completamente llena.",
+  "steps": [
+    "Con factor de carga bajo, casi siempre el primer casillero está libre y las operaciones son rápidas.",
+    "Al acercarse a 1, casi todos los casilleros están ocupados: hay que probar muchos antes de encontrar uno libre, y los ocupados tienden a formar bloques contiguos (clustering).",
+    "Por eso el rendimiento se degrada significativamente debido al aumento de colisiones y agrupamiento."
+  ],
+  "distractors": [
+    {"option": "El rendimiento mejora porque se usa toda la memoria disponible", "why": "Usar toda la memoria no ayuda: una tabla casi llena obliga a muchas más búsquedas por cada operación."},
+    {"option": "El rendimiento permanece constante sin importar el factor de carga", "why": "El costo esperado crece mucho cuando la tabla se llena; con direccionamiento abierto es aproximadamente proporcional a 1/(1 − factor de carga)."},
+    {"option": "La tabla se reorganiza automáticamente sin costo adicional", "why": "Muchas implementaciones agrandan la tabla (rehashing), pero eso cuesta tiempo, porque hay que reinsertar todos los elementos."}
+  ],
+  "remember": "Tabla hash casi llena = estacionamiento lleno: das muchas vueltas antes de encontrar lugar."
+},
+{
+  "id": "PROGRAMMING_H_009",
+  "title": "Clase P",
+  "basics": "La teoría de la computación clasifica los problemas según el tiempo necesario para resolverlos. Una máquina de Turing determinista es un modelo matemático de una computadora común, que sigue un único camino de pasos. Tiempo polinomial significa que el número de pasos crece como n, n², n³ o cualquier potencia del tamaño de la entrada, lo que se considera 'eficiente'. La clase de problemas resolubles así se llama P.",
+  "steps": [
+    "Ordenar una lista o encontrar el camino más corto en un grafo se pueden hacer en tiempo polinomial con algoritmos normales.",
+    "Esos problemas pertenecen a la clase definida por 'tiempo polinomial en una máquina determinista'.",
+    "Esa clase se llama P, de 'polinomial'."
+  ],
+  "distractors": [
+    {"option": "NP", "why": "NP son los problemas cuya solución puede verificarse en tiempo polinomial, o resolverse en tiempo polinomial con una máquina no determinista."},
+    {"option": "NP-difícil", "why": "NP-difícil agrupa problemas al menos tan difíciles como los de NP; no se conoce un algoritmo polinomial para ellos."},
+    {"option": "EXP", "why": "EXP agrupa los problemas resolubles en tiempo exponencial, una clase mucho más amplia que P."}
+  ],
+  "remember": "P = Polinomial: resoluble en tiempo razonable por una computadora normal."
+},
+{
+  "id": "PROGRAMMING_H_010",
+  "title": "Análisis léxico",
+  "basics": "Un compilador es un programa que traduce el código que escribe una persona a instrucciones que la máquina pueda ejecutar. Trabaja por fases, y la primera es el análisis léxico. En ella, el compilador lee el texto carácter por carácter y lo agrupa en 'tokens', las unidades mínimas con significado: palabras clave, nombres de variables, números y operadores. Es como separar una oración en palabras antes de analizar su gramática.",
+  "steps": [
+    "Tomemos el código: int x = 5 + y;",
+    "El analizador léxico produce los tokens: int (palabra clave), x (identificador), = (operador), 5 (número), + (operador), y (identificador) y ; (separador).",
+    "Es decir, convierte el código fuente en una secuencia de tokens."
+  ],
+  "distractors": [
+    {"option": "Genera el código máquina final", "why": "La generación de código es una de las últimas fases del compilador, no la primera."},
+    {"option": "Optimiza el uso de memoria del programa", "why": "Las optimizaciones ocurren en fases posteriores, sobre representaciones intermedias del programa."},
+    {"option": "Verifica la lógica semántica del programa", "why": "Eso es el análisis semántico, que viene después del léxico y del sintáctico."}
+  ],
+  "remember": "Léxico = léxico de palabras: separa el código en tokens, como una oración en palabras."
+},
+{
+  "id": "PROGRAMMING_H_011",
+  "title": "Teorema CAP",
+  "basics": "Un sistema distribuido es un programa que funciona repartido en varias computadoras conectadas por red, como los servidores de una red social. El teorema CAP habla de tres propiedades deseables: Consistencia (todos ven los mismos datos al mismo tiempo), Disponibilidad (siempre se recibe una respuesta) y tolerancia a Particiones (el sistema sigue funcionando aunque se corte la comunicación entre algunas máquinas). El teorema dice que no se pueden garantizar las tres a la vez. Como en una red real las particiones ocurren, en la práctica hay que elegir entre consistencia y disponibilidad cuando sucede un corte.",
+  "steps": [
+    "Supón dos servidores con copias de los mismos datos y se corta la conexión entre ellos.",
+    "Si ambos siguen aceptando cambios (disponibilidad), sus datos pueden diferir (se pierde consistencia); si uno deja de responder para no diferir, se pierde disponibilidad.",
+    "Así, un sistema distribuido no puede garantizar simultáneamente consistencia, disponibilidad y tolerancia a particiones."
+  ],
+  "distractors": [
+    {"option": "Que todo sistema distribuido debe usar bases de datos relacionales", "why": "El teorema no dice nada sobre el tipo de base de datos; de hecho, se discute mucho en bases NoSQL."},
+    {"option": "Que la disponibilidad siempre es más importante que la consistencia", "why": "El teorema no establece prioridades; cada sistema decide qué sacrificar según sus necesidades, como un banco que prefiere la consistencia."},
+    {"option": "Que la tolerancia a particiones es opcional en sistemas modernos", "why": "En una red real las fallas de comunicación son inevitables, así que tolerar particiones es prácticamente obligatorio."}
+  ],
+  "remember": "CAP: de Consistencia, Disponibilidad y Particiones, no puedes tenerlas todas garantizadas."
+},
+{
+  "id": "PROGRAMMING_H_012",
+  "title": "Estado: POO vs funcional",
+  "basics": "El 'estado' de un programa son los datos que recuerda en un momento dado, como el saldo de una cuenta. La programación orientada a objetos (POO) agrupa ese estado dentro de objetos y lo modifica mediante sus métodos: el objeto cuenta guarda su saldo y depositar() lo cambia. La programación funcional, en cambio, prefiere no modificar datos: usa funciones puras que reciben valores y devuelven valores nuevos, sin efectos secundarios. Es como la diferencia entre borrar y reescribir en una pizarra (POO) y escribir siempre en una hoja nueva (funcional).",
+  "steps": [
+    "En POO: cuenta.depositar(100) cambia el atributo saldo dentro del objeto cuenta.",
+    "En estilo funcional: depositar(saldo, 100) devuelve un saldo nuevo y deja el original intacto.",
+    "Por eso la POO encapsula y muta el estado en objetos, mientras que la funcional favorece funciones puras sin efectos secundarios."
+  ],
+  "distractors": [
+    {"option": "La POO no permite el uso de variables", "why": "La POO usa variables todo el tiempo, por ejemplo los atributos de los objetos."},
+    {"option": "La programación funcional siempre es más lenta en todos los casos", "why": "El rendimiento depende de la implementación y del problema; no hay un paradigma siempre más lento."},
+    {"option": "Ambas manejan el estado exactamente de la misma manera", "why": "La diferencia central entre ellas es justamente cómo tratan el estado: mutarlo o evitar mutarlo."}
+  ],
+  "remember": "POO cambia el objeto; funcional crea un valor nuevo."
+},
+{
+  "id": "PROGRAMMING_H_013",
+  "title": "Union-Find en Kruskal",
+  "basics": "Un árbol de expansión mínima conecta todos los nodos de un grafo usando las aristas de menor peso total y sin formar ciclos, como conectar varias casas con cables usando la menor cantidad de cable posible. El algoritmo de Kruskal ordena las aristas de menor a mayor peso y las va agregando, saltándose las que cerrarían un ciclo. Para saber rápido si dos nodos ya están conectados, usa la estructura de conjuntos disjuntos o Union-Find. Esta estructura agrupa los nodos en 'equipos' y permite preguntar a qué equipo pertenece cada uno (find) y fusionar dos equipos (union).",
+  "steps": [
+    "Al inicio, cada nodo es su propio conjunto.",
+    "Para la arista A–B, se pregunta find(A) y find(B): si dan el mismo conjunto, agregarla formaría un ciclo y se descarta.",
+    "Si son distintos, se agrega la arista y se hace union(A, B); por eso Kruskal usa Conjuntos disjuntos (Union-Find)."
+  ],
+  "distractors": [
+    {"option": "Tabla hash", "why": "Una tabla hash busca por clave, pero no lleva la cuenta de qué nodos están conectados entre sí."},
+    {"option": "Cola de prioridad", "why": "Puede usarse para ir sacando las aristas de menor peso (y es clave en el algoritmo de Prim), pero no sirve para detectar ciclos."},
+    {"option": "Pila (Stack)", "why": "Una pila puede usarse en recorridos en profundidad, pero no da una forma eficiente de detectar ciclos en Kruskal."}
+  ],
+  "remember": "Kruskal pregunta '¿ya están en el mismo equipo?', y Union-Find responde."
+},
+{
+  "id": "PROGRAMMING_H_014",
+  "title": "Programación dinámica",
+  "basics": "La programación dinámica es una técnica para resolver problemas grandes dividiéndolos en subproblemas más pequeños que se repiten, o 'se superponen'. En vez de resolver el mismo subproblema muchas veces, se resuelve una vez, se guarda su solución y se reutiliza. Luego se combinan esas soluciones óptimas para obtener la del problema completo. Es como subir una escalera anotando de cuántas formas se llega a cada peldaño, usando lo anotado en los peldaños anteriores.",
+  "steps": [
+    "Para saber de cuántas formas subir 5 peldaños dando pasos de 1 o 2, se usa: formas(5) = formas(4) + formas(3).",
+    "formas(4) y formas(3) también necesitan formas(3), formas(2)...: los subproblemas se superponen.",
+    "Guardando cada resultado en una tabla y combinándolos, se resuelve rápido: descomponer en subproblemas superpuestos y combinar sus soluciones almacenadas."
+  ],
+  "distractors": [
+    {"option": "Un método que siempre usa recursión sin almacenar resultados", "why": "Almacenar resultados es la esencia de la programación dinámica; además, puede hacerse sin recursión, con tablas."},
+    {"option": "Un paradigma exclusivo para problemas de grafos", "why": "Se usa en muchos problemas: mochila, subsecuencias, cambio de monedas, alineamiento de ADN, etc."},
+    {"option": "Una forma de paralelizar cualquier algoritmo automáticamente", "why": "No tiene relación con la ejecución en paralelo; el término 'dinámica' es histórico y no significa paralelo."}
+  ],
+  "remember": "Programación dinámica = dividir, anotar y reutilizar."
+},
+{
+  "id": "PROGRAMMING_H_015",
+  "title": "Construcción de un heap",
+  "basics": "Un heap binario es un árbol donde cada padre es mayor (o menor) que sus hijos, guardado en un arreglo. Se puede construir insertando los elementos uno por uno, pero existe un método mejor llamado heapify, que acomoda el arreglo completo de abajo hacia arriba. La idea clave es que la mayoría de los nodos están cerca de las hojas: la mitad de ellos son hojas y no necesitan moverse. Solo unos pocos nodos, los de arriba, pueden tener que bajar muchos niveles.",
+  "steps": [
+    "Heapify recorre los nodos desde el último padre hasta la raíz, haciendo 'bajar' cada uno a su lugar.",
+    "Unos n/4 nodos bajan como máximo 1 nivel, unos n/8 bajan como máximo 2, unos n/16 bajan 3, y así sucesivamente.",
+    "La suma n/4·1 + n/8·2 + n/16·3 + ... es menor que n, así que la construcción total es O(n)."
+  ],
+  "distractors": [
+    {"option": "O(n log n)", "why": "Es el costo de insertar los n elementos uno por uno, o una cota poco ajustada de heapify, no el costo real del método óptimo."},
+    {"option": "O(n²)", "why": "Sería mucho más trabajo del necesario; ningún paso de heapify compara cada elemento con todos los demás."},
+    {"option": "O(log n)", "why": "Ni siquiera alcanza para mirar cada uno de los n elementos una vez, lo cual es indispensable para construir el heap."}
+  ],
+  "remember": "Heapify de abajo hacia arriba: la mayoría de los nodos casi no se mueven, por eso es O(n)."
+},
+{
+  "id": "PROGRAMMING_H_016",
+  "title": "Tipado estático y dinámico",
+  "basics": "Cada valor en un programa tiene un tipo: número, texto, booleano, etc. Verificar los tipos significa comprobar que no se mezclan de forma inválida, como intentar multiplicar un texto por una lista. En el tipado estático (Java, C, Rust) esta revisión ocurre antes de ejecutar el programa, cuando se compila. En el tipado dinámico (Python, JavaScript) se revisa mientras el programa se ejecuta, en el momento en que se usa cada valor. Es como revisar la maleta en casa antes de viajar o hacerlo recién en el aeropuerto.",
+  "steps": [
+    "En Java, int x = 'hola'; produce un error de compilación: el programa ni siquiera llega a ejecutarse.",
+    "En Python, x = 'hola' y luego x + 5 solo falla con un TypeError cuando el programa llega a esa línea.",
+    "Por lo tanto, el estático verifica los tipos en tiempo de compilación y el dinámico en tiempo de ejecución."
+  ],
+  "distractors": [
+    {"option": "El tipado estático no permite declarar tipos explícitamente", "why": "Es al revés: los lenguajes estáticos suelen pedir o permitir declarar tipos explícitos, como int x."},
+    {"option": "El tipado dinámico es exclusivo de lenguajes compilados", "why": "El tipado dinámico es típico de lenguajes interpretados como Python o JavaScript."},
+    {"option": "No existe ninguna diferencia práctica entre ambos", "why": "La diferencia es práctica: con tipado estático, muchos errores se detectan antes de ejecutar el programa."}
+  ],
+  "remember": "Estático = revisa la maleta en casa (al compilar); dinámico = en el aeropuerto (al ejecutar)."
+}
+]

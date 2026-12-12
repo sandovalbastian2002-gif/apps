@@ -76,6 +76,12 @@ está disponible y es la que usan apps de bloqueo conocidas en Google Play:
    desafío completado, el servicio lanza inmediatamente `BlockOverlayActivity` como una tarea
    nueva, que cubre toda la pantalla con el desafío de FocusGate.
 3. Completar las preguntas (5 por defecto, configurable) otorga el pase y relanza Instagram.
+   Si fallas una, ves la respuesta correcta y esa posición pasa a otra pregunta distinta (de la
+   misma categoría y dificultad), para que no baste con marcar la respuesta que te acaban de
+   mostrar. El botón **Aprender** abre una lección completa de la pregunta (desde cero, paso a
+   paso y por qué las otras opciones son incorrectas), guardada sin conexión en
+   `app/src/main/assets/lessons/`. Abrirla antes de responder cuenta como no saberla: la
+   pregunta se cambia por otra.
    Mientras navegas dentro de Instagram (historias, mensajes, teclado, menús de compartir,
    diálogos del sistema) el pase se mantiene: esas ventanas flotantes no cuentan como salir.
 4. El pase se consume —y la próxima apertura vuelve a pedir el desafío— cuando sales de

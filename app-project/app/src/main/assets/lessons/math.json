@@ -1,0 +1,806 @@
+[
+  {
+    "id": "MATH_E_001",
+    "title": "Suma con reserva",
+    "basics": "Sumar es juntar dos cantidades para saber cuánto hay en total. Cuando sumamos números de dos cifras, se suman primero las unidades y luego las decenas. Si las unidades suman 10 o más, se “lleva” una decena a la columna de las decenas; a eso se le llama sumar con reserva. Por ejemplo, si tienes 8 manzanas y te regalan 15, juntas todas para contar cuántas tienes.",
+    "steps": [
+      "Sumamos las unidades: 8 + 5 = 13. Escribimos 3 y llevamos 1 decena.",
+      "Sumamos las decenas: 1 (de 15) + 1 (llevada) = 2.",
+      "El resultado es 23."
+    ],
+    "distractors": [
+      {"option": "21", "why": "Queda 2 por debajo del total; se pierde parte de las unidades al sumar."},
+      {"option": "22", "why": "Queda 1 por debajo; es un error típico al contar con los dedos o al llevar la reserva."},
+      {"option": "24", "why": "Se pasa por 1: 8 + 15 da 23, no 24."}
+    ],
+    "remember": "Suma primero las unidades y, si pasan de 9, lleva 1 a las decenas."
+  },
+  {
+    "id": "MATH_E_002",
+    "title": "Tablas de multiplicar",
+    "basics": "Multiplicar es una forma rápida de sumar varias veces el mismo número. Por ejemplo, 3 × 4 significa sumar 3 cuatro veces: 3 + 3 + 3 + 3 = 12. Las tablas de multiplicar son una lista de estos resultados que conviene memorizar. Si tienes 9 cajas con 7 galletas cada una, multiplicas para saber cuántas galletas hay.",
+    "steps": [
+      "9 × 7 significa sumar 9 siete veces (o 7 nueve veces).",
+      "Truco: 10 × 7 = 70, y como es una vez menos, restamos 7: 70 − 7 = 63.",
+      "El resultado es 63."
+    ],
+    "distractors": [
+      {"option": "56", "why": "56 es 8 × 7, se usó un 8 en lugar del 9."},
+      {"option": "72", "why": "72 es 9 × 8, se usó un 8 en lugar del 7."},
+      {"option": "54", "why": "54 es 9 × 6, se usó un 6 en lugar del 7."}
+    ],
+    "remember": "Para multiplicar por 9: multiplica por 10 y resta el número una vez (70 − 7 = 63)."
+  },
+  {
+    "id": "MATH_E_003",
+    "title": "División exacta",
+    "basics": "Dividir es repartir una cantidad en partes iguales. Por ejemplo, si repartes 12 caramelos entre 3 amigos, cada uno recibe 4, porque 12 ÷ 3 = 4. La división es la operación inversa de la multiplicación: si 3 × 4 = 12, entonces 12 ÷ 3 = 4. Para dividir, puedes preguntarte: ¿qué número multiplicado por el divisor da el total?",
+    "steps": [
+      "Buscamos qué número multiplicado por 12 da 144.",
+      "Probamos: 12 × 12 = 144.",
+      "Por lo tanto, 144 ÷ 12 = 12."
+    ],
+    "distractors": [
+      {"option": "10", "why": "12 × 10 = 120, que es menos que 144."},
+      {"option": "11", "why": "12 × 11 = 132, todavía faltan 12 para llegar a 144."},
+      {"option": "13", "why": "12 × 13 = 156, que se pasa de 144."}
+    ],
+    "remember": "Comprueba una división multiplicando: 12 × 12 = 144."
+  },
+  {
+    "id": "MATH_E_004",
+    "title": "Porcentajes",
+    "basics": "Un porcentaje es una forma de expresar una parte de un total como si el total fuera 100. El símbolo % significa “de cada 100”: el 10% es 10 de cada 100. Para calcular un porcentaje de un número, se pasa el porcentaje a decimal (dividiendo por 100) y se multiplica. Por ejemplo, si una tienda ofrece 10% de descuento en algo de $100, te descuenta $10.",
+    "steps": [
+      "Pasamos 10% a decimal: 10 ÷ 100 = 0,10.",
+      "Multiplicamos por la cantidad: 0,10 × 50 = 5.",
+      "Atajo: el 10% de un número es dividirlo por 10, y 50 ÷ 10 = 5."
+    ],
+    "distractors": [
+      {"option": "10", "why": "Es confundir el 10% con el número 10; en realidad 10 es el 20% de 50."},
+      {"option": "15", "why": "15 es el 30% de 50, no el 10%."},
+      {"option": "50", "why": "50 es el total completo, o sea el 100%."}
+    ],
+    "remember": "El 10% de cualquier número es ese número dividido por 10."
+  },
+  {
+    "id": "MATH_E_005",
+    "title": "Ecuaciones de primer grado",
+    "basics": "Una ecuación es una igualdad con un valor desconocido, que se representa con una letra como x. Resolverla es encontrar el número que hace que la igualdad sea verdadera. Para despejar x, se hace la operación contraria en ambos lados: si se está sumando, se resta. Es como una balanza: lo que quitas de un lado debes quitarlo del otro para que siga equilibrada.",
+    "steps": [
+      "La ecuación es x + 7 = 12; el 7 está sumando a x.",
+      "Restamos 7 en ambos lados: x = 12 − 7.",
+      "x = 5. Comprobación: 5 + 7 = 12."
+    ],
+    "distractors": [
+      {"option": "3", "why": "3 + 7 = 10, no 12."},
+      {"option": "4", "why": "4 + 7 = 11, no 12."},
+      {"option": "6", "why": "6 + 7 = 13, que se pasa de 12."}
+    ],
+    "remember": "Lo que suma pasa restando al otro lado: x = 12 − 7."
+  },
+  {
+    "id": "MATH_E_006",
+    "title": "Área del rectángulo",
+    "basics": "El área es la cantidad de superficie que ocupa una figura, y se mide en unidades cuadradas como cm². Un rectángulo es una figura de cuatro lados con ángulos rectos, donde los lados opuestos son iguales. Su área se calcula multiplicando la base por la altura. Es como contar cuántos cuadraditos de 1 cm × 1 cm caben dentro de la figura.",
+    "steps": [
+      "La fórmula es: área = base × altura.",
+      "Reemplazamos: 4 cm × 5 cm.",
+      "Área = 20 cm²."
+    ],
+    "distractors": [
+      {"option": "9 cm²", "why": "Es sumar la base y la altura (4 + 5) en lugar de multiplicarlas."},
+      {"option": "18 cm²", "why": "Es el perímetro, 2 × (4 + 5) = 18, que mide el borde y no la superficie."},
+      {"option": "25 cm²", "why": "Es 5 × 5, el área de un cuadrado de lado 5, no de este rectángulo."}
+    ],
+    "remember": "Área del rectángulo = base × altura, en unidades cuadradas."
+  },
+  {
+    "id": "MATH_E_007",
+    "title": "Polígonos",
+    "basics": "Un polígono es una figura plana cerrada formada por segmentos rectos llamados lados. Los polígonos se nombran según su número de lados, usando prefijos griegos: tri (3), penta (5), hexa (6), hepta (7), octo (8). Por ejemplo, un triángulo tiene 3 lados y un pentágono tiene 5. Las celdas de un panal de abejas tienen forma de hexágono.",
+    "steps": [
+      "El prefijo “hexa” significa seis.",
+      "Por lo tanto, un hexágono es un polígono de 6 lados.",
+      "La respuesta es 6."
+    ],
+    "distractors": [
+      {"option": "5", "why": "5 lados corresponde al pentágono."},
+      {"option": "7", "why": "7 lados corresponde al heptágono."},
+      {"option": "8", "why": "8 lados corresponde al octágono, como una señal de “PARE”."}
+    ],
+    "remember": "Hexa = 6, como las celdas de un panal de abejas."
+  },
+  {
+    "id": "MATH_E_008",
+    "title": "Porcentajes",
+    "basics": "Un porcentaje indica cuántas partes de cada 100 tomamos de un total. Para calcularlo, se pasa a decimal dividiendo por 100 y se multiplica por la cantidad. Algunos porcentajes tienen atajos: el 50% es la mitad, y el 25% es la cuarta parte. Por ejemplo, el 25% de una pizza de 8 trozos son 2 trozos.",
+    "steps": [
+      "Pasamos 25% a decimal: 25 ÷ 100 = 0,25.",
+      "Multiplicamos: 0,25 × 200 = 50.",
+      "Atajo: 25% es un cuarto, y 200 ÷ 4 = 50."
+    ],
+    "distractors": [
+      {"option": "25", "why": "Es confundir el 25% con el número 25; en realidad 25 es el 12,5% de 200."},
+      {"option": "75", "why": "75 es el 37,5% de 200; quizás se confundió con 75% o se sumaron porcentajes."},
+      {"option": "100", "why": "100 es la mitad de 200, es decir, el 50%."}
+    ],
+    "remember": "25% es la cuarta parte: divide por 4."
+  },
+  {
+    "id": "MATH_E_009",
+    "title": "Secuencias aritméticas",
+    "basics": "Una secuencia es una lista de números que siguen una regla. En una secuencia aritmética, cada número se obtiene sumando siempre la misma cantidad al anterior, llamada diferencia. Para descubrir la regla, resta dos números seguidos. Por ejemplo, 5, 10, 15, 20 aumenta de 5 en 5.",
+    "steps": [
+      "Restamos números seguidos: 4 − 2 = 2, 6 − 4 = 2, 8 − 6 = 2.",
+      "La regla es sumar 2 cada vez.",
+      "El siguiente número es 8 + 2 = 10."
+    ],
+    "distractors": [
+      {"option": "9", "why": "Suma solo 1, pero la secuencia aumenta de 2 en 2."},
+      {"option": "11", "why": "Suma 3, rompiendo la regla de sumar 2."},
+      {"option": "12", "why": "Suma 4, lo que se salta el número 10."}
+    ],
+    "remember": "Resta dos términos seguidos para encontrar cuánto aumenta la secuencia."
+  },
+  {
+    "id": "MATH_E_010",
+    "title": "Perímetro del cuadrado",
+    "basics": "El perímetro es la longitud total del borde de una figura, es decir, la suma de todos sus lados. Un cuadrado tiene 4 lados iguales, así que su perímetro es 4 veces la medida de un lado. El perímetro se mide en unidades de longitud, como cm, no en cm². Por ejemplo, si quieres poner una cinta alrededor de un marco cuadrado, necesitas saber su perímetro.",
+    "steps": [
+      "Un cuadrado tiene 4 lados iguales de 6 cm.",
+      "Perímetro = 4 × lado = 4 × 6.",
+      "Perímetro = 24 cm."
+    ],
+    "distractors": [
+      {"option": "12 cm", "why": "Suma solo 2 lados (6 + 6), faltan los otros dos."},
+      {"option": "18 cm", "why": "Suma solo 3 lados (6 + 6 + 6)."},
+      {"option": "36 cm", "why": "Es 6 × 6, que corresponde al área (36 cm²), no al perímetro."}
+    ],
+    "remember": "Perímetro = suma de los lados; en el cuadrado, 4 × lado."
+  },
+  {
+    "id": "MATH_E_011",
+    "title": "La mitad",
+    "basics": "La mitad de una cantidad es cada una de las dos partes iguales en que se divide. Para obtenerla, se divide por 2. Por ejemplo, si partes una barra de chocolate de 10 cuadritos en dos partes iguales, cada mitad tiene 5. Un truco es partir el número en partes fáciles y sacar la mitad de cada una.",
+    "steps": [
+      "Mitad significa dividir por 2: 90 ÷ 2.",
+      "Separamos 90 en 80 + 10; la mitad de 80 es 40 y la de 10 es 5.",
+      "40 + 5 = 45."
+    ],
+    "distractors": [
+      {"option": "40", "why": "Es la mitad de 80, no de 90; 40 + 40 = 80."},
+      {"option": "35", "why": "35 + 35 = 70, no 90."},
+      {"option": "50", "why": "Es la mitad de 100; 50 + 50 = 100."}
+    ],
+    "remember": "Comprueba la mitad sumándola dos veces: 45 + 45 = 90."
+  },
+  {
+    "id": "MATH_E_012",
+    "title": "Multiplicación en problemas",
+    "basics": "Cuando compras varias unidades de un mismo producto con el mismo precio, el total se calcula multiplicando el precio por la cantidad. Esto es más rápido que sumar el precio una y otra vez. Por ejemplo, 3 helados de $4 cuestan 3 × 4 = $12. La clave en los problemas es identificar qué se repite y cuántas veces.",
+    "steps": [
+      "Cada lápiz cuesta $2 y se compran 5 lápices.",
+      "Total = cantidad × precio = 5 × 2.",
+      "Total = $10."
+    ],
+    "distractors": [
+      {"option": "$7", "why": "Suma 5 + 2 en lugar de multiplicar."},
+      {"option": "$8", "why": "Sería el precio de solo 4 lápices."},
+      {"option": "$12", "why": "Sería el precio de 6 lápices."}
+    ],
+    "remember": "Mismo precio repetido = multiplica precio × cantidad."
+  },
+  {
+    "id": "MATH_E_013",
+    "title": "Números primos",
+    "basics": "Un número primo es un número natural mayor que 1 que solo se puede dividir exactamente por 1 y por sí mismo. Por ejemplo, 7 es primo porque solo 1 y 7 lo dividen sin resto. En cambio, 6 no es primo, porque también se divide por 2 y por 3; a esos números se les llama compuestos. Para saber si un número es primo, prueba dividirlo por 2, 3, 5, 7, etc.",
+    "steps": [
+      "Revisamos cada opción buscando divisores distintos de 1 y del mismo número.",
+      "9 = 3 × 3, 15 = 3 × 5 y 21 = 3 × 7: todos tienen otros divisores.",
+      "17 no se divide exactamente por 2, 3 ni ningún otro número salvo 1 y 17, así que es primo."
+    ],
+    "distractors": [
+      {"option": "9", "why": "9 se divide por 3 (9 = 3 × 3), así que es compuesto."},
+      {"option": "15", "why": "15 se divide por 3 y por 5, así que es compuesto."},
+      {"option": "21", "why": "21 se divide por 3 y por 7, así que es compuesto."}
+    ],
+    "remember": "Primo = solo se divide por 1 y por sí mismo."
+  },
+  {
+    "id": "MATH_E_014",
+    "title": "Resta con canje",
+    "basics": "Restar es quitar una cantidad a otra para saber cuánto queda. Cuando la cifra de arriba es menor que la de abajo, se pide prestada una decena a la columna de la izquierda; a esto se le llama canje o reserva. Un truco para restar desde 100 es pensar cuánto falta para completar 100. Por ejemplo, si tienes $100 y gastas $37, te quedan $63.",
+    "steps": [
+      "Pensamos cuánto le falta a 37 para llegar a 100.",
+      "De 37 a 40 faltan 3, y de 40 a 100 faltan 60.",
+      "3 + 60 = 63, así que 100 − 37 = 63."
+    ],
+    "distractors": [
+      {"option": "67", "why": "Es 100 − 33; se equivoca en las unidades al hacer el canje."},
+      {"option": "73", "why": "Es 100 − 27; se equivoca en las decenas al pedir prestado."},
+      {"option": "53", "why": "Es 100 − 47; resta una decena de más."}
+    ],
+    "remember": "Comprueba sumando: 63 + 37 = 100."
+  },
+  {
+    "id": "MATH_E_015",
+    "title": "Tipos de ángulos",
+    "basics": "Un ángulo es la abertura entre dos líneas que se unen en un punto, y se mide en grados (°). Una vuelta completa mide 360°. Un ángulo recto mide 90°, es un cuarto de vuelta, como la esquina de una hoja de papel o de una puerta. Un ángulo de 180° es una línea recta (ángulo llano).",
+    "steps": [
+      "Un ángulo recto es la esquina perfecta de un cuadrado.",
+      "Equivale a un cuarto de vuelta: 360° ÷ 4.",
+      "Mide exactamente 90°."
+    ],
+    "distractors": [
+      {"option": "45°", "why": "Es la mitad de un ángulo recto, un ángulo agudo."},
+      {"option": "180°", "why": "Es un ángulo llano, forma una línea recta (dos ángulos rectos)."},
+      {"option": "360°", "why": "Es una vuelta completa, cuatro ángulos rectos."}
+    ],
+    "remember": "Recto = 90°, la esquina de una hoja."
+  },
+  {
+    "id": "MATH_E_016",
+    "title": "Ecuaciones con multiplicación",
+    "basics": "En álgebra, escribir 3x significa “3 multiplicado por x”. Para despejar x cuando está multiplicada por un número, se divide ambos lados de la ecuación por ese número. Es la operación contraria a multiplicar. Por ejemplo, si 4 cuadernos iguales cuestan $20, cada uno cuesta 20 ÷ 4 = $5.",
+    "steps": [
+      "La ecuación 3x = 21 significa que 3 veces x es 21.",
+      "Dividimos ambos lados por 3: x = 21 ÷ 3.",
+      "x = 7. Comprobación: 3 × 7 = 21."
+    ],
+    "distractors": [
+      {"option": "5", "why": "3 × 5 = 15, no 21."},
+      {"option": "6", "why": "3 × 6 = 18, no 21."},
+      {"option": "8", "why": "3 × 8 = 24, que se pasa de 21."}
+    ],
+    "remember": "Si x está multiplicada, pasa dividiendo: x = 21 ÷ 3."
+  },
+  {
+    "id": "MATH_E_017",
+    "title": "Potencias",
+    "basics": "Una potencia es una multiplicación repetida del mismo número. Se escribe con una base y un exponente pequeño arriba: en 2³, la base es 2 y el exponente 3. El exponente indica cuántas veces se multiplica la base por sí misma, no por cuánto se multiplica. Por ejemplo, 5² = 5 × 5 = 25.",
+    "steps": [
+      "2³ significa multiplicar el 2 tres veces: 2 × 2 × 2.",
+      "2 × 2 = 4, y 4 × 2 = 8.",
+      "Por lo tanto, 2³ = 8."
+    ],
+    "distractors": [
+      {"option": "6", "why": "Es 2 × 3; se multiplicó la base por el exponente en vez de repetirla."},
+      {"option": "9", "why": "Es 3² = 3 × 3; se invirtieron la base y el exponente."},
+      {"option": "4", "why": "Es 2² = 2 × 2; se multiplicó el 2 solo dos veces."}
+    ],
+    "remember": "El exponente dice cuántas veces se repite la base: 2³ = 2 × 2 × 2."
+  },
+  {
+    "id": "MATH_M_001",
+    "title": "Descuentos porcentuales",
+    "basics": "Un descuento es una rebaja en el precio, y suele darse como porcentaje del precio original. Para obtener el precio final, se calcula cuánto dinero es el descuento y se resta al precio original. Otra forma es multiplicar el precio por lo que queda: con 20% de descuento pagas el 80%. Por ejemplo, un polerón de $50 con 10% de descuento queda en $45.",
+    "steps": [
+      "Calculamos el descuento: 20% de 80 = 0,20 × 80 = 16.",
+      "Restamos al precio original: 80 − 16 = 64.",
+      "Comprobación: pagas el 80%, y 0,80 × 80 = 64. El precio final es $64."
+    ],
+    "distractors": [
+      {"option": "$60", "why": "Resta $20 en vez del 20%, confundiendo el porcentaje con dinero (sería un 25% de descuento)."},
+      {"option": "$68", "why": "Corresponde a un descuento de $12, que es solo el 15%."},
+      {"option": "$72", "why": "Corresponde a un descuento de $8, que es solo el 10%."}
+    ],
+    "remember": "Con X% de descuento pagas el (100 − X)%: 80 × 0,80 = 64."
+  },
+  {
+    "id": "MATH_M_002",
+    "title": "Ecuaciones de dos pasos",
+    "basics": "Algunas ecuaciones necesitan dos pasos para despejar x. Primero se elimina lo que se suma o resta, y luego lo que multiplica o divide, siempre haciendo la operación contraria en ambos lados. Es como desenvolver un regalo: se quita primero la última capa que se puso. Al final conviene comprobar reemplazando el valor en la ecuación original.",
+    "steps": [
+      "Restamos 5 en ambos lados: 2x = 17 − 5 = 12.",
+      "Dividimos ambos lados por 2: x = 12 ÷ 2 = 6.",
+      "Comprobación: 2 × 6 + 5 = 12 + 5 = 17."
+    ],
+    "distractors": [
+      {"option": "4", "why": "2 × 4 + 5 = 13, no 17."},
+      {"option": "5", "why": "2 × 5 + 5 = 15, no 17."},
+      {"option": "7", "why": "2 × 7 + 5 = 19, se pasa de 17."}
+    ],
+    "remember": "Primero quita lo que suma o resta, después lo que multiplica."
+  },
+  {
+    "id": "MATH_M_003",
+    "title": "Área del círculo",
+    "basics": "Un círculo es la superficie encerrada por una circunferencia, y su radio (r) es la distancia del centro al borde. El número π (pi) vale aproximadamente 3,14 y relaciona el tamaño del borde con el radio. El área del círculo se calcula con la fórmula A = π × r², es decir, pi por el radio al cuadrado. Por ejemplo, sirve para saber cuánta masa tiene la superficie de una pizza.",
+    "steps": [
+      "La fórmula es A = π × r².",
+      "Elevamos el radio al cuadrado: 5² = 25.",
+      "Multiplicamos por π: 3,14 × 25 = 78,5 cm²."
+    ],
+    "distractors": [
+      {"option": "15.7 cm²", "why": "Es π × r = 3,14 × 5; falta elevar el radio al cuadrado."},
+      {"option": "31.4 cm²", "why": "Es 2 × π × r, el perímetro de la circunferencia (en cm), no el área."},
+      {"option": "157 cm²", "why": "Es el doble del área (3,14 × 50); se usó 2r² o se duplicó por error."}
+    ],
+    "remember": "Área del círculo = π × r²: primero el radio al cuadrado."
+  },
+  {
+    "id": "MATH_M_004",
+    "title": "Teorema de Pitágoras",
+    "basics": "Un triángulo rectángulo es el que tiene un ángulo de 90°. Sus dos lados que forman el ángulo recto se llaman catetos, y el lado más largo, opuesto al ángulo recto, es la hipotenusa. El teorema de Pitágoras dice que la hipotenusa al cuadrado es igual a la suma de los catetos al cuadrado: c² = a² + b². Sirve, por ejemplo, para saber el largo de una escalera apoyada en una pared.",
+    "steps": [
+      "Elevamos los catetos al cuadrado: 3² = 9 y 4² = 16.",
+      "Los sumamos: 9 + 16 = 25.",
+      "Sacamos la raíz cuadrada: √25 = 5 cm."
+    ],
+    "distractors": [
+      {"option": "6 cm", "why": "6² = 36, que no es igual a 9 + 16 = 25."},
+      {"option": "7 cm", "why": "Es la suma de los catetos (3 + 4), pero la hipotenusa no se obtiene sumándolos."},
+      {"option": "12 cm", "why": "Es 3 × 4, o el perímetro 3 + 4 + 5; ninguno es la hipotenusa."}
+    ],
+    "remember": "Pitágoras: c² = a² + b²; el trío 3, 4, 5 es el más famoso."
+  },
+  {
+    "id": "MATH_M_005",
+    "title": "Porcentaje de aumento",
+    "basics": "El porcentaje de aumento indica cuánto creció una cantidad en relación con su valor original. Se calcula dividiendo el aumento por el valor inicial y multiplicando por 100. Es importante dividir por el valor de antes, no por el nuevo. Por ejemplo, si tu mesada sube de $100 a $120, el aumento es 20 ÷ 100 = 20%.",
+    "steps": [
+      "Calculamos el aumento: 50 − 40 = 10.",
+      "Lo dividimos por el precio original: 10 ÷ 40 = 0,25.",
+      "Lo pasamos a porcentaje: 0,25 × 100 = 25%."
+    ],
+    "distractors": [
+      {"option": "10%", "why": "Confunde el aumento en dinero ($10) con el porcentaje."},
+      {"option": "20%", "why": "Divide por el precio nuevo (10 ÷ 50) en lugar del original."},
+      {"option": "50%", "why": "Un aumento del 50% llevaría el precio de $40 a $60, no a $50."}
+    ],
+    "remember": "Aumento % = (nuevo − original) ÷ original × 100."
+  },
+  {
+    "id": "MATH_M_006",
+    "title": "Razones y proporciones",
+    "basics": "Una razón compara dos cantidades, y se escribe como 3:5 (“3 es a 5”). Significa que por cada 3 partes de una cantidad hay 5 partes de la otra. Si conocemos el valor real de una de ellas, podemos averiguar cuánto vale cada parte y así obtener la otra. Por ejemplo, si en una receta la razón harina:azúcar es 2:1 y usas 4 tazas de harina, necesitas 2 de azúcar.",
+    "steps": [
+      "La razón 3:5 indica que el menor tiene 3 partes y el mayor 5 partes.",
+      "Si 3 partes son 12, cada parte vale 12 ÷ 3 = 4.",
+      "El mayor tiene 5 partes: 5 × 4 = 20. Comprobación: 12:20 se simplifica a 3:5."
+    ],
+    "distractors": [
+      {"option": "15", "why": "Suma 3 al 12, pero las razones se mantienen multiplicando, no sumando; 12:15 es 4:5."},
+      {"option": "18", "why": "12:18 se simplifica a 2:3, no a 3:5."},
+      {"option": "24", "why": "Duplica el 12; 12:24 es 1:2, no 3:5."}
+    ],
+    "remember": "En una razón, calcula primero el valor de una parte y luego multiplica."
+  },
+  {
+    "id": "MATH_M_007",
+    "title": "Promedio",
+    "basics": "El promedio (o media aritmética) es un valor que representa a un grupo de números. Se calcula sumando todos los números y dividiendo el resultado por la cantidad de números. Por ejemplo, si tus notas son 5, 6 y 7, el promedio es (5 + 6 + 7) ÷ 3 = 6. Es como repartir el total en partes iguales.",
+    "steps": [
+      "Sumamos todos los números: 8 + 12 + 16 + 20 = 56.",
+      "Contamos cuántos números hay: 4.",
+      "Dividimos: 56 ÷ 4 = 14."
+    ],
+    "distractors": [
+      {"option": "12", "why": "12 × 4 = 48, menos que la suma real de 56."},
+      {"option": "16", "why": "16 × 4 = 64, más que la suma real de 56."},
+      {"option": "18", "why": "Es el promedio de solo 16 y 20; hay que incluir los cuatro números."}
+    ],
+    "remember": "Promedio = suma de todos ÷ cuántos son."
+  },
+  {
+    "id": "MATH_M_008",
+    "title": "Cuadrados perfectos",
+    "basics": "Un cuadrado perfecto es el resultado de multiplicar un número entero por sí mismo. Por ejemplo, 3 × 3 = 9, así que 9 es un cuadrado perfecto y se escribe 3². Se llaman así porque son la cantidad de baldosas necesarias para formar un cuadrado: 9 baldosas forman un cuadrado de 3 × 3. Los primeros son 1, 4, 9, 16, 25, 36, 49...",
+    "steps": [
+      "Observamos: 1 = 1², 4 = 2², 9 = 3², 16 = 4², 25 = 5².",
+      "El siguiente término es 6².",
+      "6² = 6 × 6 = 36."
+    ],
+    "distractors": [
+      {"option": "30", "why": "Suma 5 al último número, pero las diferencias crecen (3, 5, 7, 9, la siguiente es 11)."},
+      {"option": "32", "why": "Suma 7, repitiendo una diferencia anterior en vez de usar 11."},
+      {"option": "49", "why": "Es 7², se salta el 6²."}
+    ],
+    "remember": "1, 4, 9, 16, 25, 36: son 1², 2², 3², 4², 5², 6²."
+  },
+  {
+    "id": "MATH_M_009",
+    "title": "Perímetro con ecuaciones",
+    "basics": "El perímetro de un rectángulo es la suma de sus cuatro lados: 2 × (base + altura). Cuando una medida depende de otra, se puede usar una letra para la desconocida y escribir la otra en función de ella. Por ejemplo, si la base es el doble de la altura h, la base es 2h. Así se arma una ecuación que se puede resolver.",
+    "steps": [
+      "Llamamos h a la altura; la base es 2h.",
+      "Perímetro = 2 × (h + 2h) = 2 × 3h = 6h.",
+      "Igualamos: 6h = 36, entonces h = 36 ÷ 6 = 6 cm.",
+      "Comprobación: base 12 cm, y 2 × (6 + 12) = 36."
+    ],
+    "distractors": [
+      {"option": "4 cm", "why": "Con h = 4 la base sería 8 y el perímetro 2 × 12 = 24 cm, no 36."},
+      {"option": "5 cm", "why": "Con h = 5 la base sería 10 y el perímetro 2 × 15 = 30 cm, no 36."},
+      {"option": "8 cm", "why": "Con h = 8 la base sería 16 y el perímetro 2 × 24 = 48 cm, no 36."}
+    ],
+    "remember": "Pon una letra a lo desconocido, arma la ecuación y comprueba al final."
+  },
+  {
+    "id": "MATH_M_010",
+    "title": "Fracciones a porcentaje",
+    "basics": "Una fracción representa partes de un entero: 3/4 significa 3 partes de un total dividido en 4 partes iguales. Para convertir una fracción en porcentaje, se divide el numerador por el denominador y se multiplica por 100. Otra forma es buscar una fracción equivalente con denominador 100. Por ejemplo, 1/2 = 50/100 = 50%.",
+    "steps": [
+      "Dividimos el numerador por el denominador: 3 ÷ 4 = 0,75.",
+      "Multiplicamos por 100: 0,75 × 100 = 75.",
+      "Entonces 3/4 = 75%."
+    ],
+    "distractors": [
+      {"option": "34%", "why": "Junta las cifras 3 y 4, pero una fracción no se convierte así."},
+      {"option": "40%", "why": "40% equivale a 2/5, no a 3/4."},
+      {"option": "80%", "why": "80% equivale a 4/5, no a 3/4."}
+    ],
+    "remember": "Fracción a %: divide arriba entre abajo y multiplica por 100."
+  },
+  {
+    "id": "MATH_M_011",
+    "title": "Ofertas y promociones",
+    "basics": "Las ofertas del tipo “lleva 3 y paga 2” significan que uno de los productos sale gratis. Para calcular cuánto pagas, cuenta solo los productos que se cobran y multiplica por su precio. Leer con atención la promoción evita errores al calcular. Por ejemplo, en una oferta “2 × 1” de helados de $3, por dos helados pagas $3.",
+    "steps": [
+      "Llevas 3 camisas, pero la tercera es gratis.",
+      "Pagas solo 2 camisas: 2 × $15.",
+      "Total = $30."
+    ],
+    "distractors": [
+      {"option": "$35", "why": "No corresponde a un número entero de camisas de $15; no sale de la oferta."},
+      {"option": "$40", "why": "Tampoco es múltiplo de $15, así que no corresponde a ninguna cantidad de camisas."},
+      {"option": "$45", "why": "Es el precio de las 3 camisas, olvidando que la tercera es gratis."}
+    ],
+    "remember": "“3 por 2” = pagas 2: multiplica solo lo que se cobra."
+  },
+  {
+    "id": "MATH_M_012",
+    "title": "Ecuaciones con fracciones",
+    "basics": "Cuando x está dividida por un número, como en x/4, para despejarla se multiplica por ese número en ambos lados. Si además hay un número restando, primero se suma ese número en ambos lados. Se deshacen las operaciones en orden inverso a como se aplicaron. Al final, conviene reemplazar el resultado para comprobar.",
+    "steps": [
+      "Sumamos 3 en ambos lados: x/4 = 5 + 3 = 8.",
+      "Multiplicamos ambos lados por 4: x = 8 × 4 = 32.",
+      "Comprobación: 32 ÷ 4 − 3 = 8 − 3 = 5."
+    ],
+    "distractors": [
+      {"option": "28", "why": "28 ÷ 4 − 3 = 7 − 3 = 4, no 5."},
+      {"option": "30", "why": "30 ÷ 4 − 3 = 7,5 − 3 = 4,5, no 5."},
+      {"option": "36", "why": "36 ÷ 4 − 3 = 9 − 3 = 6, no 5."}
+    ],
+    "remember": "Deshaz en orden inverso: primero el −3, luego el ÷4."
+  },
+  {
+    "id": "MATH_M_013",
+    "title": "Volumen del cubo",
+    "basics": "El volumen es el espacio que ocupa un cuerpo en tres dimensiones, y se mide en unidades cúbicas como cm³. Un cubo es un cuerpo con 6 caras cuadradas iguales, como un dado. Su volumen se calcula multiplicando el lado tres veces: lado × lado × lado, o lado³. Es como contar cuántos cubitos de 1 cm caben dentro.",
+    "steps": [
+      "La fórmula es V = lado³.",
+      "Reemplazamos: 3 × 3 × 3.",
+      "3 × 3 = 9 y 9 × 3 = 27, así que V = 27 cm³."
+    ],
+    "distractors": [
+      {"option": "9 cm³", "why": "Es 3 × 3, el área de una sola cara; falta multiplicar por la tercera dimensión."},
+      {"option": "18 cm³", "why": "Es 3 × 3 × 2; se multiplicó por 2 en lugar de por 3."},
+      {"option": "36 cm³", "why": "Es 4 caras de 9 cm²; mezcla áreas de caras con volumen."}
+    ],
+    "remember": "Volumen del cubo = lado × lado × lado."
+  },
+  {
+    "id": "MATH_M_014",
+    "title": "Porcentaje complementario",
+    "basics": "Un total completo siempre es el 100%. Si una parte del grupo representa cierto porcentaje, el resto representa lo que falta para llegar a 100%; a eso se le llama porcentaje complementario. Por ejemplo, si el 30% de una torta ya se comió, queda el 70%. Leer bien qué se pregunta evita responder con la parte equivocada.",
+    "steps": [
+      "Si el 40% son hombres, las mujeres son 100% − 40% = 60%.",
+      "Calculamos el 60% de 30: 0,60 × 30 = 18.",
+      "Comprobación: los hombres son 0,40 × 30 = 12, y 12 + 18 = 30."
+    ],
+    "distractors": [
+      {"option": "12", "why": "Es la cantidad de hombres (40%), pero se pregunta por las mujeres."},
+      {"option": "15", "why": "Es la mitad del curso (50%), no el 60%."},
+      {"option": "20", "why": "20 de 30 es aproximadamente el 66,7%, no el 60%."}
+    ],
+    "remember": "Lo que falta para el 100% es el resto del grupo."
+  },
+  {
+    "id": "MATH_M_015",
+    "title": "Secuencias geométricas",
+    "basics": "En una secuencia geométrica, cada número se obtiene multiplicando el anterior por un mismo valor, llamado razón. Para descubrirla, se divide un término por el anterior. Estas secuencias crecen muy rápido. Por ejemplo, si una bacteria se divide en dos cada hora: 1, 2, 4, 8, 16...",
+    "steps": [
+      "Dividimos términos seguidos: 6 ÷ 3 = 2, 12 ÷ 6 = 2, 24 ÷ 12 = 2.",
+      "La regla es multiplicar por 2.",
+      "El siguiente término es 24 × 2 = 48."
+    ],
+    "distractors": [
+      {"option": "30", "why": "Suma 6 al 24, tratando la secuencia como si sumara una cantidad fija."},
+      {"option": "36", "why": "Suma 12 (la diferencia anterior), pero la regla es multiplicar, no sumar."},
+      {"option": "42", "why": "Suma 18, lo que no sigue la regla de duplicar."}
+    ],
+    "remember": "Si las diferencias crecen, prueba dividir: aquí cada término se duplica."
+  },
+  {
+    "id": "MATH_M_016",
+    "title": "Velocidad, distancia y tiempo",
+    "basics": "La velocidad indica cuánta distancia se recorre en una unidad de tiempo; 90 km/h significa 90 kilómetros en cada hora. La fórmula es distancia = velocidad × tiempo. Es importante que el tiempo esté en la misma unidad que la velocidad: si la velocidad está en km/h, el tiempo debe estar en horas. Por ejemplo, a 60 km/h, en media hora recorres 30 km.",
+    "steps": [
+      "Pasamos los minutos a horas: 40 min = 40/60 h = 2/3 de hora.",
+      "Aplicamos distancia = velocidad × tiempo: 90 × 2/3.",
+      "90 ÷ 3 = 30, y 30 × 2 = 60 km."
+    ],
+    "distractors": [
+      {"option": "45 km", "why": "Es lo que se recorre en media hora (30 minutos), no en 40."},
+      {"option": "50 km", "why": "A 90 km/h, 50 km se recorren en unos 33 minutos, no en 40."},
+      {"option": "75 km", "why": "Es lo que se recorre en 50 minutos (90 × 5/6)."}
+    ],
+    "remember": "Convierte los minutos a horas antes de multiplicar: 40 min = 2/3 h."
+  },
+  {
+    "id": "MATH_M_017",
+    "title": "Ángulos del triángulo",
+    "basics": "En todo triángulo, la suma de sus tres ángulos interiores es siempre 180°. Un triángulo equilátero tiene sus tres lados iguales, y por eso también sus tres ángulos son iguales. Si conocemos la suma total y que los ángulos son iguales, basta dividir. Por ejemplo, las señales de tránsito triangulares de “ceda el paso” son triángulos equiláteros.",
+    "steps": [
+      "La suma de los ángulos de cualquier triángulo es 180°.",
+      "En el equilátero los tres ángulos son iguales.",
+      "Cada ángulo mide 180° ÷ 3 = 60°."
+    ],
+    "distractors": [
+      {"option": "45°", "why": "Tres ángulos de 45° suman 135°, no 180°."},
+      {"option": "90°", "why": "Es un ángulo recto; tres de ellos sumarían 270°."},
+      {"option": "120°", "why": "Es el ángulo exterior del equilátero (180° − 60°), no el interior."}
+    ],
+    "remember": "Triángulo: 180° en total; equilátero: 60° cada ángulo."
+  },
+  {
+    "id": "MATH_H_001",
+    "title": "Sistemas de ecuaciones",
+    "basics": "Un sistema de ecuaciones es un conjunto de dos o más ecuaciones con las mismas incógnitas, que deben cumplirse al mismo tiempo. Un método para resolverlo es el de reducción: se suman o restan las ecuaciones para que una incógnita desaparezca. Por ejemplo, si la suma de dos números es 10 y su diferencia es 4, podemos encontrar ambos. Al final, se comprueba en ambas ecuaciones.",
+    "steps": [
+      "Sumamos las ecuaciones: (x + y) + (x − y) = 10 + 4, y la y se cancela.",
+      "Queda 2x = 14, entonces x = 14 ÷ 2 = 7.",
+      "Reemplazamos: 7 + y = 10, así que y = 3.",
+      "Comprobación: 7 − 3 = 4. Entonces x = 7."
+    ],
+    "distractors": [
+      {"option": "5", "why": "Con x = 5, y = 5, pero entonces x − y = 0, no 4."},
+      {"option": "6", "why": "Con x = 6, y = 4, pero entonces x − y = 2, no 4."},
+      {"option": "8", "why": "Con x = 8, y = 2, pero entonces x − y = 6, no 4."}
+    ],
+    "remember": "Suma las ecuaciones para cancelar una letra y despeja la otra."
+  },
+  {
+    "id": "MATH_H_002",
+    "title": "Ecuaciones cuadráticas",
+    "basics": "Una ecuación cuadrática tiene la incógnita elevada al cuadrado, como x² − 5x + 6 = 0, y puede tener hasta dos soluciones. Una forma de resolverla es factorizar: escribirla como un producto de dos paréntesis. Para x² + bx + c, se buscan dos números que multiplicados den c y sumados den b. Si un producto es cero, al menos uno de los factores debe ser cero.",
+    "steps": [
+      "Buscamos dos números que multiplicados den 6 y sumados den −5: son −2 y −3.",
+      "Factorizamos: (x − 2)(x − 3) = 0.",
+      "Cada factor puede ser cero: x − 2 = 0 → x = 2, o x − 3 = 0 → x = 3.",
+      "Comprobación: 2² − 5·2 + 6 = 0 y 3² − 5·3 + 6 = 0."
+    ],
+    "distractors": [
+      {"option": "x=1, x=6", "why": "Multiplican 6, pero suman 7; además 1² − 5·1 + 6 = 2, no 0."},
+      {"option": "x=-2, x=-3", "why": "Tiene los signos invertidos: con x = −2 se obtiene 4 + 10 + 6 = 20, no 0."},
+      {"option": "x=1, x=5", "why": "Con x = 1 se obtiene 2 y con x = 5 se obtiene 6; ninguno da 0."}
+    ],
+    "remember": "Para factorizar x² + bx + c, busca dos números que multipliquen c y sumen b."
+  },
+  {
+    "id": "MATH_H_003",
+    "title": "Volumen del cilindro",
+    "basics": "Un cilindro es un cuerpo con dos bases circulares iguales y paralelas, como una lata de bebida. Su volumen se calcula multiplicando el área de la base (un círculo, π × r²) por la altura h. La fórmula es V = π × r² × h, y se mide en unidades cúbicas. Es como apilar muchos círculos uno sobre otro hasta la altura del cilindro.",
+    "steps": [
+      "La fórmula es V = π × r² × h.",
+      "Elevamos el radio al cuadrado: 3² = 9.",
+      "Multiplicamos: 3,14 × 9 = 28,26, y 28,26 × 10 = 282,6 cm³."
+    ],
+    "distractors": [
+      {"option": "94.2 cm³", "why": "Es π × r × h (3,14 × 3 × 10); falta elevar el radio al cuadrado."},
+      {"option": "188.4 cm³", "why": "Es 2 × π × r × h, el área lateral del cilindro (en cm²), no su volumen."},
+      {"option": "235.5 cm³", "why": "Equivale a 3,14 × 75, y 75 no es r² × h = 90."}
+    ],
+    "remember": "Volumen del cilindro = área del círculo × altura = π r² h."
+  },
+  {
+    "id": "MATH_H_004",
+    "title": "Probabilidad simple",
+    "basics": "La probabilidad mide qué tan posible es que ocurra un suceso, con un número entre 0 (imposible) y 1 (seguro). Cuando todos los resultados son igual de posibles, se calcula como casos favorables divididos por casos totales. Por ejemplo, al lanzar una moneda, la probabilidad de cara es 1/2. Las fracciones obtenidas conviene simplificarlas.",
+    "steps": [
+      "Casos favorables (bolas rojas): 4.",
+      "Casos totales: 4 + 6 = 10 bolas.",
+      "Probabilidad = 4/10, que simplificada (÷2) es 2/5."
+    ],
+    "distractors": [
+      {"option": "1/4", "why": "Equivale a 2,5 de cada 10 bolas; no corresponde a 4 rojas de 10."},
+      {"option": "1/2", "why": "Supone que hay igual cantidad de rojas y azules, pero hay 4 y 6."},
+      {"option": "3/5", "why": "Es 6/10, la probabilidad de sacar una bola azul."}
+    ],
+    "remember": "Probabilidad = casos favorables ÷ casos totales."
+  },
+  {
+    "id": "MATH_H_005",
+    "title": "Sucesión de Fibonacci",
+    "basics": "La sucesión de Fibonacci es una lista de números donde cada término es la suma de los dos anteriores. Comienza con 1, 1, y continúa 2 (1 + 1), 3 (1 + 2), 5 (2 + 3), y así sucesivamente. Lleva el nombre del matemático italiano Leonardo de Pisa, llamado Fibonacci. Aparece en la naturaleza, por ejemplo en la disposición de las semillas de un girasol.",
+    "steps": [
+      "La regla es: cada término es la suma de los dos anteriores.",
+      "Los dos últimos términos son 8 y 13.",
+      "El siguiente es 8 + 13 = 21."
+    ],
+    "distractors": [
+      {"option": "18", "why": "Es 13 + 5, suma el término equivocado en lugar del 8."},
+      {"option": "20", "why": "No es la suma de los dos anteriores (8 + 13 = 21)."},
+      {"option": "24", "why": "Se pasa: la suma de 8 y 13 es 21, no 24."}
+    ],
+    "remember": "Fibonacci: suma los dos últimos para obtener el siguiente."
+  },
+  {
+    "id": "MATH_H_006",
+    "title": "Interés compuesto",
+    "basics": "El interés es el dinero extra que gana un capital invertido. En el interés simple, se gana siempre sobre el monto inicial; en el interés compuesto, los intereses ganados se suman al capital y también generan intereses. La fórmula del compuesto es M = C × (1 + i)ⁿ, donde i es la tasa en decimal y n el número de períodos. Es como una bola de nieve que crece más rápido a medida que avanza.",
+    "steps": [
+      "Año 1: 1000 × 1,10 = 1100.",
+      "Año 2: el interés se calcula sobre 1100: 1100 × 1,10 = 1210.",
+      "Con la fórmula: 1000 × (1,10)² = 1000 × 1,21 = $1210."
+    ],
+    "distractors": [
+      {"option": "$1100", "why": "Es el monto después de solo 1 año."},
+      {"option": "$1200", "why": "Es interés simple (100 + 100), sin ganar intereses sobre los intereses."},
+      {"option": "$1221", "why": "Es un error de cálculo: 1,1² = 1,21, por lo que el monto es 1210, no 1221."}
+    ],
+    "remember": "Compuesto: el interés de cada año se calcula sobre el nuevo total."
+  },
+  {
+    "id": "MATH_H_007",
+    "title": "Permutaciones",
+    "basics": "Una permutación es una forma de ordenar un grupo de elementos, donde el orden importa. La cantidad de maneras de ordenar n elementos distintos es n! (n factorial), que significa n × (n − 1) × ... × 1. Por ejemplo, 3 personas pueden formar una fila de 3! = 6 maneras distintas. La idea es que para el primer lugar hay n opciones, para el segundo una menos, y así sucesivamente.",
+    "steps": [
+      "Para el primer lugar hay 3 letras posibles, para el segundo quedan 2 y para el tercero 1.",
+      "Total = 3 × 2 × 1 = 3! = 6.",
+      "Son: ABC, ACB, BAC, BCA, CAB, CBA."
+    ],
+    "distractors": [
+      {"option": "3", "why": "Es solo la cantidad de letras, no la cantidad de ordenamientos."},
+      {"option": "9", "why": "Es 3 × 3, como si las opciones no disminuyeran al ir usando letras."},
+      {"option": "12", "why": "Al listar todas las posibilidades solo hay 6; 12 cuenta de más."}
+    ],
+    "remember": "Ordenar n cosas distintas: n! = n × (n − 1) × ... × 1."
+  },
+  {
+    "id": "MATH_H_008",
+    "title": "Tangente de un ángulo",
+    "basics": "En un triángulo rectángulo, la tangente de un ángulo es el cateto opuesto dividido por el cateto adyacente; también es seno ÷ coseno. Si la tangente vale 1, ambos catetos miden lo mismo. Eso ocurre en un triángulo rectángulo isósceles, cuyos ángulos agudos miden 45°. Por ejemplo, al cortar un cuadrado por su diagonal se obtienen dos triángulos con ángulos de 45°.",
+    "steps": [
+      "tan(θ) = 1 significa que el cateto opuesto es igual al adyacente.",
+      "Con dos catetos iguales, el triángulo es isósceles y sus ángulos agudos son iguales: (180° − 90°) ÷ 2 = 45°.",
+      "Por lo tanto, θ = 45°, ya que sen 45° = cos 45°."
+    ],
+    "distractors": [
+      {"option": "30°", "why": "tan 30° = √3/3 ≈ 0,577, menor que 1."},
+      {"option": "60°", "why": "tan 60° = √3 ≈ 1,732, mayor que 1."},
+      {"option": "90°", "why": "La tangente de 90° no está definida, porque el coseno es 0."}
+    ],
+    "remember": "tan = 1 cuando los catetos son iguales: θ = 45°."
+  },
+  {
+    "id": "MATH_H_009",
+    "title": "Máximo común divisor",
+    "basics": "Un divisor de un número es otro número que lo divide exactamente, sin resto. El máximo común divisor (MCD) de dos números es el mayor número que divide a ambos a la vez. Se puede encontrar descomponiendo en factores primos y multiplicando los factores comunes con su menor exponente. Por ejemplo, el MCD de 8 y 12 es 4.",
+    "steps": [
+      "Factorizamos: 48 = 2⁴ × 3 y 60 = 2² × 3 × 5.",
+      "Factores comunes con menor exponente: 2² y 3.",
+      "MCD = 2² × 3 = 4 × 3 = 12. Comprobación: 48 = 12 × 4 y 60 = 12 × 5."
+    ],
+    "distractors": [
+      {"option": "6", "why": "Divide a ambos, pero no es el mayor divisor común (12 es mayor)."},
+      {"option": "15", "why": "Divide a 60, pero no a 48 (48 ÷ 15 no es exacto)."},
+      {"option": "24", "why": "Divide a 48, pero no a 60 (60 ÷ 24 = 2,5)."}
+    ],
+    "remember": "MCD: factores primos comunes elevados al menor exponente."
+  },
+  {
+    "id": "MATH_H_010",
+    "title": "Problemas de trabajo conjunto",
+    "basics": "En los problemas de trabajo, conviene pensar en cuánto del trabajo se hace en un día, llamado tasa. Si alguien termina un trabajo en 10 días, cada día hace 1/10 del trabajo. Cuando dos personas trabajan juntas, sus tasas se suman. Por ejemplo, si una llave llena una piscina en 2 horas y otra en 2 horas, juntas hacen 1/2 + 1/2 = 1 piscina por hora.",
+    "steps": [
+      "Juntos hacen 1/6 del trabajo por día; el primero solo hace 1/10 por día.",
+      "La tasa del segundo es 1/6 − 1/10 = 5/30 − 3/30 = 2/30 = 1/15.",
+      "Si hace 1/15 del trabajo por día, solo tardaría 15 días."
+    ],
+    "distractors": [
+      {"option": "12", "why": "Juntos harían 1/10 + 1/12 = 11/60 por día y tardarían unos 5,5 días, no 6."},
+      {"option": "18", "why": "Juntos harían 1/10 + 1/18 = 7/45 por día y tardarían unos 6,4 días, no 6."},
+      {"option": "20", "why": "Juntos harían 1/10 + 1/20 = 3/20 por día y tardarían unos 6,7 días, no 6."}
+    ],
+    "remember": "Trabajo conjunto: suma las tasas (1/días), no los días."
+  },
+  {
+    "id": "MATH_H_011",
+    "title": "Ángulos de polígonos",
+    "basics": "Todo polígono se puede dividir en triángulos trazando diagonales desde un mismo vértice. Un polígono de n lados se divide en (n − 2) triángulos, y cada triángulo suma 180°. Por eso, la suma de los ángulos interiores de un polígono es (n − 2) × 180°. Por ejemplo, un cuadrilátero (n = 4) suma (4 − 2) × 180° = 360°.",
+    "steps": [
+      "Un pentágono tiene n = 5 lados.",
+      "Se divide en 5 − 2 = 3 triángulos.",
+      "Suma = 3 × 180° = 540°."
+    ],
+    "distractors": [
+      {"option": "360°", "why": "Es la suma de un cuadrilátero (4 lados), o la suma de los ángulos exteriores."},
+      {"option": "450°", "why": "Es 5 × 90°, como si cada ángulo fuera recto, lo cual no es así."},
+      {"option": "720°", "why": "Es la suma de un hexágono (6 lados): (6 − 2) × 180°."}
+    ],
+    "remember": "Suma de ángulos interiores = (n − 2) × 180°."
+  },
+  {
+    "id": "MATH_H_012",
+    "title": "Logaritmos",
+    "basics": "Un logaritmo responde a la pregunta: ¿a qué exponente hay que elevar la base para obtener cierto número? Por ejemplo, log₁₀(1000) = 3, porque 10³ = 1000. Cuando se escribe “log” sin indicar base, normalmente se entiende base 10. Así, log(x) = 2 equivale a decir 10² = x.",
+    "steps": [
+      "log(x) = 2 en base 10 significa: 10 elevado a 2 da x.",
+      "Calculamos 10² = 10 × 10 = 100.",
+      "Por lo tanto, x = 100."
+    ],
+    "distractors": [
+      {"option": "20", "why": "Es 10 × 2; se multiplicó la base por el logaritmo en lugar de elevarla."},
+      {"option": "200", "why": "Es 2 × 100; log(200) ≈ 2,3, no 2."},
+      {"option": "1000", "why": "Es 10³, que corresponde a log(x) = 3."}
+    ],
+    "remember": "log(x) = n en base 10 significa x = 10ⁿ."
+  },
+  {
+    "id": "MATH_H_013",
+    "title": "Problemas con cuadráticas",
+    "basics": "Algunos problemas geométricos llevan a una ecuación cuadrática. Se nombra con una letra la medida desconocida y se expresan las demás en función de ella. Al resolver, pueden salir dos soluciones, pero se descarta la que no tiene sentido, como una longitud negativa. Por ejemplo, si un lado mide w, otro 4 m más largo mide w + 4.",
+    "steps": [
+      "Ancho = w, largo = w + 4; área: w × (w + 4) = 96.",
+      "Queda w² + 4w − 96 = 0, que se factoriza como (w − 8)(w + 12) = 0.",
+      "Las soluciones son w = 8 o w = −12; una longitud no puede ser negativa.",
+      "El ancho es 8 m. Comprobación: 8 × 12 = 96."
+    ],
+    "distractors": [
+      {"option": "10 m", "why": "Con ancho 10 el largo sería 14 y el área 140 m², no 96."},
+      {"option": "12 m", "why": "Es el largo del terreno, no el ancho."},
+      {"option": "14 m", "why": "Con ancho 14 el largo sería 18 y el área 252 m², no 96."}
+    ],
+    "remember": "Descarta la solución negativa: una longitud siempre es positiva."
+  },
+  {
+    "id": "MATH_H_014",
+    "title": "Conteo sistemático",
+    "basics": "Contar de forma sistemática significa revisar todas las posibilidades en orden, para no olvidar ni repetir ninguna. Un número de dos cifras va de 10 a 99: la cifra de las decenas va de 1 a 9 (no puede ser 0) y la de las unidades de 0 a 9. Para resolver un conteo, se recorre cada valor posible de la primera cifra y se ve qué valor debe tener la segunda.",
+    "steps": [
+      "Para cada decena d de 1 a 9, la unidad debe ser 9 − d, que siempre es una cifra válida (0 a 8).",
+      "Los números son: 18, 27, 36, 45, 54, 63, 72, 81 y 90.",
+      "En total hay 9 números."
+    ],
+    "distractors": [
+      {"option": "8", "why": "Olvida el 90, cuya unidad es 0."},
+      {"option": "10", "why": "Cuenta el 09, que no es un número de dos cifras."},
+      {"option": "11", "why": "Cuenta de más: solo hay una posibilidad por cada decena de 1 a 9."}
+    ],
+    "remember": "En números de dos cifras, la decena va de 1 a 9: no olvides el 90 ni cuentes el 09."
+  },
+  {
+    "id": "MATH_H_015",
+    "title": "Probabilidad con dados",
+    "basics": "Al lanzar un dado dos veces, cada lanzamiento tiene 6 resultados posibles, así que hay 6 × 6 = 36 combinaciones en total, todas igual de probables. Importa el orden: sacar 1 y luego 6 es distinto de sacar 6 y luego 1. La probabilidad de un suceso es casos favorables ÷ casos totales. Por ejemplo, la probabilidad de sacar dos seis es 1/36.",
+    "steps": [
+      "Casos totales: 6 × 6 = 36.",
+      "Combinaciones que suman 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), es decir 6.",
+      "Probabilidad = 6/36 = 1/6."
+    ],
+    "distractors": [
+      {"option": "1/9", "why": "Es 4/36, que corresponde a la suma 5 o a la suma 9."},
+      {"option": "5/36", "why": "Corresponde a la suma 6 o a la suma 8, que tienen 5 combinaciones."},
+      {"option": "1/12", "why": "Es 3/36, que corresponde a contar sin orden las 3 parejas (1-6, 2-5, 3-4)."}
+    ],
+    "remember": "Con dos dados hay 36 casos; el 7 es la suma más probable (6 casos)."
+  },
+  {
+    "id": "MATH_H_016",
+    "title": "Ecuaciones exponenciales",
+    "basics": "Una ecuación exponencial tiene la incógnita en el exponente, como 2^(x+1) = 32. Para resolverla, se escriben ambos lados como potencias de la misma base. Si las bases son iguales, los exponentes también deben serlo. Por ejemplo, si 3^x = 9 = 3², entonces x = 2.",
+    "steps": [
+      "Escribimos 32 como potencia de 2: 2 × 2 × 2 × 2 × 2 = 2⁵.",
+      "Igualamos exponentes: x + 1 = 5.",
+      "Despejamos: x = 5 − 1 = 4. Comprobación: 2^(4+1) = 2⁵ = 32."
+    ],
+    "distractors": [
+      {"option": "3", "why": "2^(3+1) = 2⁴ = 16, no 32."},
+      {"option": "5", "why": "5 es el exponente completo x + 1; falta restar 1 (2⁶ = 64)."},
+      {"option": "6", "why": "2^(6+1) = 2⁷ = 128, no 32."}
+    ],
+    "remember": "Iguala las bases y luego iguala los exponentes."
+  }
+]
